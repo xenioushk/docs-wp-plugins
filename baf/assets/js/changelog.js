@@ -60,12 +60,13 @@ $(function () {
   }
 
   // Change only the version and date
-  var metaData = ["3.0.6", "10/10/2026"]
+  var metaData = ["3.0.7", "12/23/2026"]
   updateMetaInfo(metaData)
 
   // Just add a new row.
   var changeLogData = [
     // Add a new row below this comment.
+    ["2026, December, 23 - v 3.0.7", ["Updated: Reworked the settings panel with collapsible sections and a sticky save button.", "Updated: Options panel desktop and mobile layouts.", "Updated: Load plugin admin and front-end assets only where the plugin is required.", "Updated: Added testing and code quality checks for the plugin.", "Added: Gutenberg FAQ List and External FAQ Form blocks.", "Added: BWL FAQ List widget for Elementor."]],
     ["2026, October, 10 - v 3.0.6", ["Added: New FAQ Layout options for Accordion, Card & Grid.", "Added: Elementor support for the new FAQ layouts and settings.", "Updated: Gutenberg FAQ List block with improved layout, search & filtering options.", "Updated: Elementor editor preview for FAQ layouts.", "Fixed: Font Awesome compatibility issue with Elementor.", "Updated: Plugin frontend styles and responsive layouts."]],
     ["2025, August, 10 - v 3.0.5", ["Updated: Plugin for WordPress 6.8.2", "Updated: Plugin for WooCommerce 10.0.4"]],
     ["2025, July, 23 - v 3.0.4", ["Fixed: 404 issue for the font-awesome stylesheet."]],

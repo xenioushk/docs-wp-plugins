@@ -81,6 +81,7 @@
                   <a class="nav-link scrollto" href="#sc_display_single_faq">Display Single FAQ</a>
                   <a class="nav-link scrollto" href="#sc_faq_pagination">Faq Pagination</a>
                   <a class="nav-link scrollto" href="#sc_all_shortcodes">All Shortcodes</a>
+                  <a class="nav-link scrollto" href="#faq_blocks_elementor">Gutenberg Blocks &amp; Elementor</a>
                   <a class="nav-link child-nav-link scrollto" href="#keep_first_row_opened">Keep First Row Opened</a>
                   <a class="nav-link child-nav-link scrollto" href="#search_form_shortcodes">Search Form Shortcodes</a>
                   <a class="nav-link child-nav-link scrollto" href="#search_form_themes">Search Form Themes</a>
@@ -854,6 +855,36 @@ add_action('widgets_init', 'baf_custom_widget_init');
                       <img class="img-fluid" src="img/shortcode/baf_shortcode_editor.png" alt="Shortcodes screenshot" />
                     </a>
                   </div>
+                </div>
+
+                <div class="section-block" id="faq_blocks_elementor">
+                  <h3 class="block-title">Gutenberg Blocks &amp; Elementor</h3>
+                  <p>
+                    Add FAQ content directly from the block inserter or Elementor without writing a shortcode. These
+                    integrations use the same FAQ content and display options as the plugin shortcodes.
+                  </p>
+
+                  <h4 class="block-title">BWL FAQ List Gutenberg Block</h4>
+                  <p>
+                    In the WordPress editor, add the <strong>BWL FAQ List</strong> block from the Widgets category. Choose
+                    all FAQs, selected categories, topics, or individual FAQs. Set the display to accordion, card, or
+                    grid, then configure sorting, columns, search, pagination, tabs, theme, and other display options.
+                  </p>
+
+                  <h4 class="block-title">BWL External FAQ Form Gutenberg Block</h4>
+                  <p>
+                    Add the <strong>BWL External FAQ Form</strong> block to let visitors submit FAQ questions. Its block
+                    settings let you enable the form, edit its heading and title length limits, choose a category,
+                    show or hide the category field, and set a custom CSS class.
+                  </p>
+
+                  <h4 class="block-title">BWL FAQ List Elementor Widget</h4>
+                  <p>
+                    With Elementor active, find <strong>BWL FAQ List</strong> under the General widgets. Select FAQ
+                    content by type, choose accordion, card, or grid layout, and configure search, pagination, tabs,
+                    theme, ordering, and related display settings. The widget renders the same FAQ list as the Gutenberg
+                    block and shortcode.
+                  </p>
                 </div>
 
                 <!--  Category Wise FAQ Filtering Block  -->
@@ -1696,6 +1727,17 @@ add_action('widgets_init', 'baf_custom_widget_init');
               <section id="plugin_option_panel" class="doc-section">
                 <h2 class="section-title">Option Panel</h2>
 
+                <div class="section-block">
+                  <p>
+                    Plugin settings are grouped into collapsible sections. Open a section to view or change its
+                    options; opening another section closes the previous one. The active section is restored after
+                    saving, and a confirmation appears beside the save button. Plugin admin styles and scripts load
+                    only on FAQ Manager screens that need them, keeping unrelated WordPress admin pages lighter.
+                    Frontend styles and scripts load when a FAQ shortcode, FAQ block, FAQ widget, or single FAQ
+                    page needs them, rather than on every public page.
+                  </p>
+                </div>
+
                 <!-- General Settings -->
 
                 <div id="general_settings" class="section-block">
@@ -2097,6 +2139,10 @@ add_action('widgets_init', 'baf_custom_widget_init');
                         <em>Gutenberg Editor</em>, simply check the
                         <em>Enable Gutenberg Support</em>
                         checkbox and you are ready to go.
+                      </p>
+                      <p>
+                        This setting controls the editor used to create FAQ posts. To display FAQs with Gutenberg blocks,
+                        use the BWL FAQ List or BWL External FAQ Form block described above.
                       </p>
 
                       <div class="doc-img-box text-left">
