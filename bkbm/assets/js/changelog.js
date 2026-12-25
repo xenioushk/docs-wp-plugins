@@ -59,12 +59,13 @@ $(function () {
     }
   }
   // Change only the version and date
-  var metaData = ["1.6.3", "24/06/2025"]
+  var metaData = ["1.6.4", "25/12/2026"]
   updateMetaInfo(metaData)
 
   // Just add a new row.
   var changeLogData = [
     // Add a new row below this comment.
+    ["2026, December, 24 - v 1.6.4", ["Added: Gutenberg blocks for KB search, article lists, tabbed articles, question submission, and hierarchical article navigation.", "Added: Public read-only REST API endpoints for articles, search, categories, and tags.", "Updated: KB list block with carousel, content alignment, ordering, and per-category/tag limits.", "Updated: Accordion layout and removed its third-party accordion library.", "Updated: Live search with safer query handling, better result output, and protection against stale or failed AJAX responses.", "Improved: Live search suggestions dropdown scrolls when the results exceed the visible area.", "Fixed: Table of contents layout, related articles, sticky button behavior, and KB search block styles.", "Fixed: Tab block reordering, taxonomy columns, and conflicts in CMB meta box JavaScript.", "Removed: Documentation builder and related documentation files from the plugin.", "Updated: Gutenberg block and REST API reference, plus current compatibility requirements.", "Added: Developer test commands for PHP/JavaScript unit tests, WordPress integration tests, and PHPStan analysis."]],
     ["2025, June, 24 - v 1.6.3", ["Fixed: Table of Content hide issue."]],
     ["2025, May, 30 - v 1.6.2", ["Fixed: Admin panel Custom post type taxonomy filter issue.", "Updated: Plugin for WordPress 6.8.1"]],
     ["2025, May, 25 - v 1.6.1", ["Fixed: License notice for Knowledgedesk WordPress theme.", "Updated: Plugin shortcode editor sub-category display issue.", "Updated: Plugin dashboard widget icon."]],

@@ -7,7 +7,8 @@
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Learn how to build a searchable WordPress knowledge base with BWL Knowledge Base Manager, organize articles, protect entries, and display content with widgets." />
+  <meta name="description"
+    content="Learn how to build a searchable WordPress knowledge base with BWL Knowledge Base Manager, organize articles, protect entries, and display content with widgets." />
   <meta name="author" content="Md Mahbub Alam Khan" />
   <link
     href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
@@ -123,6 +124,9 @@
                 <a class="nav-link scrollto" href="#translate_plugin_with_wpml">Translate Plugin With WPML</a>
                 <a class="nav-link scrollto" href="#video_tutorials">Video Tutorials</a>
                 <a class="nav-link scrollto" href="#developer_notes">Developer Notes</a>
+                <a class="nav-link child-nav-link scrollto" href="#developer_testing">Development Testing</a>
+                <a class="nav-link scrollto" href="#gutenberg_blocks">Gutenberg Blocks & REST API</a>
+                <a class="nav-link child-nav-link scrollto" href="#rest_api_reference">REST API Reference</a>
 
                 <a class="nav-link scrollto" href="#plugin_addons">Addons Download & Documentation</a>
 
@@ -193,18 +197,15 @@
                     option which gives your users the best search experiences to get their answers quickly.
                   </p>
 
-                  <p>The plugin has a
-                    <strong>Visual Shortcode Editor</strong>
-                    panel, and it provides all the required options to insert the shortcode into the text editor.
-                    <strong>Four Custom widgets</strong>
-                    allow you to display Knowledgebase
-                    categories, topics, latest posts, popular posts, top upvoted & downvoted knowledgebase posts in
-                    sidebar areas.
+                  <p>Build pages with the plugin's shortcodes, widgets, Gutenberg blocks, and Elementor integration.
+                    Organize articles by category and tag, then add search, article lists, tabs, feedback, related
+                    articles, attachments, and a table of contents where needed.
                   </p>
 
                   <div class="doc-img-box text-left">
                     <a href="img/overview/01_bkbm_demo.png" class="venobox">
-                      <img class="img-fluid" src="img/overview/01_bkbm_demo.png" alt="Plugin Overview: bkbm demo (step 01) screenshot" />
+                      <img class="img-fluid" src="img/overview/01_bkbm_demo.png"
+                        alt="Plugin Overview: bkbm demo (step 01) screenshot" />
                     </a>
                   </div>
                 </div>
@@ -216,13 +217,13 @@
               <section id="installation-section" class="doc-section">
                 <div id="requirements" class="section-block">
                   <h3 class="block-title">Installation Requirements</h3>
-                  <p>You need at least WordPress version 4.8+ installed for this plugin to work correctly. We strongly
+                  <p>You need at least WordPress version 7.0 installed for this plugin to work correctly. We strongly
                     recommended that you always use the WordPress latest & stable release to ensure all known bugs and
                     security issues are
                     fixed. Here goes the additional requirement.</p>
                   <ul class="square-list">
-                    <li>PHP version 7.3 or greater.</li>
-                    <li>MySQL version 5.0.15 or greater.</li>
+                    <li>PHP version 8.5 or greater.</li>
+                    <li>MySQL version 5.5.51 or greater.</li>
                   </ul>
                 </div>
                 <!-- section-block-->
@@ -259,7 +260,8 @@
                       </p>
                       <div class="doc-img-box text-left">
                         <a href="img/installation/1.jpg" class="venobox">
-                          <img class="img-fluid" src="img/installation/1.jpg" alt="Installation Steps (step 1) screenshot" />
+                          <img class="img-fluid" src="img/installation/1.jpg"
+                            alt="Installation Steps (step 1) screenshot" />
                         </a>
                       </div>
 
@@ -275,7 +277,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/installation/2.jpg" class="venobox">
-                          <img class="img-fluid" src="img/installation/2.jpg" alt="Installation Steps (step 2) screenshot" />
+                          <img class="img-fluid" src="img/installation/2.jpg"
+                            alt="Installation Steps (step 2) screenshot" />
                         </a>
                       </div>
 
@@ -293,7 +296,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/installation/3.jpg" class="venobox">
-                          <img class="img-fluid" src="img/installation/3.jpg" alt="Installation Steps (step 3) screenshot" />
+                          <img class="img-fluid" src="img/installation/3.jpg"
+                            alt="Installation Steps (step 3) screenshot" />
                         </a>
                       </div>
 
@@ -305,7 +309,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/installation/4.jpg" class="venobox">
-                          <img class="img-fluid" src="img/installation/4.jpg" alt="Installation Steps (step 4) screenshot" />
+                          <img class="img-fluid" src="img/installation/4.jpg"
+                            alt="Installation Steps (step 4) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -489,7 +494,8 @@
                   </p>
                   <div class="doc-img-box text-left">
                     <a href="img/kb-category-shortcode.png" class="venobox">
-                      <img class="img-fluid" src="img/kb-category-shortcode.png" alt="Get The Category Slug screenshot" />
+                      <img class="img-fluid" src="img/kb-category-shortcode.png"
+                        alt="Get The Category Slug screenshot" />
                     </a>
                   </div>
 
@@ -541,7 +547,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/password_protected_kb.jpg" class="venobox">
-                            <img class="img-fluid" src="img/password_protected_kb.jpg" alt="Password Protected KB Post screenshot" />
+                            <img class="img-fluid" src="img/password_protected_kb.jpg"
+                              alt="Password Protected KB Post screenshot" />
                           </a>
                         </div>
 
@@ -613,7 +620,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/cmb_related_post.png" class="venobox">
-                            <img class="img-fluid" src="img/cmb_related_post.png" alt="Set Related KB Posts screenshot" />
+                            <img class="img-fluid" src="img/cmb_related_post.png"
+                              alt="Set Related KB Posts screenshot" />
                           </a>
                         </div>
 
@@ -680,7 +688,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/cmb_featured_kb.png" class="venobox">
-                            <img class="img-fluid" src="img/cmb_featured_kb.png" alt="Set Featured KB Post screenshot" />
+                            <img class="img-fluid" src="img/cmb_featured_kb.png"
+                              alt="Set Featured KB Post screenshot" />
                           </a>
                         </div>
 
@@ -742,7 +751,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/cmb_email_notification.png" class="venobox">
-                            <img class="img-fluid" src="img/cmb_email_notification.png" alt="Send Email Notification screenshot" />
+                            <img class="img-fluid" src="img/cmb_email_notification.png"
+                              alt="Send Email Notification screenshot" />
                           </a>
                         </div>
 
@@ -803,7 +813,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/cmb_kb_attachment.png" class="venobox">
-                            <img class="img-fluid" src="img/cmb_kb_attachment.png" alt="Add KB Post Attachments screenshot" />
+                            <img class="img-fluid" src="img/cmb_kb_attachment.png"
+                              alt="Add KB Post Attachments screenshot" />
                           </a>
                         </div>
                         <p>
@@ -819,7 +830,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/attachment_default_name_format.png" class="venobox">
-                            <img class="img-fluid" src="img/attachment_default_name_format.png" alt="Output screenshot" />
+                            <img class="img-fluid" src="img/attachment_default_name_format.png"
+                              alt="Output screenshot" />
                           </a>
                         </div>
                       </div>
@@ -921,7 +933,8 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/cmb_assign_author.png" class="venobox">
-                            <img class="img-fluid" src="img/cmb_assign_author.png" alt="Set KB Post Author screenshot" />
+                            <img class="img-fluid" src="img/cmb_assign_author.png"
+                              alt="Set KB Post Author screenshot" />
                           </a>
                         </div>
 
@@ -1022,7 +1035,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/15_kb_voting.png">
-                          <img class="img-fluid" src="img/15_kb_voting.png" alt="KB Post Votings: kb voting (step 15) screenshot" />
+                          <img class="img-fluid" src="img/15_kb_voting.png"
+                            alt="KB Post Votings: kb voting (step 15) screenshot" />
                         </a>
                       </div>
 
@@ -1030,9 +1044,28 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/16_kb_admin_voting_inerface.png">
-                          <img class="img-fluid" src="img/16_kb_admin_voting_inerface.png" alt="Admin Panel View: kb admin voting inerface (step 16) screenshot" />
+                          <img class="img-fluid" src="img/16_kb_admin_voting_inerface.png"
+                            alt="Admin Panel View: kb admin voting inerface (step 16) screenshot" />
                         </a>
                       </div>
+
+                      <h4 class="block-title">Review KB Voting Feedback:</h4>
+                      <p>Visitors can leave a feedback message when they vote on a Knowledge Base article. Administrators
+                        can review and remove these messages from the KB Feedback page.</p>
+                      <p>
+                        <strong class="steps">Step 01:</strong>
+                        In the WordPress admin area, go to <em>Knowledge Base &gt;&gt; KB Feedback</em>.
+                      </p>
+                      <p>
+                        <strong class="steps">Step 02:</strong>
+                        Use the searchable article dropdown to find and select an article, then click <strong>Filter</strong>.
+                        Choose <strong>All articles</strong> to return to feedback from every article.
+                      </p>
+                      <p>
+                        Feedback is listed with its article title. The page displays up to 10 feedback messages at a time;
+                        use the pagination controls to review additional messages. Click the red <strong>×</strong> button
+                        beside a message to remove it.
+                      </p>
 
                       <h4 class="block-title">Reset KB Like & Dislike Votes:</h4>
                       <p>This feature is useful, if you add some vote/like/dislike for test purpose and then reset
@@ -1047,7 +1080,8 @@
                       </p>
                       <div class="doc-img-box text-left">
                         <a href="img/17_reset_panel.png">
-                          <img class="img-fluid" src="img/17_reset_panel.png" alt="Reset KB Like & Dislike Votes: reset panel (step 17) screenshot" />
+                          <img class="img-fluid" src="img/17_reset_panel.png"
+                            alt="Reset KB Like & Dislike Votes: reset panel (step 17) screenshot" />
                         </a>
                       </div>
                       <p>
@@ -1215,7 +1249,8 @@
 
                   <div class="doc-img-box">
                     <a href="img/05_shortcode_editor.png" class="venobox">
-                      <img class="img-fluid" src="img/05_shortcode_editor.png" alt="Plugin Shortcodes: shortcode editor (step 05) screenshot" />
+                      <img class="img-fluid" src="img/05_shortcode_editor.png"
+                        alt="Plugin Shortcodes: shortcode editor (step 05) screenshot" />
                     </a>
                   </div>
                 </div>
@@ -1254,7 +1289,8 @@
                   </p>
                   <div class="doc-img-box text-left">
                     <a href="img/06_ajax_search_shortcode.png" class="venobox">
-                      <img class="img-fluid" src="img/06_ajax_search_shortcode.png" alt="01. Search Box: ajax search shortcode screenshot" />
+                      <img class="img-fluid" src="img/06_ajax_search_shortcode.png"
+                        alt="01. Search Box: ajax search shortcode screenshot" />
                     </a>
                   </div>
 
@@ -1307,7 +1343,8 @@
 
                   <div class="doc-img-box text-left">
                     <a href="img/search_box_layouts.jpg" class="venobox">
-                      <img class="img-fluid" src="img/search_box_layouts.jpg" alt="01.1 Search Box Parameters screenshot" />
+                      <img class="img-fluid" src="img/search_box_layouts.jpg"
+                        alt="01.1 Search Box Parameters screenshot" />
                     </a>
                   </div>
 
@@ -1330,7 +1367,8 @@
 
                   <div class="doc-img-box text-left">
                     <a href="img/08_display_category_shortcode.png" class="venobox">
-                      <img class="img-fluid" src="img/08_display_category_shortcode.png" alt="02. Display Category Items: display category shortcode screenshot" />
+                      <img class="img-fluid" src="img/08_display_category_shortcode.png"
+                        alt="02. Display Category Items: display category shortcode screenshot" />
                     </a>
                   </div>
 
@@ -1364,7 +1402,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" posts_count="1" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/total_post_count.jpg" class="venobox">
-                          <img class="img-fluid" src="img/total_post_count.jpg" alt="02.1 Category Shortcode Parameters screenshot" />
+                          <img class="img-fluid" src="img/total_post_count.jpg"
+                            alt="02.1 Category Shortcode Parameters screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1374,7 +1413,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" bkb_desc="1" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/category_description.jpg" class="venobox">
-                          <img class="img-fluid" src="img/category_description.jpg" alt="02.1 Category Shortcode Parameters screenshot" />
+                          <img class="img-fluid" src="img/category_description.jpg"
+                            alt="02.1 Category Shortcode Parameters screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1387,7 +1427,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" count_info="1" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/show_more_link.jpg" class="venobox">
-                          <img class="img-fluid" src="img/show_more_link.jpg" alt="02.1 Category Shortcode Parameters screenshot" />
+                          <img class="img-fluid" src="img/show_more_link.jpg"
+                            alt="02.1 Category Shortcode Parameters screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1407,7 +1448,8 @@
                       </p>
                       <div class="doc-img-box text-left">
                         <a href="img/custom_class_category.jpg" class="venobox">
-                          <img class="img-fluid" src="img/custom_class_category.jpg" alt="02.1 Category Shortcode Parameters screenshot" />
+                          <img class="img-fluid" src="img/custom_class_category.jpg"
+                            alt="02.1 Category Shortcode Parameters screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1422,7 +1464,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" bkb_list_type="rounded" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/rounded_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/rounded_layout.jpg" alt="02.2 Category Custom Layouts screenshot" />
+                          <img class="img-fluid" src="img/rounded_layout.jpg"
+                            alt="02.2 Category Custom Layouts screenshot" />
                         </a>
                       </div>
                       <p>
@@ -1440,7 +1483,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" bkb_list_type="rectangle" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/rectangle_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/rectangle_layout.jpg" alt="02.2 Category Custom Layouts screenshot" />
+                          <img class="img-fluid" src="img/rectangle_layout.jpg"
+                            alt="02.2 Category Custom Layouts screenshot" />
                         </a>
                       </div>
                       <p>
@@ -1458,7 +1502,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" bkb_list_type="iconized" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/iconized_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/iconized_layout.jpg" alt="02.2 Category Custom Layouts screenshot" />
+                          <img class="img-fluid" src="img/iconized_layout.jpg"
+                            alt="02.2 Category Custom Layouts screenshot" />
                         </a>
                       </div>
                       <p>
@@ -1475,7 +1520,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" bkb_list_type="none" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/simple_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/simple_layout.jpg" alt="02.2 Category Custom Layouts screenshot" />
+                          <img class="img-fluid" src="img/simple_layout.jpg"
+                            alt="02.2 Category Custom Layouts screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1485,7 +1531,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources" bkb_list_type="accordion" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/accordion_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/accordion_layout.jpg" alt="02.2 Category Custom Layouts screenshot" />
+                          <img class="img-fluid" src="img/accordion_layout.jpg"
+                            alt="02.2 Category Custom Layouts screenshot" />
                         </a>
                       </div>
                       <p>
@@ -1503,7 +1550,8 @@
                         class="language-markup"><code>[bkb_category categories="introduction,resources,affiliate" box_view="0" carousel="1" carousel_nav="0" carousel_dots="0" cols="3" limit="3" posts_count="1" count_info="1" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/carousel_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/carousel_layout.jpg" alt="02.2 Category Custom Layouts screenshot" />
+                          <img class="img-fluid" src="img/carousel_layout.jpg"
+                            alt="02.2 Category Custom Layouts screenshot" />
                         </a>
                       </div>
                       <ul>
@@ -1528,7 +1576,8 @@
                         class="language-markup"><code>[bkb_category box_view="1" cols="2" box_view="1" cols="2" bkb_desc="1" posts_count="1" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/boxed_layout.jpg" class="venobox">
-                          <img class="img-fluid" src="img/boxed_layout.jpg" alt="02.3 Category Boxed Layouts screenshot" />
+                          <img class="img-fluid" src="img/boxed_layout.jpg"
+                            alt="02.3 Category Boxed Layouts screenshot" />
                         </a>
                       </div>
                       <p>
@@ -1546,7 +1595,8 @@
                         class="language-markup"><code>[bkb_category box_view="1" cols="2" box_view_icon="img_icon" /]</code></pre>
                       <div class="doc-img-box text-left">
                         <a href="img/boxed_layout_02_img_icon.jpg" class="venobox">
-                          <img class="img-fluid" src="img/boxed_layout_02_img_icon.jpg" alt="02.3 Category Boxed Layouts screenshot" />
+                          <img class="img-fluid" src="img/boxed_layout_02_img_icon.jpg"
+                            alt="02.3 Category Boxed Layouts screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1563,7 +1613,8 @@
                       </p>
                       <div class="doc-img-box text-left">
                         <a href="img/boxed_layout_03_img_icon.jpg" class="venobox">
-                          <img class="img-fluid" src="img/boxed_layout_03_img_icon.jpg" alt="02.3 Category Boxed Layouts screenshot" />
+                          <img class="img-fluid" src="img/boxed_layout_03_img_icon.jpg"
+                            alt="02.3 Category Boxed Layouts screenshot" />
                         </a>
                       </div>
                     </li>
@@ -1662,7 +1713,8 @@
                   </p>
                   <div class="doc-img-box text-left">
                     <a href="img/07_display_tab_shortcode.png" class="venobox">
-                      <img class="img-fluid" src="img/07_display_tab_shortcode.png" alt="03. Display Tab Items: display tab shortcode screenshot" />
+                      <img class="img-fluid" src="img/07_display_tab_shortcode.png"
+                        alt="03. Display Tab Items: display tab shortcode screenshot" />
                     </a>
                   </div>
                   <p>Here go the shortcode for
@@ -1692,7 +1744,8 @@
                   <p></p>
                   <div class="doc-img-box text-left">
                     <a href="img/vertical_tabbed_layout.jpg" class="venobox">
-                      <img class="img-fluid" src="img/vertical_tabbed_layout.jpg" alt="04. Vertical Tab Items screenshot" />
+                      <img class="img-fluid" src="img/vertical_tabbed_layout.jpg"
+                        alt="04. Vertical Tab Items screenshot" />
                     </a>
                   </div>
                   <p>Here go the shortcode for
@@ -1896,7 +1949,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/18_kb_general_opt.png" class="venobox">
-                          <img class="img-fluid" src="img/18_kb_general_opt.png" alt="General Options: kb general opt (step 18) screenshot" />
+                          <img class="img-fluid" src="img/18_kb_general_opt.png"
+                            alt="General Options: kb general opt (step 18) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -1929,12 +1983,13 @@
                         <li>
                           <p>
                             <strong>Results Background:</strong>
-                            You can add custom background for the search list according to your requirement. Default:
-                            <em>#2C2C2C</em>
+                            Set the background color of the live search suggestions dropdown. The color also applies to
+                            the dropdown pointer. Default: <em>#2C2C2C</em>
                           </p>
                           <div class="doc-img-box text-left">
                             <a href="img/search_box_result.png" class="venobox">
-                              <img class="img-fluid" src="img/search_box_result.png" alt="Search Box Settings screenshot" />
+                              <img class="img-fluid" src="img/search_box_result.png"
+                                alt="Search Box Settings screenshot" />
                             </a>
                           </div>
                         </li>
@@ -1942,15 +1997,16 @@
                         <li>
                           <p>
                             <strong>Results Text Color:</strong>
-                            Add custom text color for the search list text according to your requirement. Default:
-                            <em>#FFFFFF</em>
+                            Set the color of article titles and other text shown in the live search suggestions dropdown.
+                            Default: <em>#FFFFFF</em>
                           </p>
                         </li>
                       </ul>
 
                       <div class="doc-img-box text-left">
                         <a href="img/search_box_settings.png" class="venobox">
-                          <img class="img-fluid" src="img/search_box_settings.png" alt="Search Box Settings screenshot" />
+                          <img class="img-fluid" src="img/search_box_settings.png"
+                            alt="Search Box Settings screenshot" />
                         </a>
                       </div>
                     </div>
@@ -1992,7 +2048,8 @@
                                   <h5 class="card-title text-center">Layout 01</h5>
                                   <div class="doc-img-box text-center">
                                     <a href="img/ask_question_layout.png" class="venobox">
-                                      <img class="img-fluid" src="img/ask_question_layout.png" alt="Layout 01 screenshot" />
+                                      <img class="img-fluid" src="img/ask_question_layout.png"
+                                        alt="Layout 01 screenshot" />
                                     </a>
                                   </div>
                                 </div>
@@ -2004,7 +2061,8 @@
                                   <h5 class="card-title text-center">Layout 02</h5>
                                   <div class="doc-img-box text-center">
                                     <a href="img/ask_question_layout_2.png" class="venobox">
-                                      <img class="img-fluid" src="img/ask_question_layout_2.png" alt="Layout 02 screenshot" />
+                                      <img class="img-fluid" src="img/ask_question_layout_2.png"
+                                        alt="Layout 02 screenshot" />
                                     </a>
                                   </div>
                                 </div>
@@ -2034,7 +2092,8 @@
                           </p>
                           <div class="doc-img-box text-left">
                             <a href="img/external_question_description.png" class="venobox">
-                              <img class="img-fluid" src="img/external_question_description.png" alt="Layout 02 screenshot" />
+                              <img class="img-fluid" src="img/external_question_description.png"
+                                alt="Layout 02 screenshot" />
                             </a>
                           </div>
                         </li>
@@ -2148,12 +2207,30 @@
                             <li>Display Category.</li>
                             <li>Display Topics.</li>
                           </ul>
+                          <p><strong>Article Versioning:</strong> Published knowledge-base articles use the built-in
+                            WordPress revision system. WordPress keeps the article's revision history, so an editor
+                            can compare earlier versions and restore a previous version from the Revisions interface
+                            in the article editor.</p>
+                          <p>When editing a published article, use the <strong>Article Update Note</strong> box to
+                            briefly describe the update, such as a corrected instruction or a new troubleshooting
+                            step. The note is optional and is saved with that revision. If no note is entered, the
+                            revision is still available through WordPress, but it has no update note.</p>
+                          <p>The latest saved update note is shown with the article's update information on the
+                            front end behind a collapsed <strong>What changed?</strong> disclosure. Visitors can
+                            open it to read the note and see the date and time of that revision, formatted using the
+                            site's WordPress date, time, and timezone settings. Notes attached to the ten most recent
+                            revisions appear in the editor. Editors can change or remove a note without changing the
+                            article revision; removing a note leaves its revision intact. Restoring a revision updates
+                            the displayed note to match the restored version.
+                            Article Update Note
+                            is available for published articles when WordPress revisions are enabled.</p>
                         </li>
                       </ul>
 
                       <div class="doc-img-box text-left">
                         <a href="img/19_kb_page_settings.png" class="venobox">
-                          <img class="img-fluid" src="img/19_kb_page_settings.png" alt="Attachments (Original File Name): kb page settings (step 19) screenshot" />
+                          <img class="img-fluid" src="img/19_kb_page_settings.png"
+                            alt="Attachments (Original File Name): kb page settings (step 19) screenshot" />
                         </a>
                       </div>
 
@@ -2193,7 +2270,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/20_kb_theme_page.png" class="venobox">
-                          <img class="img-fluid" src="img/20_kb_theme_page.png" alt="Knowledge Base Theme Settings: kb theme page (step 20) screenshot" />
+                          <img class="img-fluid" src="img/20_kb_theme_page.png"
+                            alt="Knowledge Base Theme Settings: kb theme page (step 20) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2238,7 +2316,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/21_kb_voting_settings.png" class="venobox">
-                          <img class="img-fluid" src="img/21_kb_voting_settings.png" alt="Tooltip Settings: kb voting settings (step 21) screenshot" />
+                          <img class="img-fluid" src="img/21_kb_voting_settings.png"
+                            alt="Tooltip Settings: kb voting settings (step 21) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2262,7 +2341,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/23_kb_icon_settings.png" class="venobox">
-                          <img class="img-fluid" src="img/23_kb_icon_settings.png" alt="Icon Settings: kb icon settings (step 23) screenshot" />
+                          <img class="img-fluid" src="img/23_kb_icon_settings.png"
+                            alt="Icon Settings: kb icon settings (step 23) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2288,7 +2368,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/table_of_content.jpg" class="venobox">
-                          <img class="img-fluid" src="img/table_of_content.jpg" alt="Table of Content Settings screenshot" />
+                          <img class="img-fluid" src="img/table_of_content.jpg"
+                            alt="Table of Content Settings screenshot" />
                         </a>
                       </div>
 
@@ -2318,7 +2399,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/24_0_kb_slug_settings.png" class="venobox">
-                          <img class="img-fluid" src="img/24_0_kb_slug_settings.png" alt="Slug Settings: 0 kb slug settings screenshot" />
+                          <img class="img-fluid" src="img/24_0_kb_slug_settings.png"
+                            alt="Slug Settings: 0 kb slug settings screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2342,7 +2424,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/24_kb_advance_settings.png" class="venobox">
-                          <img class="img-fluid" src="img/24_kb_advance_settings.png" alt="Advance Settings: kb advance settings (step 24) screenshot" />
+                          <img class="img-fluid" src="img/24_kb_advance_settings.png"
+                            alt="Advance Settings: kb advance settings (step 24) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2364,7 +2447,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/export_import_option.jpg" class="venobox">
-                          <img class="img-fluid" src="img/export_import_option.jpg" alt="Export/Import Option screenshot" />
+                          <img class="img-fluid" src="img/export_import_option.jpg"
+                            alt="Export/Import Option screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2419,21 +2503,24 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/wpml_01.png" class="venobox">
-                          <img class="img-fluid" src="img/10_widget_bkb.png" alt="BKBM Posts Widget: widget bkb (step 10) screenshot" />
+                          <img class="img-fluid" src="img/10_widget_bkb.png"
+                            alt="BKBM Posts Widget: widget bkb (step 10) screenshot" />
                         </a>
                       </div>
 
                       <h4 class="block-title">Display Type Options:</h4>
                       <div class="doc-img-box text-left">
                         <a href="img/10_1_widget_bkb_display_type.png" class="venobox">
-                          <img class="img-fluid" src="img/10_1_widget_bkb_display_type.png" alt="Display Type Options: 1 widget bkb display type screenshot" />
+                          <img class="img-fluid" src="img/10_1_widget_bkb_display_type.png"
+                            alt="Display Type Options: 1 widget bkb display type screenshot" />
                         </a>
                       </div>
 
                       <h4 class="block-title">Order Type Options</h4>
                       <div class="doc-img-box text-left">
                         <a href="img/10_2_widget_bkb_order.png" class="venobox">
-                          <img class="img-fluid" src="img/10_2_widget_bkb_order.png" alt="Order Type Options: 2 widget bkb order screenshot" />
+                          <img class="img-fluid" src="img/10_2_widget_bkb_order.png"
+                            alt="Order Type Options: 2 widget bkb order screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2450,7 +2537,8 @@
                         items available in each category.</p>
                       <div class="doc-img-box text-left">
                         <a href="img/10_1_widget_bkb_display_type.png" class="venobox">
-                          <img class="img-fluid" src="img/11_widget_categories.png" alt="BKBM Categories Widget: widget categories (step 11) screenshot" />
+                          <img class="img-fluid" src="img/11_widget_categories.png"
+                            alt="BKBM Categories Widget: widget categories (step 11) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2467,7 +2555,8 @@
                         available in each Tags.</p>
                       <div class="doc-img-box text-left">
                         <a href="img/10_1_widget_bkb_display_type.png" class="venobox">
-                          <img class="img-fluid" src="img/12_widget_tags.png" alt="BKBM Tags Widget: widget tags (step 12) screenshot" />
+                          <img class="img-fluid" src="img/12_widget_tags.png"
+                            alt="BKBM Tags Widget: widget tags (step 12) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2484,7 +2573,8 @@
                         by using this widget.</p>
                       <div class="doc-img-box text-left">
                         <a href="img/10_1_widget_bkb_display_type.png" class="venobox">
-                          <img class="img-fluid" src="img/13.1.related_knowledgebase_widget.png" alt="BKBM Related Posts Widget screenshot" />
+                          <img class="img-fluid" src="img/13.1.related_knowledgebase_widget.png"
+                            alt="BKBM Related Posts Widget screenshot" />
                         </a>
                       </div>
 
@@ -2492,7 +2582,8 @@
                       </p>
                       <div class="doc-img-box text-left">
                         <a href="img/10_1_widget_bkb_display_type.png" class="venobox">
-                          <img class="img-fluid" src="img/13_sidebar_widget.png" alt="BKBM Related Posts Widget: sidebar widget (step 13) screenshot" />
+                          <img class="img-fluid" src="img/13_sidebar_widget.png"
+                            alt="BKBM Related Posts Widget: sidebar widget (step 13) screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2516,7 +2607,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/10_1_widget_bkb_display_type.png" class="venobox">
-                          <img class="img-fluid" src="img/10_3_toc_widget.png" alt="Table of Content (TOC) Widget: 3 toc widget screenshot" />
+                          <img class="img-fluid" src="img/10_3_toc_widget.png"
+                            alt="Table of Content (TOC) Widget: 3 toc widget screenshot" />
                         </a>
                       </div>
 
@@ -2702,7 +2794,8 @@
 
                       <div class="doc-img-box text-left">
                         <a href="img/wpml_02.png" class="venobox">
-                          <img class="img-fluid" src="img/wpml_02.png" alt="You are now ready for translations screenshot" />
+                          <img class="img-fluid" src="img/wpml_02.png"
+                            alt="You are now ready for translations screenshot" />
                         </a>
                       </div>
                     </div>
@@ -2809,6 +2902,142 @@
               <!--  Developer Notes Section -->
 
               <section id="support_miscellaneous_section" class="doc-section">
+                <div id="gutenberg_blocks" class="section-block">
+                  <h2 class="block-title">Gutenberg Blocks & REST API</h2>
+                  <p>Version 1.6.4 includes editor blocks for placing knowledge-base content in the WordPress block
+                    editor. Find them in the <strong>Widgets</strong> category and adjust their available settings in
+                    the block sidebar.</p>
+                  <ul class="square-list">
+                    <li><strong>BWL KB List:</strong> Display articles by category, tag, or selected article IDs. The
+                      block includes ordering, layout, content alignment, carousel options, and limits for selected
+                      categories or tags.</li>
+                    <li><strong>BWL KB Search:</strong> Add the knowledge-base live search form.</li>
+                    <li><strong>BWL KB Tabify:</strong> Show featured, popular, recent, or random articles in tabs,
+                      including a vertical tab option.</li>
+                    <li><strong>BWL KB Submission:</strong> Add the inline form for submitting a knowledge-base
+                      question, with controls for its heading and layout.</li>
+                    <li><strong>KB Article Tree:</strong> Display hierarchical category and article navigation, with
+                      optional search and controls for empty categories and articles per category.</li>
+                  </ul>
+                </div>
+
+                <div id="rest_api_reference" class="section-block">
+                  <h2 class="block-title">BWL KB REST API Reference</h2>
+                  <p>The plugin provides a public, read-only API for published Knowledge Base content. WordPress remains
+                    the content source of truth.</p>
+                  <h3 class="block-title">Base URL</h3>
+                  <pre class="language-json"><code>/wp-json/bwl-kb/v1</code></pre>
+                  <p>All routes use <code>GET</code> and require no API key for public content. They do not expose
+                    create, update, or delete operations. Do not enable permissive CORS as an API authentication
+                    substitute; configure cross-origin access at the site/server layer for the specific frontend origin
+                    when needed.</p>
+                  <p>Use your site's full URL before the base path below. For example,
+                    <code>https://example.com/wp-json/bwl-kb/v1/articles</code>. These routes are separate from
+                    WordPress's standard REST routes for the knowledge-base post type.</p>
+
+                  <h3 class="block-title">Routes</h3>
+                  <table class="table table-bordered">
+                    <thead>
+                      <tr>
+                        <th>Route</th>
+                        <th>Purpose</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><code>/articles</code></td>
+                        <td>List articles; accepts pagination, ordering, category, and tag filters.</td>
+                      </tr>
+                      <tr>
+                        <td><code>/articles/{id}</code></td>
+                        <td>Retrieve one article by WordPress post ID.</td>
+                      </tr>
+                      <tr>
+                        <td><code>/search?q={query}</code></td>
+                        <td>Search articles. Queries must contain 2–200 characters.</td>
+                      </tr>
+                      <tr>
+                        <td><code>/categories</code></td>
+                        <td>List non-empty KB categories.</td>
+                      </tr>
+                      <tr>
+                        <td><code>/tags</code></td>
+                        <td>List non-empty KB tags.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+
+                  <h3 class="block-title">Collection parameters</h3>
+                  <ul class="square-list">
+                    <li><code>page</code>: 1-based page, default <code>1</code>.</li>
+                    <li><code>per_page</code>: results per page, default <code>10</code>, maximum <code>100</code>.</li>
+                    <li><code>category</code>: category slug; supported on <code>/articles</code> and
+                      <code>/search</code>.
+                    </li>
+                    <li><code>tag</code>: tag slug; supported on <code>/articles</code> and <code>/search</code>.</li>
+                    <li><code>orderby</code>: <code>date</code>, <code>modified</code>, <code>title</code>,
+                      <code>menu_order</code>, or <code>id</code> for article routes (default <code>date</code>).
+                      Taxonomy routes accept <code>name</code>, <code>slug</code>, <code>count</code>, <code>id</code>,
+                      or <code>term_id</code> (default <code>name</code>).
+                    </li>
+                    <li><code>order</code>: <code>asc</code> or <code>desc</code> (default <code>desc</code> for
+                      articles, <code>asc</code> for terms).</li>
+                  </ul>
+
+                  <p>Example requests:</p>
+                  <pre class="language-markup"><code>GET /wp-json/bwl-kb/v1/articles?page=1&amp;per_page=20&amp;category=installation
+GET /wp-json/bwl-kb/v1/articles/123
+GET /wp-json/bwl-kb/v1/search?q=installation&amp;per_page=10
+GET /wp-json/bwl-kb/v1/categories?page=1&amp;per_page=50
+GET /wp-json/bwl-kb/v1/tags</code></pre>
+
+                  <h3 class="block-title">Article response</h3>
+                  <p>Article lists return an array of article objects. The detail route returns one object with the same
+                    schema:</p>
+                  <pre class="language-json"><code>{
+  "id": 123,
+  "title": "Installing the Plugin",
+  "slug": "installing-the-plugin",
+  "url": "https://example.com/knowledge-base/installing-the-plugin/",
+  "featured_image": null,
+  "content": "&lt;p&gt;Article body from the WordPress editor.&lt;/p&gt;",
+  "excerpt": "Instructions for installing the plugin.",
+  "date": "2026-01-15T10:30:00",
+  "modified": "2026-02-02T12:00:00",
+  "categories": [{ "id": 8, "name": "Installation", "slug": "installation" }],
+  "tags": [{ "id": 21, "name": "Setup", "slug": "setup" }]
+}</code></pre>
+                  <p><code>content</code> is the saved editor content, not theme-rendered HTML. <code>excerpt</code> is
+                    the saved excerpt where present, otherwise generated from the article body. Only explicitly selected
+                    public fields are serialized; arbitrary post metadata is not returned.</p>
+                  <p>Search uses WordPress article search and the plugin's existing <code>posts_search</code> filter,
+                    including its configured title-only behavior. Search ordering follows <code>orderby</code> and
+                    <code>order</code> (default <code>date</code> descending). The existing live-search AJAX SQL path
+                    has additional ordering and multilingual integrations that are not shared by this API.
+                  </p>
+                  <p>Category and tag responses are arrays with <code>id</code>, <code>name</code>, <code>slug</code>,
+                    <code>description</code>, and <code>parent</code> fields. Empty terms are omitted.
+                  </p>
+
+                  <h3 class="block-title">Pagination and errors</h3>
+                  <p>Collection responses include standard WordPress headers <code>X-WP-Total</code> and
+                    <code>X-WP-TotalPages</code>.
+                  </p>
+                  <p>Invalid parameters use WordPress REST validation errors (HTTP <code>400</code>). Missing,
+                    unpublished, password-protected, or restricted articles return the same <code>404</code> response to
+                    avoid revealing their existence. Other WordPress REST errors use the standard
+                    <code>{ "code", "message", "data" }</code> error format.
+                  </p>
+
+                  <h3 class="block-title">Visibility</h3>
+                  <p>Only published <code>bwl_kb</code> articles without a post password are eligible. The API also
+                    applies the existing <code>bkb_rkb_query_filter</code> and <code>bkb_rkb_post_access</code>
+                    extension hooks when present. Categories and tags are limited to non-empty terms. The standard
+                    WordPress REST API for the CPT remains available independently because the CPT already has
+                    <code>show_in_rest</code> enabled.
+                  </p>
+                </div>
+
                 <!--  Developer Notes Block  -->
 
                 <div id="developer_notes" class="section-block">
@@ -2839,6 +3068,18 @@
                       </ul>
                     </div>
                   </div>
+                </div>
+
+                <div id="developer_testing" class="section-block">
+                  <h2 class="block-title">Development Testing</h2>
+                  <p>The plugin repository includes PHP and JavaScript unit tests, WordPress integration tests, and
+                    PHPStan static analysis. Run the available checks from the plugin directory:</p>
+                  <pre class="language-markup"><code>composer test:unit
+npm run test:unit:ci
+composer analyse</code></pre>
+                  <p>The WordPress integration suite uses a dedicated test database and a separate WordPress core
+                    checkout. In CI, Docker Compose provisions the database and WordPress files before running
+                    <code>composer test:integration</code>. Do not point integration tests at a live site database.</p>
                 </div>
 
                 <!--  Plugin Filters -->
