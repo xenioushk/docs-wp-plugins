@@ -59,12 +59,13 @@ $(function () {
     }
   }
   // Change only the version and date
-  var metaData = ["2.0.0", "25/06/2025"]
+  var metaData = ["2.0.1", "25/12/2026"]
   updateMetaInfo(metaData)
 
   // Just add a new row.
   var changeLogData = [
     // Add a new row below this comment.
+    ["2026, December, 25 - v 2.0.1", ["Added: Optional post-quiz feedback ratings and comments", "Updated: Quiz Results report to display ratings and comments", "Updated: Organized the BWL Poll admin menu and refreshed quiz documentation", "Updated: Quiz AJAX, Question Bank, dashboard, and importer documentation"]],
     ["2025, June, 25 - v 2.0.0", ["Updated: Plugin for WordPress 6.8.2", "Updated: Plugin translation .POT file"]],
     ["2023, August, 25 - v 1.1.3", ["Updated: Plugin translation .POT file"]],
   ]

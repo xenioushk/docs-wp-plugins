@@ -51,6 +51,8 @@
                                     <a class="nav-link scrollto" href="#add_new_poll">Add New Poll</a>
                                     <a class="nav-link scrollto" href="#all_polls_lists">All Polls Lists</a>
                                     <a class="nav-link scrollto" href="#quick_edit_and_reset_votes">Quick Edit and Reset Votes</a>
+                                    <a class="nav-link scrollto" href="#quiz_builder">Quiz Builder</a>
+                                    <a class="nav-link scrollto" href="#question_bank">Question Bank</a>
                                 </nav><!--//nav-->
 
                                 
@@ -355,6 +357,37 @@
                                     </div>
                                 </div><!--//section-block-->
 
+                                <div id="quiz_builder" class="section-block">
+                                    <h3 class="block-title">Create and Configure a Quiz</h3>
+                                    <p>The BWL Poll admin menu groups poll management and reports first, followed by Quiz Sets, Quiz Questions, Quiz Topics, Quiz Results, and Import Questions. Option Panel and Plugin Info are at the bottom of the menu.</p>
+                                    <p>Quiz sets use reusable questions from the Question Bank. In the WordPress admin menu, open <em>BWL Poll &gt; Quiz Sets</em> and add a quiz set.</p>
+                                    <ul class="square-list">
+                                        <li>Give the quiz set a title, then choose one or more topics and select the questions to include.</li>
+                                        <li>Use the quiz settings to control answer feedback, whether correct answers appear after submission, full-screen display, and an optional countdown timer. You can also enable a feedback prompt that appears after participants submit their final answers.</li>
+                                        <li>You can enable pause and save for logged-in participants and set a minimum correct answer count for each selected topic.</li>
+                                        <li>Additional settings let you choose the quiz layout and select a next quiz link to show with the result.</li>
+                                    </ul>
+                                    <p>Save or publish the quiz set, then copy its shortcode from the Quiz Sets list. Add it to a page or post:</p>
+                                    <p><code>[bpm_quiz id="123"]</code> (replace <code>123</code> with the quiz set ID).</p>
+                                    <p>To let participants view their attempts, add <code>[bpm_quiz_history]</code> to a page. Signed-in participants can continue a saved quiz; participants can retry incorrect answers when the quiz is available.</p>
+                                    <h4>Collect feedback and review results</h4>
+                                    <p>Enable <strong>Ask for feedback after the quiz</strong> in the quiz settings to invite participants to rate their experience from 1 to 5 and leave an optional comment after the result appears. They can skip the prompt. Each completed attempt can submit one response.</p>
+                                    <p>Open <em>BWL Poll &gt; Quiz Results</em> to review completed attempts. The Rating and Comment columns show submitted feedback alongside each participant's score and completion details.</p>
+                                </div>
+
+                                <div id="question_bank" class="section-block">
+                                    <h3 class="block-title">Question Bank and Topics</h3>
+                                    <ol class="square-list">
+                                        <li>Open <em>BWL Poll &gt; Quiz Topics</em> to create topics for organizing reusable questions.</li>
+                                        <li>Open <em>BWL Poll &gt; Quiz Questions</em> and add a question. Enter the question in the title and content fields.</li>
+                                        <li>In <strong>Answer and Scoring Details</strong>, add text or image answer options, select the correct answer, and optionally enter an explanation shown in the answer review.</li>
+                                        <li>Assign the question to one topic, then publish it. In a quiz set, select that topic to find and include the question.</li>
+                                    </ol>
+                                    <p>The Quiz Questions list includes a topic filter and shows which quiz sets use each question. Editing a published question updates the reusable question for every quiz set that includes it.</p>
+                                    <h4>Import questions</h4>
+                                    <p>To import questions in bulk, open <em>BWL Poll &gt; Import Questions</em> and upload a CSV or JSON file (up to 10 MB). Review the parsed questions and duplicate notices, choose a correct answer and quiz topic for each new question, then select <strong>Import</strong>. The importer accepts CSV headers such as <code>question_title</code>, <code>option_1</code>, <code>option_2</code>, and <code>correct_answer</code>; JSON may contain a question array directly or under a <code>questions</code> property. Use the sample downloads on the importer page as templates.</p>
+                                </div>
+
                             </section><!--//doc-section-->
                             
                             <!--  Plugin Shortcode Section -->
@@ -499,6 +532,11 @@
                                 <h2 class="section-title">Built-in Widgets:</h2>
                                 
                                 <div class="section-block">
+
+                                    <h3>Dashboard Overview</h3>
+                                    <p>
+                                        Administrators can review poll and quiz activity from the WordPress dashboard. The Poll Overview shows published poll statuses, today's vote total, and the most popular poll today. The Quiz Overview shows published quiz sets, total quiz attempts, and the average score. Use the links in each overview to open the corresponding reports.
+                                    </p>
 
                                     <div class="row">
                                         <div class="col-md-12 col-12">
@@ -967,4 +1005,4 @@
     <script type="text/javascript" src="assets/js/changelog.js"></script>    
     
 </body>
-</html> 
+</html>
