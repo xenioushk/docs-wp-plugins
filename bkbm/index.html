@@ -2923,11 +2923,13 @@
 
                 <div id="rest_api_reference" class="section-block">
                   <h2 class="block-title">BWL KB REST API Reference</h2>
-                  <p>The plugin provides a public, read-only API for published Knowledge Base content. WordPress remains
-                    the content source of truth.</p>
+                  <p>The plugin's custom public, read-only API for published Knowledge Base content is disabled by
+                    default. To enable it, open <strong>Options Panel → Advanced → REST API Settings</strong>, turn on
+                    <strong>Enable Plugin REST API</strong>, and save the options. Clear this checkbox to disable the
+                    plugin routes again.</p>
                   <h3 class="block-title">Base URL</h3>
                   <pre class="language-json"><code>/wp-json/bwl-kb/v1</code></pre>
-                  <p>All routes use <code>GET</code> and require no API key for public content. They do not expose
+                  <p>When enabled, all routes use <code>GET</code> and require no API key for public content. They do not expose
                     create, update, or delete operations. Do not enable permissive CORS as an API authentication
                     substitute; configure cross-origin access at the site/server layer for the specific frontend origin
                     when needed.</p>
