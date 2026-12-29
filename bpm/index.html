@@ -1,1034 +1,802 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <title>BWL Poll Manager WordPress Plugin Documentation</title>
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-<meta name="description" content="Learn how to create single and multiple answer polls with BWL Poll Manager, customize poll results, and display polls using shortcodes or widgets.">
-    <meta name="author" content="Md Mahbub Alam Khan">
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css"/>
-    <link rel="stylesheet" href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css"/>
-    
-</head> 
-
+<title>BWL Poll Manager WordPress Plugin Documentation</title>
+<!-- Meta -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<meta content="Learn how to create single and multiple answer polls with BWL Poll Manager, customize poll results, and display polls using shortcodes or widgets." name="description"/>
+<meta content="Md Mahbub Alam Khan" name="author"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
+<style>
+/* Documentation changelog toggle */
+#change_log .changelog-old,
+#changelog .changelog-old { display: none !important; }
+#change_log.change-log-expanded .changelog-old,
+#changelog.change-log-expanded .changelog-old { display: block !important; }
+#change_log .changelog-toggle,
+#changelog .changelog-toggle {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 1px solid #6c757d;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+</style>
+</head>
 <body class="body-green">
-    
-    <div class="page-wrapper">
-        
-        <!-- ******Header****** -->
-        <header id="header" class="header">
-            <div class="container">
-                <div class="branding">
-                    <h1 class="logo text-center">
-                        <a href="index.html">
-                            <span class="text-bold">BWL Poll Manager <br>WordPress Plugin Documentation</span>
-                        </a>
-                    </h1>
-                </div><!--//branding-->
-            </div><!--//container-->
-        </header><!--//header-->
-        
-        <div class="doc-wrapper">
-            <div class="container">
-
-                <div class="doc-body row">
-
-                    <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-                        <div id="doc-nav" class="doc-nav">
-
-                            <nav id="doc-menu" class="nav doc-menu flex-column sticky">
-                                <a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview & Installation</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#requirements">Requirements</a>
-                                    <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
-                                </nav><!--//nav-->
-
-                                <a class="nav-link scrollto sub-menu-sign" href="#operate_the_plugin">Operate The Plugin</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#add_new_poll">Add New Poll</a>
-                                    <a class="nav-link scrollto" href="#all_polls_lists">All Polls Lists</a>
-                                    <a class="nav-link scrollto" href="#quick_edit_and_reset_votes">Quick Edit and Reset Votes</a>
-                                    <a class="nav-link scrollto" href="#quiz_builder">Quiz Builder</a>
-                                    <a class="nav-link scrollto" href="#question_bank">Question Bank</a>
-                                </nav><!--//nav-->
-
-                                
-                                <a class="nav-link scrollto" href="#plugin_shortcodes_section">Plugin Shortcodes</a>
-
-                                <a class="nav-link scrollto sub-menu-sign" href="#setup_page_content_section">Plugin Option Panel</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#general_options">General Options</a>
-                                    <a class="nav-link scrollto" href="#theme_settings">Theme Settings</a>
-                                    <a class="nav-link scrollto" href="#advanced_settings">Advanced Settings</a>
-                                </nav><!--//nav-->
-                                
-                                <a class="nav-link scrollto" href="#built_in_widgets_section">Built-in Widgets</a>
-                                <a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support & Miscellaneous</a>
-                                
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
-                                    <a class="nav-link scrollto d-none" href="#faq_trouble_shoot">Troubleshooting</a>
-                                </nav>
-                                <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
-                                <a class="nav-link scrollto" href="#change_log">Change Log</a>
-                                <a class="nav-link scrollto" href="#source_credit">Source & Credit</a>
-
-                                <a class="nav-link scrollto sub-menu-sign" href="#theme_template_section">More Template & Themes</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#wordpress_themes">WordPress Themes</a>
-                                    <a class="nav-link scrollto" href="#wordpress_plugins">WordPress Plugins</a>
-                                    <a class="nav-link scrollto" href="#html5_templates">HTML5 Templates</a>
-                                </nav>
-                                
-                                <!-- <small><i>Doc Last Update:</i> 25/08/2023</small> -->
-                                <small><i>Doc Last Update:</i><span class="update">26/12/2026</span></small>
-
-                            </nav><!--//doc-menu-->
-
-                        </div>
-                    </div><!--//doc-sidebar-->
-
-                    <div class="doc-content col-md-9 col-12 order-1">
-
-                        <div class="content-inner">
-                            
-                            <!--  Plugin Overview & Installation -->
-
-                            <section id="plugin-overview-section" class="doc-section">
-                                
-                              
-                                <h2 class="section-title">About BWL Poll Manager</h2>
-                                
-                                <div class="section-block">
-                                    <ul class="square-list">
-                                        <li><strong>Version:</strong><span class="ver">2.0.1</span></li>
-                                        <li><strong>Recent Update:</strong> <span class="update">26/12/2026</span></li>
-                                        <li><strong>Release Date:</strong> 30/04/2014</li>
-                                        <li><strong>Premium Support:</strong> <a href="https://codecanyon.net/item/bwl-poll-manager/7787100/support/contact?ref=xenioushk" target='_blank'>Send Message</a></li>
-                                        <li><strong>Web Site: </strong><a href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
-                                        <li><strong>Developed By:</strong> bluewindlab </li>
-                                        <li><strong>Skype: </strong> bluewindlab</li>
-                                    </ul>                                    
-                                    <p>
+<div class="page-wrapper">
+<!-- ******Header****** -->
+<header class="header" id="header">
+<div class="container">
+<div class="branding">
+<h1 class="logo text-center">
+<a href="index.html">
+<span class="text-bold">BWL Poll Manager <br/>WordPress Plugin Documentation</span>
+</a>
+</h1>
+</div><!--//branding-->
+</div>
+</header>
+<div class="doc-wrapper">
+<div class="container">
+<div class="doc-body row">
+<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+<div class="doc-nav" id="doc-nav">
+<nav class="nav doc-menu flex-column sticky" id="doc-menu">
+<a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview &amp; Installation</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#requirements">Requirements</a>
+<a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#operate_the_plugin">Operate The Plugin</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#add_new_poll">Add New Poll</a>
+<a class="nav-link scrollto" href="#all_polls_lists">All Polls Lists</a>
+<a class="nav-link scrollto" href="#quick_edit_and_reset_votes">Quick Edit and Reset Votes</a>
+<a class="nav-link scrollto" href="#quiz_builder">Quiz Builder</a>
+<a class="nav-link scrollto" href="#question_bank">Question Bank</a>
+</nav>
+<a class="nav-link scrollto" href="#plugin_shortcodes_section">Plugin Shortcodes</a>
+<a class="nav-link scrollto sub-menu-sign" href="#setup_page_content_section">Plugin Option Panel</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#general_options">General Options</a>
+<a class="nav-link scrollto" href="#theme_settings">Theme Settings</a>
+<a class="nav-link scrollto" href="#advanced_settings">Advanced Settings</a>
+</nav>
+<a class="nav-link scrollto" href="#built_in_widgets_section">Built-in Widgets</a>
+<a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &amp; Miscellaneous</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
+<a class="nav-link scrollto d-none" href="#faq_trouble_shoot">Troubleshooting</a>
+</nav>
+<a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
+<a class="nav-link scrollto" href="#change_log">Change Log</a>
+<a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+<a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
+<!-- <small><i>Doc Last Update:</i> 12/29/202612/29/2026</small> -->
+<small><i>Doc Last Update:</i>12/29/2026<span J/29/2026</span></small>
+</nav><!--//doc-menu-->
+</div>
+</div><!--//doc-sidebar-->
+<div class="doc-content col-md-9 col-12 order-1">
+<div class="content-inner">
+<!--  Plugin Overview & Installation -->
+<section class="doc-section" id="plugin-overview-section">
+<h2 class="section-title">About BWL Poll Manager</h2>
+<div class="section-block">
+<ul class="square-list">
+<li><strong>Version:</strong><span class="ver">2.0.1</span></li>
+<li><strong>Recent Update:</strong> <span J/29/2026</span></li>
+<li><strong>Release Date:</strong> 30/04/2014</li>
+<li><strong>Premium Support:</strong> <a href="https://codecanyon.net/item/bwl-poll-manager/7787100/support/contact?ref=xenioushk" target="_blank">Send Message</a></li>
+<li><strong>Web Site: </strong><a href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
+<li><strong>Developed By:</strong> bluewindlab </li>
+<li><strong>Skype: </strong> bluewindlab</li>
+</ul>
+<p>
                                         If you like this plugin, please spare a minute to <a href="https://1.envato.market/bpm-wp" target="_blank">rate <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></a> it.
                                     </p>
-                                
-                                
-                                <h3 class="block-title">Plugin Overview</h3>
-                                <p>
+<h3 class="block-title">Plugin Overview</h3>
+<p>
                                     BWL Poll Manager provide you a great way to create unlimited custom poll system for your WordPress powered web site. 
                                     You can easily create unlimited numbers of custom poll with unlimited options and 
                                     then use them via Shortcode any where of your web site like page, post or inside custom posts.
                                 </p>
-
-                                <p>
+<p>
                                     This plugin comes with a built-in widget feature that allows you to show poll interface in sidebar areas. 
                                     We are using WordPress popular custom meta box and custom post type technology to provide maximum flexibility. 
-                                </p>     
-
-                                <p>
+                                </p>
+<p>
                                     Easy and quick interface will gives you a great user experience to create polls, sort options and
                                     add unlimited no of colors in your poll interface. Checkout our plugin outlook in WordPress site-
 
                                 </p>
-                                
-                                <h3 class="block-title">Single Answer Poll</h3>
-                                <div class="doc-img-box text-left">
-                                    <a href="img/overview/0_poll_result_default.png"  class="venobox">
-                                        <img class="img-fluid" src="img/overview/0_poll_result_default.png" alt="Single Answer Poll: poll result default (step 0) screenshot" />
-                                    </a>
-                                </div>
-
-
-                                <h3 class="block-title">Multiple Answer Poll</h3>
-                                <div class="doc-img-box text-left">
-                                    <a href="img/overview/1_multi_answer_poll.png"  class="venobox">
-                                        <img class="img-fluid" src="img/overview/1_multi_answer_poll.png" alt="Multiple Answer Poll: multi answer poll (step 1) screenshot" />
-                                    </a>
-                                </div>
-
-                                <h3 class="block-title">Poll Results( Animated Bar )</h3>
-
-                                <div class="doc-img-box text-left">
-                                    <a href="img/overview/2_poll_result_animated_bar.png"  class="venobox">
-                                        <img class="img-fluid" src="img/overview/2_poll_result_animated_bar.png" alt="Poll Results( Animated Bar ): poll result animated bar (step 2) screenshot" />
-                                    </a>
-                                </div>
-
-                                <h3 class="block-title">Poll Results( Animated Chart )</h3>
-                                <div class="doc-img-box text-left">
-                                    <a href="img/overview/3_poll_result_animated_chart.png"  class="venobox">
-                                        <img class="img-fluid" src="img/overview/3_poll_result_animated_chart.png" alt="Poll Results( Animated Chart ): poll result animated chart (step 3) screenshot" />
-                                    </a>
-                                </div>
-
-                                <h3 class="block-title">Poll Results( Glossy CSS3 Bar )</h3>
-                                <div class="doc-img-box text-left">
-                                    <a href="img/overview/4_poll_result_flat_bar.png"  class="venobox">
-                                        <img class="img-fluid" src="img/overview/4_poll_result_flat_bar.png" alt="Poll Results( Glossy CSS3 Bar ): poll result flat bar screenshot" />
-                                    </a>
-                                </div>
-                                
-                                </div>
-                                
-                            </section><!--//doc-section-->
-
-                            <!--  Installation Section -->
-
-                            <section id="installation-section" class="doc-section">
-
-                                <div id="requirements"  class="section-block">
-                                    <h3 class="block-title">Installation Requirements</h3>
-                                    <p>
+<h3 class="block-title">Single Answer Poll</h3>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/0_poll_result_default.png">
+<img alt="Single Answer Poll: poll result default (step 0) screenshot" class="img-fluid" src="img/overview/0_poll_result_default.png"/>
+</a>
+</div>
+<h3 class="block-title">Multiple Answer Poll</h3>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/1_multi_answer_poll.png">
+<img alt="Multiple Answer Poll: multi answer poll (step 1) screenshot" class="img-fluid" src="img/overview/1_multi_answer_poll.png"/>
+</a>
+</div>
+<h3 class="block-title">Poll Results( Animated Bar )</h3>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/2_poll_result_animated_bar.png">
+<img alt="Poll Results( Animated Bar ): poll result animated bar (step 2) screenshot" class="img-fluid" src="img/overview/2_poll_result_animated_bar.png"/>
+</a>
+</div>
+<h3 class="block-title">Poll Results( Animated Chart )</h3>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/3_poll_result_animated_chart.png">
+<img alt="Poll Results( Animated Chart ): poll result animated chart (step 3) screenshot" class="img-fluid" src="img/overview/3_poll_result_animated_chart.png"/>
+</a>
+</div>
+<h3 class="block-title">Poll Results( Glossy CSS3 Bar )</h3>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/4_poll_result_flat_bar.png">
+<img alt="Poll Results( Glossy CSS3 Bar ): poll result flat bar screenshot" class="img-fluid" src="img/overview/4_poll_result_flat_bar.png"/>
+</a>
+</div>
+</div>
+</section>
+<!--  Installation Section -->
+<section class="doc-section" id="installation-section">
+<div class="section-block" id="requirements">
+<h3 class="block-title">Installation Requirements</h3>
+<p>
                                         You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly recommended that you always use the latest stable version of WordPress to ensure 
                                         all known bugs and security issues are fixed. Other requirements:
                                     </p>
-                                    <ul class="square-list">
-                                        <li>PHP version 7.3 or greater.</li>
-                                        <li>MySQL version 5.0.15 or greater.</li>
-                                    </ul>
-
-                                </div><!--//section-block-->
-
-                                <div id="installation_steps"  class="section-block">
-
-                                    <div class="row">
-                                        
-                                        <div class="col-md-12 col-12">
-
-                                            <h3 class="block-title">Installation Steps</h3>
-                                            <p>To install a plugin, you must first upload the plugin files and then activate the plugin. The plugin files can be uploaded in two ways:</p>
-                                            <ul>
-                                                <li><strong>FTP Upload:</strong> Using your FTP client, upload the non-zipped plugin folder into the <strong>/wp-content/plugins/</strong> folder on your server.</li>
-                                                <li><strong>WordPress Upload:</strong> Navigate to <strong>Plugins >> Add New >> Upload</strong>. Go to browse, and select the zipped plugin folder. 
+<ul class="square-list">
+<li>PHP version 7.3 or greater.</li>
+<li>MySQL version 5.0.15 or greater.</li>
+</ul>
+</div>
+<div class="section-block" id="installation_steps">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Installation Steps</h3>
+<p>To install a plugin, you must first upload the plugin files and then activate the plugin. The plugin files can be uploaded in two ways:</p>
+<ul>
+<li><strong>FTP Upload:</strong> Using your FTP client, upload the non-zipped plugin folder into the <strong>/wp-content/plugins/</strong> folder on your server.</li>
+<li><strong>WordPress Upload:</strong> Navigate to <strong>Plugins &gt;&gt; Add New &gt;&gt; Upload</strong>. Go to browse, and select the zipped plugin folder. 
                                                     Hit "Install Now" and the plugin will be uploaded and installed.</li>
-                                            </ul>
-
-                                            <p>
-                                                <strong class="steps">Step 01:</strong> 
-                                                Go to WP admin dashboard and click on <em>Plugins >> Add New</em>.
+</ul>
+<p>
+<strong class="steps">Step 01:</strong> 
+                                                Go to WP admin dashboard and click on <em>Plugins &gt;&gt; Add New</em>.
                                             </p>
-                                            <div class="doc-img-box text-left">
-                                                <img class="img-fluid" src="img/installation/1.jpg" alt="Installation Steps (step 1) screenshot" />
-                                            </div>
-
-                                            <p>
-                                                <strong class="steps">Step 02:</strong>
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 1) screenshot" class="img-fluid" src="img/installation/1.jpg"/>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                                                 Click on <em> Upload Plugin</em> and upload 'bwl-poll-manager.zip' file. Finally, click <strong>Install Now</strong> button.
                                             </p>
-
-                                            <div class="doc-img-box text-left">
-                                                <img class="img-fluid" src="img/installation/2.jpg" alt="Installation Steps (step 2) screenshot" />
-                                            </div>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 03:</strong>
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 2) screenshot" class="img-fluid" src="img/installation/2.jpg"/>
+</div>
+<p>
+<strong class="steps">Step 03:</strong>
                                                 Once plugin successfully uploaded in the server, you will get a message to activate it. Click on <b>Activate Plugin</b> Link and plugin will be ready to use .
                                                 After activating the plugin, you will be redirected in plugins page of the WordPress admin panel, and you will get newly installed <strong>BWL Poll Manager Plugin</strong> in there.
                                             </p>
-
-                                            <div class="doc-img-box text-left">
-                                                <img class="img-fluid" src="img/installation/3.jpg" alt="Installation Steps (step 3) screenshot" />
-                                            </div>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 04:</strong> 
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 3) screenshot" class="img-fluid" src="img/installation/3.jpg"/>
+</div>
+<p>
+<strong class="steps">Step 04:</strong> 
                                                 Now you are ready to use BWL Poll Manager Plugin! In left sidebar menu, you will see a new section like the following screenshot.
                                             </p>
-
-                                            <div class="doc-img-box text-left">
-                                                <img class="img-fluid" src="img/installation/4.jpg" alt="Installation Steps (step 4) screenshot" />
-                                            </div>
-
-                                        </div>
-                                        
-                                    </div>
-
-                                </div><!--//section-block-->
-
-                            </section><!--//doc-section-->
-
-                            <!--  Operate The Plugin Section -->
-
-                            <section id="operate_the_plugin" class="doc-section">
-
-                                <h2 class="section-title">Operate The Plugin</h2>
-                                <p>
-                                    <strong>BWL Poll Manager</strong> WordPress plugin comes with zero coding knowledge requirements. 
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 4) screenshot" class="img-fluid" src="img/installation/4.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Operate The Plugin Section -->
+<section class="doc-section" id="operate_the_plugin">
+<h2 class="section-title">Operate The Plugin</h2>
+<p>
+<strong>BWL Poll Manager</strong> WordPress plugin comes with zero coding knowledge requirements. 
                                     So, simply provide the information of poll title, include all the options for that particular poll, and you are ready to go.
                                     Take a look at the following step by step process to create a new poll for the site.
                                 </p>
-
-                                <div id="add_new_poll"  class="section-block">
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Add New Poll:</h3>
-
-                                            <p>
-                                                <strong class="steps">Step 01:</strong> 
-                                                Login to the site <em>Admin panel</em> and navigate to <em>BWL Poll >> Add New Poll</em> from the menu.
+<div class="section-block" id="add_new_poll">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Add New Poll:</h3>
+<p>
+<strong class="steps">Step 01:</strong> 
+                                                Login to the site <em>Admin panel</em> and navigate to <em>BWL Poll &gt;&gt; Add New Poll</em> from the menu.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 02:</strong> 
+<p>
+<strong class="steps">Step 02:</strong> 
                                                 Firstly, add the Poll title in top text filed. Example- <em>What is your favourite CMS?"</em>. 
                                                 Note that, this text will display as a <em>Poll title</em>. Additionally, you will get that title in the <em>Shortcode Editor</em> ,and it helps to choose and insert the required poll from the list much quicker manner.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 03:</strong> 
-                                                <em>Add Poll Options</em> section provides the facility to <strong>add unlimited number of Options</strong> for a Poll. Also, customize the options position easily using drag & drop feature.
+<p>
+<strong class="steps">Step 03:</strong>
+<em>Add Poll Options</em> section provides the facility to <strong>add unlimited number of Options</strong> for a Poll. Also, customize the options position easily using drag &amp; drop feature.
                                             </p>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 04:</strong><em>Answer Type Settings</em> section provides the option to create <strong>Single Answer</strong> & <strong>Multiple Answers</strong> Poll.
+<p>
+<strong class="steps">Step 04:</strong><em>Answer Type Settings</em> section provides the option to create <strong>Single Answer</strong> &amp; <strong>Multiple Answers</strong> Poll.
                                                 Moreover, you will be able to <strong>set the maximum number</strong> of answers submission by the user for <em>Multiple Answers</em> Poll.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 04:</strong> 
-                                                <em>Background Settings</em> section contains the options to add custom colors for <strong>Poll Background</strong>, <strong>Question Background</strong> and <strong>Bar Background</strong>. 
+<p>
+<strong class="steps">Step 04:</strong>
+<em>Background Settings</em> section contains the options to add custom colors for <strong>Poll Background</strong>, <strong>Question Background</strong> and <strong>Bar Background</strong>. 
                                                 You can also add customize the border color of poll interface.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 05:</strong> <em>Advanced Settings</em> section comes with RTL(Right to Left) feature to support Arabic language. 
+<p>
+<strong class="steps">Step 05:</strong> <em>Advanced Settings</em> section comes with RTL(Right to Left) feature to support Arabic language. 
                                                 Additionally, you will get options to <em>Hide the result</em>, <em>Disable Share Button</em>, <em>Enable Login Requirement</em>, <em>Multiple Vote Settings</em>, <em>Set custom date range</em>, etc.
                                             </p>
-
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/operate/1_add_new_poll.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/operate/1_add_new_poll.png" alt="Add New Poll (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div><!--//section-block-->
-                                
-                                
-                                <div id="all_polls_lists"  class="section-block">
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">All Polls Lists:</h3>
-                                             <p>
-                                                <strong class="steps">Step 01:</strong> 
-                                                Login to the site <em>Admin panel</em> and navigate to <em>BWL Poll >> All Poll</em> from the menu.
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/operate/1_add_new_poll.png">
+<img alt="Add New Poll (step 1) screenshot" class="img-fluid" src="img/operate/1_add_new_poll.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="all_polls_lists">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">All Polls Lists:</h3>
+<p>
+<strong class="steps">Step 01:</strong> 
+                                                Login to the site <em>Admin panel</em> and navigate to <em>BWL Poll &gt;&gt; All Poll</em> from the menu.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 02:</strong> 
+<p>
+<strong class="steps">Step 02:</strong> 
                                                 Here you will get all the polls listed in your site.
                                                 This area show the <em>poll title</em>, <em>shortcode</em>, <em>no of options</em>, <em>Poll Type</em>, <em>no of votes</em>, <em>Theme</em> and <em>poll status</em>.
                                             </p>
-
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/operate/2_all_polls _lists.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/operate/2_all_polls _lists.png" alt="All Polls Lists: all polls  lists (step 2) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div><!--//section-block-->
-                                
-                                <div id="quick_edit_and_reset_votes"  class="section-block">
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Quick Edit and Reset Votes:</h3>
-                                            <p>
-                                                <strong class="steps">Step 01:</strong> 
-                                                Login to the site <em>Admin panel</em> and navigate to <em>BWL Poll >> All Poll</em> from the menu.
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/operate/2_all_polls _lists.png">
+<img alt="All Polls Lists: all polls  lists (step 2) screenshot" class="img-fluid" src="img/operate/2_all_polls _lists.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="quick_edit_and_reset_votes">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Quick Edit and Reset Votes:</h3>
+<p>
+<strong class="steps">Step 01:</strong> 
+                                                Login to the site <em>Admin panel</em> and navigate to <em>BWL Poll &gt;&gt; All Poll</em> from the menu.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 02:</strong> 
+<p>
+<strong class="steps">Step 02:</strong> 
                                                 Next,  click on the <em>quick edit</em> option of any poll, and select <em>Yes</em> From
                                                 <strong>Reset Poll Votes</strong> drop down. Finally, click on the <em>Update</em> button. Now, the poll votes has been reseted, and will start it's count from zero.
                                             </p>
-
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/operate/3_quick_edit.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/operate/3_quick_edit.png" alt="Quick Edit and Reset Votes (step 3) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div><!--//section-block-->
-
-                                <div id="quiz_builder" class="section-block">
-                                    <h3 class="block-title">Create and Configure a Quiz</h3>
-                                    <p>The BWL Poll admin menu groups poll management and reports first, followed by Quiz Sets, Quiz Questions, Quiz Topics, Quiz Results, and Import Questions. Option Panel and Plugin Info are at the bottom of the menu.</p>
-                                    <p>Quiz sets use reusable questions from the Question Bank. In the WordPress admin menu, open <em>BWL Poll &gt; Quiz Sets</em> and add a quiz set.</p>
-                                    <ul class="square-list">
-                                        <li>Give the quiz set a title, then choose one or more topics and select the questions to include.</li>
-                                        <li>Use the quiz settings to control answer feedback, whether correct answers appear after submission, full-screen display, and an optional countdown timer. You can also enable a feedback prompt that appears after participants submit their final answers.</li>
-                                        <li>You can enable pause and save for logged-in participants and set a minimum correct answer count for each selected topic.</li>
-                                        <li>Additional settings let you choose the quiz layout and select a next quiz link to show with the result.</li>
-                                    </ul>
-                                    <p>Save or publish the quiz set, then copy its shortcode from the Quiz Sets list. Add it to a page or post:</p>
-                                    <p><code>[bpm_quiz id="123"]</code> (replace <code>123</code> with the quiz set ID).</p>
-                                    <p>To let participants view their attempts, add <code>[bpm_quiz_history]</code> to a page. Signed-in participants can continue a saved quiz; participants can retry incorrect answers when the quiz is available.</p>
-                                    <h4>Collect feedback and review results</h4>
-                                    <p>Enable <strong>Ask for feedback after the quiz</strong> in the quiz settings to invite participants to rate their experience from 1 to 5 and leave an optional comment after the result appears. They can skip the prompt. Each completed attempt can submit one response.</p>
-                                    <p>Open <em>BWL Poll &gt; Quiz Results</em> to review completed attempts. The Rating and Comment columns show submitted feedback alongside each participant's score and completion details.</p>
-                                </div>
-
-                                <div id="question_bank" class="section-block">
-                                    <h3 class="block-title">Question Bank and Topics</h3>
-                                    <ol class="square-list">
-                                        <li>Open <em>BWL Poll &gt; Quiz Topics</em> to create topics for organizing reusable questions.</li>
-                                        <li>Open <em>BWL Poll &gt; Quiz Questions</em> and add a question. Enter the question in the title and content fields.</li>
-                                        <li>In <strong>Answer and Scoring Details</strong>, add text or image answer options, select the correct answer, and optionally enter an explanation shown in the answer review.</li>
-                                        <li>Assign the question to one topic, then publish it. In a quiz set, select that topic to find and include the question.</li>
-                                    </ol>
-                                    <p>The Quiz Questions list includes a topic filter and shows which quiz sets use each question. Editing a published question updates the reusable question for every quiz set that includes it.</p>
-                                    <h4>Import questions</h4>
-                                    <p>To import questions in bulk, open <em>BWL Poll &gt; Import Questions</em> and upload a CSV or JSON file (up to 10 MB). Review the parsed questions and duplicate notices, choose a correct answer and quiz topic for each new question, then select <strong>Import</strong>. The importer accepts CSV headers such as <code>question_title</code>, <code>option_1</code>, <code>option_2</code>, and <code>correct_answer</code>; JSON may contain a question array directly or under a <code>questions</code> property. Use the sample downloads on the importer page as templates.</p>
-                                </div>
-
-                            </section><!--//doc-section-->
-                            
-                            <!--  Plugin Shortcode Section -->
-
-                            <section id="plugin_shortcodes_section" class="doc-section">
-                                
-                                <!--  Plugin Shortcode Intro -->
-
-                                <div class="section-block">
-                                    <h2 class="section-title">Plugin Shortcodes</h2>
-
-                                    <p>
-                                        <strong> BWL Poll Manager</strong> WordPress plugin provides the maximum flexibility to add shortcodes in a <em>page</em>, <em>post</em> or <em>Widget areas</em> of a site. 
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/operate/3_quick_edit.png">
+<img alt="Quick Edit and Reset Votes (step 3) screenshot" class="img-fluid" src="img/operate/3_quick_edit.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="quiz_builder">
+<h3 class="block-title">Create and Configure a Quiz</h3>
+<p>The BWL Poll admin menu groups poll management and reports first, followed by Quiz Sets, Quiz Questions, Quiz Topics, Quiz Results, and Import Questions. Option Panel and Plugin Info are at the bottom of the menu.</p>
+<p>Quiz sets use reusable questions from the Question Bank. In the WordPress admin menu, open <em>BWL Poll &gt; Quiz Sets</em> and add a quiz set.</p>
+<ul class="square-list">
+<li>Give the quiz set a title, then choose one or more topics and select the questions to include.</li>
+<li>Use the quiz settings to control answer feedback, whether correct answers appear after submission, full-screen display, and an optional countdown timer. You can also enable a feedback prompt that appears after participants submit their final answers.</li>
+<li>You can enable pause and save for logged-in participants and set a minimum correct answer count for each selected topic.</li>
+<li>Additional settings let you choose the quiz layout and select a next quiz link to show with the result.</li>
+</ul>
+<p>Save or publish the quiz set, then copy its shortcode from the Quiz Sets list. Add it to a page or post:</p>
+<p><code>[bpm_quiz id="123"]</code> (replace <code>123</code> with the quiz set ID).</p>
+<p>To let participants view their attempts, add <code>[bpm_quiz_history]</code> to a page. Signed-in participants can continue a saved quiz; participants can retry incorrect answers when the quiz is available.</p>
+<h4>Collect feedback and review results</h4>
+<p>Enable <strong>Ask for feedback after the quiz</strong> in the quiz settings to invite participants to rate their experience from 1 to 5 and leave an optional comment after the result appears. They can skip the prompt. Each completed attempt can submit one response.</p>
+<p>Open <em>BWL Poll &gt; Quiz Results</em> to review completed attempts. The Rating and Comment columns show submitted feedback alongside each participant's score and completion details.</p>
+</div>
+<div class="section-block" id="question_bank">
+<h3 class="block-title">Question Bank and Topics</h3>
+<ol class="square-list">
+<li>Open <em>BWL Poll &gt; Quiz Topics</em> to create topics for organizing reusable questions.</li>
+<li>Open <em>BWL Poll &gt; Quiz Questions</em> and add a question. Enter the question in the title and content fields.</li>
+<li>In <strong>Answer and Scoring Details</strong>, add text or image answer options, select the correct answer, and optionally enter an explanation shown in the answer review.</li>
+<li>Assign the question to one topic, then publish it. In a quiz set, select that topic to find and include the question.</li>
+</ol>
+<p>The Quiz Questions list includes a topic filter and shows which quiz sets use each question. Editing a published question updates the reusable question for every quiz set that includes it.</p>
+<h4>Import questions</h4>
+<p>To import questions in bulk, open <em>BWL Poll &gt; Import Questions</em> and upload a CSV or JSON file (up to 10 MB). Review the parsed questions and duplicate notices, choose a correct answer and quiz topic for each new question, then select <strong>Import</strong>. The importer accepts CSV headers such as <code>question_title</code>, <code>option_1</code>, <code>option_2</code>, and <code>correct_answer</code>; JSON may contain a question array directly or under a <code>questions</code> property. Use the sample downloads on the importer page as templates.</p>
+</div>
+</section>
+<!--  Plugin Shortcode Section -->
+<section class="doc-section" id="plugin_shortcodes_section">
+<!--  Plugin Shortcode Intro -->
+<div class="section-block">
+<h2 class="section-title">Plugin Shortcodes</h2>
+<p>
+<strong> BWL Poll Manager</strong> WordPress plugin provides the maximum flexibility to add shortcodes in a <em>page</em>, <em>post</em> or <em>Widget areas</em> of a site. 
                                         Plugin automatically integrate a shortcode panel with the WordPress editor. Please check the following screenshot.
                                     </p>
-
-                                    <div class="doc-img-box">
-                                        <img class="img-fluid" src="img/shortcode/1.png" alt="Plugin Shortcodes (step 1) screenshot"/>
-                                    </div>
-                                    
-                                    <p>
+<div class="doc-img-box">
+<img alt="Plugin Shortcodes (step 1) screenshot" class="img-fluid" src="img/shortcode/1.png"/>
+</div>
+<p>
                                         Next, you will get a drop-down list of polls added in your system. Select required one and click on the <em>Add Shortcode</em> button.
                                         Poll shortcode will be inserted automatically in text editor.
                                     </p>
-
-                                    <h3 class="block-title">BPM Blocks</h3>
-                                    <p>The Gutenberg editor includes a <strong>BPM Blocks</strong> category for BWL Poll Manager blocks. Add the <strong>BWL Poll</strong> block and choose a published poll in its settings. The editor preview shows the poll title, question type, and number of options.</p>
-                                    <p>Poll block settings let you show or hide results after voting, show or hide vote counts, and hide the poll after a vote is submitted. These settings apply to that block instance. Polls with RTL support enabled align their question and options for right-to-left reading.</p>
-                                    
-                                    <div class="doc-img-box">
-                                        <img class="img-fluid" src="img/shortcode/2_available_poll.png" alt="Plugin Shortcodes: available poll (step 2) screenshot"/>
-                                    </div>
-                                    
-                                    <h3 class="block-title">Random Poll:</h3>
-
-                                    <p>If you want to display random poll, then click on the <em>Show Random Poll</em> check box and plugin will show poll randomly.</p>
-                                    
-                                    <div class="doc-img-box">
-                                        <img class="img-fluid" src="img/shortcode/3_random_poll.png" alt="Random Poll (step 3) screenshot"/>
-                                    </div>
-                                    
-                                    <h3 class="block-title">Random Option:</h3>
-                                    
-                                    <p>If you want to display random options, then click on the <em>Show Random Options</em> check box and plugin will show options randomly of a poll.</p>
-                                    
-                                    <div class="doc-img-box">
-                                        <img class="img-fluid" src="img/shortcode/4_random_options.png" alt="Random Option: random options (step 4) screenshot"/>
-                                    </div>
-                                    
-                                </div>
-                                
-
-                            </section><!--//doc-section-->
-
-                            <!--  Plugin Option Panel Section -->
-
-                            <section id="setup_page_content_section" class="doc-section">
-
-                                <h2 class="section-title">Plugin Option Panel</h2>
-                                
-                                <!-- General Options  -->
-                                
-                                <div id="general_options"  class="section-block">
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">General Options:</h3>
-                                            <ul class="square-list">
-                                                <li><strong>Load Font Awesome:</strong> If the theme already load the <em>Font Awesome Icon</em> set then turn the option to <strong>OFF</strong>.</li>
-                                                <li><strong>Display Poll In Modal Window:</strong> Turn this option <em>ON</em>, allows you to set a poll in the <strong>Animated Modal Window</strong>. You can set the custom delay of modal window appearance.</li>
-                                                <li><strong>Set Poll Custom Fonts:</strong> By default plugin uses theme fonts and it styles. However, turn this option <em>ON</em> allows you to set custom font size of <em>title</em>, <em>options</em> and <em>button</em>.</li>
-                                            </ul>
-                                            
-                                            
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/options/general/1_general_options.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/options/general/1_general_options.png" alt="General Options (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div><!--//section-block-->
-                                
-                                <!-- Theme Settings  -->
-                                
-                                <div id="theme_settings"  class="section-block">
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Theme Settings:</h3>
-                                            <ul class="square-list">
-                                                <li><strong>Notification Background:</strong> Set custom color of notification background.</li>
-                                                <li><strong>Notification Text Color:</strong> Set custom color of notification text.</li>
-                                            </ul> 
-
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/options/theme/1_theme_settings.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/options/theme/1_theme_settings.png" alt="Theme Settings (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-                                            <p><strong>Output:</strong></p>
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/options/theme/1_theme_output.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/options/theme/1_theme_output.png" alt="Theme Settings: theme output (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div><!--//section-block-->
-                                
-                                <!-- Advanced Settings  -->
-                                
-                                <div id="advanced_settings"  class="section-block">
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Advanced Settings:</h3>
-                                            <ul class="square-list">
-                                                <li>
-                                                    <strong>Custom Slug:</strong> You can display each poll in a single page and add custom slug for that single page. 
-                                                    Once you change the slug, go to <em>Settings >> Permalinks</em> and click on the <em>Save</em> button.
+<h3 class="block-title">BPM Blocks</h3>
+<p>The Gutenberg editor includes a <strong>BPM Blocks</strong> category for BWL Poll Manager blocks. Add the <strong>BWL Poll</strong> block and choose a published poll in its settings. The editor preview shows the poll title, question type, and number of options.</p>
+<p>Poll block settings let you show or hide results after voting, show or hide vote counts, and hide the poll after a vote is submitted. These settings apply to that block instance. Polls with RTL support enabled align their question and options for right-to-left reading.</p>
+<div class="doc-img-box">
+<img alt="Plugin Shortcodes: available poll (step 2) screenshot" class="img-fluid" src="img/shortcode/2_available_poll.png"/>
+</div>
+<h3 class="block-title">Random Poll:</h3>
+<p>If you want to display random poll, then click on the <em>Show Random Poll</em> check box and plugin will show poll randomly.</p>
+<div class="doc-img-box">
+<img alt="Random Poll (step 3) screenshot" class="img-fluid" src="img/shortcode/3_random_poll.png"/>
+</div>
+<h3 class="block-title">Random Option:</h3>
+<p>If you want to display random options, then click on the <em>Show Random Options</em> check box and plugin will show options randomly of a poll.</p>
+<div class="doc-img-box">
+<img alt="Random Option: random options (step 4) screenshot" class="img-fluid" src="img/shortcode/4_random_options.png"/>
+</div>
+</div>
+</section>
+<!--  Plugin Option Panel Section -->
+<section class="doc-section" id="setup_page_content_section">
+<h2 class="section-title">Plugin Option Panel</h2>
+<!-- General Options  -->
+<div class="section-block" id="general_options">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">General Options:</h3>
+<ul class="square-list">
+<li><strong>Load Font Awesome:</strong> If the theme already load the <em>Font Awesome Icon</em> set then turn the option to <strong>OFF</strong>.</li>
+<li><strong>Display Poll In Modal Window:</strong> Turn this option <em>ON</em>, allows you to set a poll in the <strong>Animated Modal Window</strong>. You can set the custom delay of modal window appearance.</li>
+<li><strong>Set Poll Custom Fonts:</strong> By default plugin uses theme fonts and it styles. However, turn this option <em>ON</em> allows you to set custom font size of <em>title</em>, <em>options</em> and <em>button</em>.</li>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/general/1_general_options.png">
+<img alt="General Options (step 1) screenshot" class="img-fluid" src="img/options/general/1_general_options.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Theme Settings  -->
+<div class="section-block" id="theme_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Theme Settings:</h3>
+<ul class="square-list">
+<li><strong>Notification Background:</strong> Set custom color of notification background.</li>
+<li><strong>Notification Text Color:</strong> Set custom color of notification text.</li>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/theme/1_theme_settings.png">
+<img alt="Theme Settings (step 1) screenshot" class="img-fluid" src="img/options/theme/1_theme_settings.png"/>
+</a>
+</div>
+<p><strong>Output:</strong></p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/theme/1_theme_output.png">
+<img alt="Theme Settings: theme output (step 1) screenshot" class="img-fluid" src="img/options/theme/1_theme_output.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Advanced Settings  -->
+<div class="section-block" id="advanced_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Advanced Settings:</h3>
+<ul class="square-list">
+<li>
+<strong>Custom Slug:</strong> You can display each poll in a single page and add custom slug for that single page. 
+                                                    Once you change the slug, go to <em>Settings &gt;&gt; Permalinks</em> and click on the <em>Save</em> button.
                                                 </li>
-                                                <li>
-                                                    <strong>Custom CSS:</strong> Add custom CSS code in this box and it will stored in to database.
+<li>
+<strong>Custom CSS:</strong> Add custom CSS code in this box and it will stored in to database.
                                                 </li>
-                                            </ul> 
-
-                                            <div class="doc-img-box text-left">
-                                                <a href="img/options/advance/1_advanced_settings.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/options/advance/1_advanced_settings.png" alt="Advanced Settings (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div><!--//section-block-->
-
-                            </section><!--//doc-section-->
-
-                            <!--  Built-in Widgets Section -->
-
-                            <section id="built_in_widgets_section" class="doc-section">
-
-                                <h2 class="section-title">Built-in Widgets:</h2>
-                                
-                                <div class="section-block">
-
-                                    <h3>Dashboard Overview</h3>
-                                    <p>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/advance/1_advanced_settings.png">
+<img alt="Advanced Settings (step 1) screenshot" class="img-fluid" src="img/options/advance/1_advanced_settings.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Built-in Widgets Section -->
+<section class="doc-section" id="built_in_widgets_section">
+<h2 class="section-title">Built-in Widgets:</h2>
+<div class="section-block">
+<h3>Dashboard Overview</h3>
+<p>
                                         Administrators can review poll and quiz activity from the WordPress dashboard. The Poll Overview shows published poll statuses, today's vote total, and the most popular poll today. The Quiz Overview shows published quiz sets, total quiz attempts, and the average score. Use the links in each overview to open the corresponding reports.
                                     </p>
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-
-                                            <p>
-                                                You can easily show polls in sidebar by using Widget option. Go to <em>Appearance >> Widgets</em>. 
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+                                                You can easily show polls in sidebar by using Widget option. Go to <em>Appearance &gt;&gt; Widgets</em>. 
                                                 You will find a widget box titled by <strong>BWL Poll Manager Widget</strong>. Drag and drop it in your right side widget container. 
                                                 Remember, your theme must support widget option for using this feature.
                                             </p>
-
-                                            <div class="doc-img-box">
-                                                <a href="img/widgets/1.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/widgets/1.png" alt="Built-in Widgets (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                            <p>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/1.png">
+<img alt="Built-in Widgets (step 1) screenshot" class="img-fluid" src="img/widgets/1.png"/>
+</a>
+</div>
+<p>
                                                 After setup all things successfully you can view Poll widget in your website sidebar.
                                             </p>
-
-                                            <div class="doc-img-box">
-                                                <a href="img/widgets/1_output.png"  class="venobox">
-                                                    <img class="img-fluid" src="img/widgets/1_output.png" alt="Built-in Widgets: output (step 1) screenshot"/>
-                                                </a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-
-                                </div>
-
-                            </section><!--//doc-section-->
-                            
-                            <!--  Support & Miscellaneous Section -->
-                            
-                            <section id="support_miscellaneous_section" class="doc-section">
-
-                                <h2 class="section-title">Support & Miscellaneous</h2>
-                                <p>BWL Poll Manager WordPress Plugin comes with <strong>Six (06) months premium support</strong> directly from the developer. 
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/1_output.png">
+<img alt="Built-in Widgets: output (step 1) screenshot" class="img-fluid" src="img/widgets/1_output.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Support & Miscellaneous Section -->
+<section class="doc-section" id="support_miscellaneous_section">
+<h2 class="section-title">Support &amp; Miscellaneous</h2>
+<p>BWL Poll Manager WordPress Plugin comes with <strong>Six (06) months premium support</strong> directly from the developer. 
                                     We are committed to assisting our buyers and most of the time it takes <strong>less than 24 hours</strong> to reply to the support message. 
                                     If you face any particular issue regarding the plugin, then the developer will assist you to fix the issue. 
                                 </p>
-
-                                <!-- Plugin Translation Block  -->
-
-                                <div id="plugin_translation" class="section-block">
-                                    <h3 class="block-title">Plugin Translation</h3>
-                                    
-                                    <p>
-                                        <strong>BWL Poll Manager</strong> WordPress Plugin offers cool translation feature. So, beside the English you can easily translate the theme text for other languages as well. 
+<!-- Plugin Translation Block  -->
+<div class="section-block" id="plugin_translation">
+<h3 class="block-title">Plugin Translation</h3>
+<p>
+<strong>BWL Poll Manager</strong> WordPress Plugin offers cool translation feature. So, beside the English you can easily translate the theme text for other languages as well. 
                                         Check following steps to translate "BWL Poll Manager" WordPress plugin.
-                                    </p> 
-
-                                    <div class="row">
-
-                                        <div class="col-md-12 col-12">
-
-                                            <p>
-                                                <strong class="steps">Step 01: </strong> To translate the plugin texts, please download and install Poedit software in your computer. Here goes the download link-
+                                    </p>
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<strong class="steps">Step 01: </strong> To translate the plugin texts, please download and install Poedit software in your computer. Here goes the download link-
                                                 <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
+</p>
+<p>
+<strong class="steps">Step 02: </strong> Next, navigate to <strong>/wp-content/plugins/bwl-poll-manager/lang/</strong>. You will get a file named <strong>default.po</strong>.
                                             </p>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 02: </strong> Next, navigate to <strong>/wp-content/plugins/bwl-poll-manager/lang/</strong>. You will get a file named <strong>default.po</strong>.
-                                            </p>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 03: </strong> Our Plugin text-domain is 'bwl-poll'. Now, we want to translate our theme text in to <strong>Dutch</strong> language. 
+<p>
+<strong class="steps">Step 03: </strong> Our Plugin text-domain is 'bwl-poll'. Now, we want to translate our theme text in to <strong>Dutch</strong> language. 
                                                 So, copy <strong>default.po</strong> file and rename it as <strong>bwl-poll-de_DE.po</strong>
-                                            </p>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 04: </strong> Now, open that newly created 'bwl-poll-de_DE.po' file using <strong>Poedit</strong> software. 
+</p>
+<p>
+<strong class="steps">Step 04: </strong> Now, open that newly created 'bwl-poll-de_DE.po' file using <strong>Poedit</strong> software. 
                                                 You will get all the plugin texts in there and you just need to add appropriate translated text in <strong>Translation</strong> box.
                                             </p>
-                                            
-                                            <p>
-                                                <strong class="steps">Step 05: </strong> Finally, save the file and you will get 'bwl-poll-de_DE.mo' file inside <strong>languages</strong> folder. 
+<p>
+<strong class="steps">Step 05: </strong> Finally, save the file and you will get 'bwl-poll-de_DE.mo' file inside <strong>languages</strong> folder. 
                                             </p>
-                                            
-                                            <div class="callout-block callout-info">
-                                                <div class="icon-holder">
-                                                    <i class="fas fa-info-circle text-light"></i>
-                                                </div><!--//icon-holder-->
-                                                <div class="content">
-                                                    <h4 class="callout-title text-light">Note:</h4>
-                                                    <p>
+<div class="callout-block callout-info">
+<div class="icon-holder">
+<i class="fas fa-info-circle text-light"></i>
+</div>
+<div class="content">
+<h4 class="callout-title text-light">Note:</h4>
+<p>
                                                         Not sure about country and language code? Get your <a href="http://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code </a> and 
                                                         <a href="http://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.
                                                     </p>
-                                                </div><!--//content-->
-                                            </div><!--//callout-block-->
-                                             
-
-                                        </div>
-                                    </div>
-
-                                </div>
-
-                                <!--  FAQ/Troubleshoot Block  -->
-
-                                <div id="faq_trouble_shoot" class="section-block d-none">
-
-                                    <h2 class="block-title">Troubleshooting</h2>
-
-                                    <!--  Start FAQ Section -->
-
-                                    <div class="accordion" id="faq_accordion">
-
-                                        <!--  FAQ#1 -->
-
-                                        <div class="card">
-
-                                            <div class="card-header" id="headingOne">
-                                                <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_1">
-                                                    <i class="fas fa-question-circle"></i> Can plugin be used with WooCommerce?
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--  FAQ/Troubleshoot Block  -->
+<div class="section-block d-none" id="faq_trouble_shoot">
+<h2 class="block-title">Troubleshooting</h2>
+<!--  Start FAQ Section -->
+<div class="accordion" id="faq_accordion">
+<!--  FAQ#1 -->
+<div class="card">
+<div class="card-header" id="headingOne">
+<a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#">
+<i class="fas fa-question-circle"></i> Can plugin be used with WooCommerce?
                                                 </a>
-                                            </div>
-
-                                            <div id="faq_1" class="collapse" aria-labelledby="headingOne" data-parent="#faq_accordion">
-                                                <div class="card-body">
-                                                    <p>
+</div>
+<div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
+<div class="card-body">
+<p>
                                                         Yes, plugin is compatible with WooCommerce latest version. You just need to purchase " <a href="http://codecanyon.net/item/faq-tab-for-woocommerce-advanced-faq-addon/12509686?ref=xenioushk" target="_blank">FAQ Tab For WooCommerce </a> " addon to use FAQ plugin with WooCommerce. You can use your existing FAQs as WooCommerce product FAQ. 
                                                             So, you don't need to create FAQ again for your product. It's super easy to use and very efficient. 
                                                     </p>
-                                                </div>
-                                            </div>
-
-                                        </div>
-
-                                        <!--  FAQ#2 -->
-
-                                        <div class="card">
-
-                                            <div class="card-header" id="headingTwo">
-                                                <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_2">
-                                                    <i class="fas fa-question-circle"></i> Can I display category/topics description below the category?
+</div>
+</div>
+</div>
+<!--  FAQ#2 -->
+<div class="card">
+<div class="card-header" id="headingTwo">
+<a class="btn-link collapsed" data-target="#faq_2" data-toggle="collapse" href="#">
+<i class="fas fa-question-circle"></i> Can I display category/topics description below the category?
                                                 </a>
-                                            </div>
-
-                                            <div id="faq_2" class="collapse" aria-labelledby="headingTwo" data-parent="#faq_accordion">
-                                                <div class="card-body">
+</div>
+<div aria-labelledby="headingTwo" class="collapse" data-parent="#faq_accordion" id="faq_2">
+<div class="card-body">
                                                     For FAQ category descriptions, see the <a href="../baf/index.html#sc_category_wise_faq_filtering">BWL Advanced FAQ Manager guide</a>.
                                                 </div>
-                                            </div>
-
-                                        </div>
-
-                                        <!--  FAQ#3 -->
-
-                                        <div class="card">
-
-                                            <div class="card-header" id="headingThree">
-                                                <a class="btn-link collapsed" href="#"  data-toggle="collapse" data-target="#faq_3">
-                                                    <i class="fas fa-question-circle"></i> How to display category/topics in vertical Tab ?
+</div>
+</div>
+<!--  FAQ#3 -->
+<div class="card">
+<div class="card-header" id="headingThree">
+<a class="btn-link collapsed" data-target="#faq_3" data-toggle="collapse" href="#">
+<i class="fas fa-question-circle"></i> How to display category/topics in vertical Tab ?
                                                 </a>
-                                            </div>
-
-                                            <div id="faq_3" class="collapse" aria-labelledby="headingThree" data-parent="#faq_accordion">
-                                                <div class="card-body">
-                                                    <p>
+</div>
+<div aria-labelledby="headingThree" class="collapse" data-parent="#faq_accordion" id="faq_3">
+<div class="card-body">
+<p>
                                                         For FAQ tab layouts, see the <a href="../baf/index.html#sc_display_faq_posts_in_tab">BWL Advanced FAQ Manager guide</a>.
                                                     </p>
-                                                </div>
-                                            </div>
-
-                                        </div>
-
-                                        <!--  FAQ#4 -->
-
-                                        <div class="card">
-
-                                            <div class="card-header" id="headingThree">
-                                                <a class="btn-link collapsed" href="#"  data-toggle="collapse" data-target="#faq_4">
-                                                    <i class="fas fa-question-circle"></i> Is it possible for FAQ toggle to close automatically if user opens another one?
+</div>
+</div>
+</div>
+<!--  FAQ#4 -->
+<div class="card">
+<div class="card-header" id="headingThree">
+<a class="btn-link collapsed" data-target="#faq_4" data-toggle="collapse" href="#">
+<i class="fas fa-question-circle"></i> Is it possible for FAQ toggle to close automatically if user opens another one?
                                                 </a>
-                                            </div>
-
-                                            <div id="faq_4" class="collapse" aria-labelledby="headingThree" data-parent="#faq_accordion">
-                                                <div class="card-body">
+</div>
+<div aria-labelledby="headingThree" class="collapse" data-parent="#faq_accordion" id="faq_4">
+<div class="card-body">
                                                     Yes, it’s possible.
                                                     <ul>
-                                                        <li>Go to FAQ Settings>Reading Settings section.</li>
-                                                        <li>From ‘Collapsible Accordion: ’ drop down list, please select ‘Show All FAQ Answer Closed’ option and save your new settings.</li>
-                                                    </ul>
-                                                    <div>
+<li>Go to FAQ Settings&gt;Reading Settings section.</li>
+<li>From ‘Collapsible Accordion: ’ drop down list, please select ‘Show All FAQ Answer Closed’ option and save your new settings.</li>
+</ul>
+<div>
                                                         Check following image-
-                                                        <br />
-                                                        <a href="http://prntscr.com/6yksi1" target="_blank">http://prntscr.com/6yksi1</a>
-                                                    </div>
-                                                </div>
-                                            </div>
-
-                                        </div>
-
-                                        <!--  FAQ#5 -->
-
-                                        <div class="card">
-
-                                            <div class="card-header" id="headingOne">
-                                                <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_5">
-                                                    <i class="fas fa-question-circle"></i> Does search box work in mobile device?
+                                                        <br/>
+<a href="http://prntscr.com/6yksi1" target="_blank">http://prntscr.com/6yksi1</a>
+</div>
+</div>
+</div>
+</div>
+<!--  FAQ#5 -->
+<div class="card">
+<div class="card-header" id="headingOne">
+<a class="btn-link collapsed" data-target="#faq_5" data-toggle="collapse" href="#">
+<i class="fas fa-question-circle"></i> Does search box work in mobile device?
                                                 </a>
-                                            </div>
-
-                                            <div id="faq_5" class="collapse" aria-labelledby="headingOne" data-parent="#faq_accordion">
-                                                <div class="card-body">
-                                                    <p>
+</div>
+<div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_5">
+<div class="card-body">
+<p>
                                                         Yes, plugin search box support and work pretty well in mobile devices.
                                                         Search box has clear ( X ) button, so you can easily clear search field text with out pressing back button of your phone.
                                                     </p>
-                                                </div>
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!--  End FAQ section  -->
-
-                                </div><!--//doc-section-->
-
-                                <!-- Upgrade Notes Block  -->
-
-                                <div id="upgrade_notes" class="section-block">
-                                    <h2 class="block-title">Upgrade Notes</h2>
-
-                                    <div class="row">
-
-                                        <div class="col-md-12 col-12">
-                                            <p>
-                                                <b>Upgrading to version <span class="ver">2.0.1</span></b>
-                                            </p>
-                                            <ul>
-                                                <li>Replace all files and directories in your <strong>plugins/bwl-poll-manager</strong> folder.</li>
-                                            </ul>
-                                        </div>
-
-                                        <div class="col-md-12 col-12">
-
-                                            <div class="callout-block callout-warning">
-                                                <div class="icon-holder">
-                                                    <i class="fas fa-info-circle text-light"></i>
-                                                </div><!--//icon-holder-->
-                                                <div class="content">
-                                                    <h4 class="callout-title text-light">Important Note:</h4>
-                                                    <p class="text-light">If you modified any files of plugin, please take a backup before update all files and folder. We highly recommend to take backup of language files.</p>
-                                                </div><!--//content-->
-                                            </div><!--//callout-block-->
-
-
-                                        </div>
-                                    </div>
-
-                                </div><!--//doc-section-->
-
-                                <!-- Change Log Block  -->
-
-                                <div id="change_log" class="section-block">
-                                    <h2 class="block-title">Change Log</h2>
-
-                                    <div class="row">
-
-                                        <div class="col-md-12 col-12">
-
-                                            
-
-                                            <div>
-                                                <b>2023, August 07 - v 1.1.2</b>
-                                                <ul class="square-list">                            
-                                                    <li><b>✅ Fixed:</b> Plugin code issues.</li>
-                                                    <li><b>✅ Fixed:</b> Plugin shortcode issues.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin license notice and activation page.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-
-                                            <div>
-                                                <b>
-                                                  2023, July 29 - v 1.1.1</b> 
-                                                <ul class="square-list">
-                                                  <li><b>✅ Fixed:</b> Plugin code issues.</li>
-                                                  <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                                                  <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-
-                                                                  <div>
-                        <b>2023, July 08 - v 1.1.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin code.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-
-                                                                  <div>
-                        <b>2023, June 05 - v 1.0.9</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.2.2</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-                                            
-                                                                  <div>
-                        <b>2021, June 17 - v 1.0.8</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin for WordPress 5.7.2</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-                                            
-                                                                  <div>
-                        <b>2020, October 05 - v 1.0.7</b>
-                        <ul class="square-list">
-                          <li><b>✅ Checked:</b> Compatibility with the WordPress latest version.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-                                            
-                                                                  <div>
-                        <b>2020, March 27 - v 1.0.6</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin Code.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                          <li><b>✅ Checked:</b> Compatibility with the WordPress latest version.</li>
-                        </ul>
-                      </div>
-                                            
-                                                                  <div>
-                        <b>2019, April 01 - v 1.0.5</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin performance.</li>
-                          <li><b>🔥 Updated:</b> Plugin Shortcode Editor.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-
-                                                                  <div>
-                        <b>2016, May 12 - v 1.0.4</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Share button.</li>
-                          <li><b>🚀 Added:</b> Poll start and end date option.</li>
-                          <li><b>🚀 Added:</b> Poll end date feature to automatic end of poll.</li>
-                          <li><b>🚀 Added:</b> Option to submit multiple votes from same IP with votes limit feature.</li>
-                          <li><b>🚀 Added:</b> Option to display random poll options.</li>
-                          <li><b>🔥 Updated:</b> Poll vote submission radio and checkbox buttons.</li>
-                          <li><b>🔥 Updated:</b> Poll Meta Box .</li>
-                          <li><b>🔥 Updated:</b> Plugin performance.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-
-
-                                                                  <div>
-                        <b>2014, November 10 - v 1.0.3</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Multiple choice options.</li>
-                          <li><b>🚀 Added:</b> Feature to display poll in Modal Window.</li>
-                          <li><b>🚀 Added:</b> Option panel for poll manager.</li>
-                          <li><b>🚀 Added:</b> Custom CSS editor panel.</li>
-                          <li><b>🚀 Added:</b> 500+ Google fonts to customize poll question, options and buttons font.</li>
-                          <li><b>🚀 Added:</b> Poll end date feature to automatic end of poll.</li>
-                          <li><b>🚀 Added:</b> Login required feature to submit vote.</li>
-                          <li><b>🚀 Added:</b> Maximum no of answer submit limitation for multiple votes.</li>
-                          <li><b>🔥 Updated:</b> auto update notification.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-
-                                                                  <div>
-                        <b>2014, November 10 - v 1.0.2</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Plugin auto update notification.</li>
-                          <li><b>🔥 Updated:</b> Custom Meta Box Fields.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-
-                                                                  <div>
-                        <b>2014, May 25 - v 1.0.1</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Easy Pie Chart for display results.</li>
-                          <li><b>🚀 Added:</b> Tooltip with Easy Pie chart.</li>
-                          <li><b>🚀 Added:</b> Plugin auto update notification feature.</li>
-                          <li><b>🔥 Updated:</b> Custom meta box fields.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
-                          <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                        </ul>
-                      </div>
-
-                                                                  <div>
-                        <b>2014, May 20 - v 1.0.0</b>
-                        <ul class="square-list">
-                          <li><b>Initial release:</b></li>
-                        </ul>
-                      </div>
-
-                                        </div>
-                                    </div>
-
-                                </div><!--//doc-section-->
-
-                                <!-- Source & Credit Block  -->
-
-                                <div id="source_credit" class="section-block">
-                                    <h2 class="block-title">Source & Credit Notes</h2>
-
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <ol>
-                                                <li><a href="http://www.jquery.com/">jQuery Plugin</a><br></li>
-                                                <li><a href="https://fontawesome.com/">Font Awesome</a><br></li>
-                                            </ol>
-
-                                        </div>
-                                    </div>
-                                </div>
-
-                            </section><!--//doc-section-->
-
-
-                            <!-- Our Template & Themes Section  -->
-
-                            <section id="theme_template_section" class="doc-section">
-                                <h2 class="section-title">Our Themes & Templates</h2>
-
-                                <div id="wordpress_themes" class="section-block">
-                                <div class="row">
-                                    <div class="col-md-12 col-12">
-                                    <h3 class="block-title">WordPress Themes</h3>
-                                    <ol class="our-products list" id="bwl_wp_themes"></ol>
-                                    </div>
-                                </div>
-                                </div>
-
-                                <div id="wordpress_plugins" class="section-block">
-                                <div class="row">
-                                    <div class="col-md-12 col-12">
-                                    <h3 class="block-title">WordPress Plugins</h3>
-                                    <ol class="our-products list" id="bwl_wp_plugins"></ol>
-                                    </div>
-                                </div>
-                                </div>
-
-                                <div id="html5_templates" class="section-block">
-                                <div class="row">
-                                    <div class="col-md-12 col-12">
-                                    <h3 class="block-title">HTML5 Themes</h3>
-                                    <ol class="our-products list" id="bwl_html_templates"></ol>
-                                    </div>
-                                </div>
-                                </div>
-                            </section>
-
-                        </div><!--//content-inner-->
-                    </div><!--//doc-content-->
-
-                </div><!--//doc-body-->              
-            </div><!--//container-->
-        </div><!--//doc-wrapper-->
-        
-        
-    </div><!--//page-wrapper-->
-    
-    <footer id="footer" class="footer text-center">
-        <div class="container">
-            <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-            <small class="copyright">Designed with <i class="fas fa-heart"></i> by <a href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a> for developers</small>
-            
-        </div><!--//container-->
-    </footer><!--//footer-->
-    
-    <a id="backTop">Back To Top</a>
-
-    <!-- Main Javascript -->
-    <script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js"></script>
-    <script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js"></script>
-    <script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/products.js"></script>
+</div>
+</div>
+</div>
+</div>
+<!--  End FAQ section  -->
+</div>
+<!-- Upgrade Notes Block  -->
+<div class="section-block" id="upgrade_notes">
+<h2 class="block-title">Upgrade Notes</h2>
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<b>Upgrading to version <span class="ver">2.0.1</span></b>
+</p>
+<ul>
+<li>Replace all files and directories in your <strong>plugins/bwl-poll-manager</strong> folder.</li>
+</ul>
+</div>
+<div class="col-md-12 col-12">
+<div class="callout-block callout-warning">
+<div class="icon-holder">
+<i class="fas fa-info-circle text-light"></i>
+</div>
+<div class="content">
+<h4 class="callout-title text-light">Important Note:</h4>
+<p class="text-light">If you modified any files of plugin, please take a backup before update all files and folder. We highly recommend to take backup of language files.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Change Log Block  -->
+<div class="section-block" id="change_log">
+<h2 class="block-title">Change Log</h2>
+<div class="row">
+<div class="col-md-12 col-12">
+<div class="changelog-release changelog-recent">
+<b>2023, August 07 - v 1.1.2</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Plugin code issues.</li>
+<li><b>✅ Fixed:</b> Plugin shortcode issues.</li>
+<li><b>🔥 Updated:</b> Plugin license notice and activation page.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>
+                                                  2023, July 29 - v 1.1.1</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Plugin code issues.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>2023, July 08 - v 1.1.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin code.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, June 05 - v 1.0.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 6.2.2</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, June 17 - v 1.0.8</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.7.2</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, October 05 - v 1.0.7</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Compatibility with the WordPress latest version.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, March 27 - v 1.0.6</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin Code.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+<li><b>🔥 Updated:</b> Compatibility with the WordPress latest version.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, April 01 - v 1.0.5</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin performance.</li>
+<li><b>🔥 Updated:</b> Plugin Shortcode Editor.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2016, May 12 - v 1.0.4</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Share button.</li>
+<li><b>🚀 Added:</b> Poll start and end date option.</li>
+<li><b>🚀 Added:</b> Poll end date feature to automatic end of poll.</li>
+<li><b>🚀 Added:</b> Option to submit multiple votes from same IP with votes limit feature.</li>
+<li><b>🚀 Added:</b> Option to display random poll options.</li>
+<li><b>🔥 Updated:</b> Poll vote submission radio and checkbox buttons.</li>
+<li><b>🔥 Updated:</b> Poll Meta Box .</li>
+<li><b>🔥 Updated:</b> Plugin performance.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2014, November 10 - v 1.0.3</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Multiple choice options.</li>
+<li><b>🚀 Added:</b> Feature to display poll in Modal Window.</li>
+<li><b>🚀 Added:</b> Option panel for poll manager.</li>
+<li><b>🚀 Added:</b> Custom CSS editor panel.</li>
+<li><b>🚀 Added:</b> 500+ Google fonts to customize poll question, options and buttons font.</li>
+<li><b>🚀 Added:</b> Poll end date feature to automatic end of poll.</li>
+<li><b>🚀 Added:</b> Login required feature to submit vote.</li>
+<li><b>🚀 Added:</b> Maximum no of answer submit limitation for multiple votes.</li>
+<li><b>🔥 Updated:</b> auto update notification.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2014, November 10 - v 1.0.2</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Plugin auto update notification.</li>
+<li><b>🔥 Updated:</b> Custom Meta Box Fields.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2014, May 25 - v 1.0.1</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Easy Pie Chart for display results.</li>
+<li><b>🚀 Added:</b> Tooltip with Easy Pie chart.</li>
+<li><b>🚀 Added:</b> Plugin auto update notification feature.</li>
+<li><b>🔥 Updated:</b> Custom meta box fields.</li>
+<li><b>🔥 Updated:</b> Plugin translation .POT file.</li>
+<li><b>🔥 Updated:</b> Plugin documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2014, May 20 - v 1.0.0</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b></li>
+</ul>
+</div>
+</div>
+</div>
+<button aria-expanded="false" class="changelog-toggle" type="button">Show More</button></div>
+<!-- Source & Credit Block  -->
+<div class="section-block" id="source_credit">
+<h2 class="block-title">Source &amp; Credit Notes</h2>
+<div class="row">
+<div class="col-md-12 col-12">
+<ol>
+<li><a href="http://www.jquery.com/">jQuery Plugin</a><br/></li>
+<li><a href="https://fontawesome.com/">Font Awesome</a><br/></li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="footer text-center" id="footer">
+<div class="container">
+<!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
+<small class="copyright">Designed with <i class="fas fa-heart"></i> by <a href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a> for developers</small>
+</div>
+</footer>
+<a id="backTop">Back To Top</a>
+<!-- Main Javascript -->
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
+<script>
+// Documentation changelog toggle
+(function () {
+  var section = document.getElementById('change_log') || document.getElementById('changelog');
+  var button = section && section.querySelector('.changelog-toggle');
+  if (!section || !button) return;
+  button.addEventListener('click', function () {
+    var expanded = section.classList.toggle('change-log-expanded');
+    button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    button.textContent = expanded ? 'Show Less' : 'Show More';
+  });
+}());
+</script>
 </body>
 </html>
