@@ -1,121 +1,140 @@
 <!DOCTYPE html>
 
 <html lang="en">
+
 <head>
-<title>BWL Ultimate Searchable Accordion Elementor Addon Documentation</title>
-<!-- Meta  -->
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-<meta content="Learn how to build searchable, animated accordions with the Ultimate Searchable Accordion Elementor addon, configure its content and styling, and add it to a page." name="description"/>
-<meta content="Md Mahbub Alam Khan" name="author"/>
-<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
-<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
-<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
-<style>
-/* Documentation changelog toggle */
-#change_log .changelog-old,
-#changelog .changelog-old { display: none !important; }
-#change_log.change-log-expanded .changelog-old,
-#changelog.change-log-expanded .changelog-old { display: block !important; }
-#change_log .changelog-toggle,
-#changelog .changelog-toggle {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: 1px solid #6c757d;
-  border-radius: 4px;
-  background: #fff;
-  color: #333;
-  cursor: pointer;
-}
-</style>
+  <title>BWL Ultimate Searchable Accordion Elementor Addon Documentation</title>
+  <!-- Meta  -->
+  <meta charset="utf-8" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <meta
+    content="Learn how to build searchable, animated accordions with the Ultimate Searchable Accordion Elementor addon, configure its content and styling, and add it to a page."
+    name="description" />
+  <meta content="Md Mahbub Alam Khan" name="author" />
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
+    rel="stylesheet" type="text/css" />
+  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet" />
+  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet" />
+  <style>
+    /* Documentation changelog toggle */
+    #change_log .changelog-old,
+    #changelog .changelog-old {
+      display: none !important;
+    }
+
+    #change_log.change-log-expanded .changelog-old,
+    #changelog.change-log-expanded .changelog-old {
+      display: block !important;
+    }
+
+    #change_log .changelog-toggle,
+    #changelog .changelog-toggle {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 14px;
+      border: 1px solid #6c757d;
+      border-radius: 4px;
+      background: #fff;
+      color: #333;
+      cursor: pointer;
+    }
+  </style>
 </head>
+
 <body class="body-green">
-<div class="page-wrapper">
-<!-- ******Header******  -->
-<header class="header" id="header">
-<div class="container">
-<div class="branding">
-<h1 class="logo text-center">
-<a href="index.html">
-<span class="text-bold">Ultimate Searchable Accordion<br/>Elementor Addon
+  <div class="page-wrapper">
+    <!-- ******Header******  -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="branding">
+          <h1 class="logo text-center">
+            <a href="index.html">
+              <span class="text-bold">Ultimate Searchable Accordion<br />Elementor Addon
                 Documentation</span>
-</a>
-</h1>
-</div>
-<!-- branding -->
-</div>
-</header>
-<div class="doc-wrapper">
-<div class="container">
-<div class="doc-body row">
-<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-<div class="doc-nav" id="doc-nav">
-<nav class="nav doc-menu flex-column sticky" id="doc-menu">
-<a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview &amp;
+            </a>
+          </h1>
+        </div>
+        <!-- branding -->
+      </div>
+    </header>
+    <div class="doc-wrapper">
+      <div class="container">
+        <div class="doc-body row">
+          <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+            <div class="doc-nav" id="doc-nav">
+              <nav class="nav doc-menu flex-column sticky" id="doc-menu">
+                <a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview &amp;
                   Installation</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#requirements">Requirements</a>
-<a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
-</nav>
-<a class="nav-link scrollto sub-menu-sign" href="#operate_accordion_addon">Operate Accordion Addon</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#content_tab">Content Tab</a>
-<a class="nav-link scrollto" href="#search_suggestion_tab">Search &amp; Suggestion Tab</a>
-<a class="nav-link scrollto" href="#pagination_tab">Pagination Tab</a>
-<a class="nav-link scrollto" href="#theme_tab">Theme Tab</a>
-<a class="nav-link scrollto" href="#animation_tab">Animation Tab</a>
-<a class="nav-link scrollto" href="#navigation_box_tab">Navigation Box Tab</a>
-<a class="nav-link scrollto" href="#advanced_tab">Advanced Tab</a>
-</nav>
-<a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &amp;
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#requirements">Requirements</a>
+                  <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+                </nav>
+                <a class="nav-link scrollto sub-menu-sign" href="#operate_accordion_addon">Operate Accordion Addon</a>
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#content_tab">Content Tab</a>
+                  <a class="nav-link scrollto" href="#search_suggestion_tab">Search &amp; Suggestion Tab</a>
+                  <a class="nav-link scrollto" href="#pagination_tab">Pagination Tab</a>
+                  <a class="nav-link scrollto" href="#theme_tab">Theme Tab</a>
+                  <a class="nav-link scrollto" href="#animation_tab">Animation Tab</a>
+                  <a class="nav-link scrollto" href="#navigation_box_tab">Navigation Box Tab</a>
+                  <a class="nav-link scrollto" href="#advanced_tab">Advanced Tab</a>
+                </nav>
+                <a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &amp;
                   Miscellaneous</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
-<a class="nav-link scrollto" href="#faq_trouble_shoot">Troubleshooting</a>
-</nav>
-<a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
-<a class="nav-link scrollto" href="#change_log">Change Log</a>
-<a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
-<a class="nav-link scrollto sub-menu-sign" href="#theme_template_section">More Template &amp; Themes</a>
-<nav class="doc-sub-menu nav flex-column">
-<a class="nav-link scrollto" href="#wordpress_themes">WordPress Themes</a>
-<a class="nav-link scrollto" href="#wordpress_plugins">WordPress Plugins</a>
-<a class="nav-link scrollto" href="#html5_templates">HTML5 Templates</a>
-</nav>
-<!-- 
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
+                  <a class="nav-link scrollto" href="#faq_trouble_shoot">Troubleshooting</a>
+                </nav>
+                <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
+                <a class="nav-link scrollto" href="#change_log">Change Log</a>
+                <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+                <a class="nav-link scrollto sub-menu-sign" href="#theme_template_section">More Template &amp; Themes</a>
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#wordpress_themes">WordPress Themes</a>
+                  <a class="nav-link scrollto" href="#wordpress_plugins">WordPress Plugins</a>
+                  <a class="nav-link scrollto" href="#html5_templates">HTML5 Templates</a>
+                </nav>
+                <!-- 
                   <small>
                     <i>Doc Last Update:</i>
                     12/29/202603/08/2023</small> -->
-<small><i>Doc Last Update:</i>12/29/2026<span J/29/2026</span></small>
-</nav>
-<!-- doc-menu -->
-</div>
-</div>
-<!-- doc-sidebar -->
-<div class="doc-content col-md-9 col-12 order-1">
-<div class="content-inner">
-<!--  Plugin Overview & Installation  -->
-<section class="doc-section" id="plugin-overview-section">
-<h2 class="section-title">Ultimate Searchable Accordion Elementor Addon</h2>
-<div class="section-block">
-<ul class="square-list">
-<li><strong>Version:</strong> <span class="ver">-</span></li>
-<li><strong>Recent Update:</strong> <span J/29/2026</span></li>
-<li><strong>Release Date:</strong> 05/04/2025</li>
-<li class="d-none"><strong>Premium Support:</strong> <a href="https://codecanyon.net/item/ultimate-searchable-accordion-visual-composer-addon/14776465/support/contact" target="_blank">Send Me Message</a></li>
-<li class="d-none"><strong>Video Tutorials:</strong> <a href="https://www.youtube.com/playlist?list=PLxYTuQlgnCLpXgVJMOhZi8FBgtrmEZ0tD" target="_blank">YouTube Playlist</a></li>
-<li><strong>Web Site:</strong> <a href="https://bluewindlab.net/" target="_blank">https://bluewindlab.net</a></li>
-<li><strong>Developed By:</strong> Mahbub Alam Khan</li>
-<li><strong>Skype:</strong> bluewindlab</li>
-</ul>
-<p>
-                    If you like this plugin, please spare a minute to <a href="#" target="_blank">rate <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></a> it.
+                <small><i>Doc Last Update:</i>12/29/2026<span J/29/2026</span></small>
+              </nav>
+              <!-- doc-menu -->
+            </div>
+          </div>
+          <!-- doc-sidebar -->
+          <div class="doc-content col-md-9 col-12 order-1">
+            <div class="content-inner">
+              <!--  Plugin Overview & Installation  -->
+              <section class="doc-section" id="plugin-overview-section">
+                <h2 class="section-title">Ultimate Searchable Accordion Elementor Addon</h2>
+                <div class="section-block">
+                  <ul class="square-list">
+                    <li><strong>Version:</strong> <span class="ver">-</span></li>
+                    <li><strong>Recent Update:</strong> <span J/29/2026</span></li>
+                    <li><strong>Release Date:</strong> 05/04/2025</li>
+                    <li class="d-none"><strong>Premium Support:</strong> <a
+                        href="https://codecanyon.net/item/ultimate-searchable-accordion-visual-composer-addon/14776465/support/contact"
+                        target="_blank">Send Me Message</a></li>
+                    <li class="d-none"><strong>Video Tutorials:</strong> <a
+                        href="https://www.youtube.com/playlist?list=PLxYTuQlgnCLpXgVJMOhZi8FBgtrmEZ0tD"
+                        target="_blank">YouTube Playlist</a></li>
+                    <li><strong>Web Site:</strong> <a href="https://bluewindlab.net/"
+                        target="_blank">https://bluewindlab.net</a></li>
+                    <li><strong>Developed By:</strong> Mahbub Alam Khan</li>
+                    <li><strong>Skype:</strong> bluewindlab</li>
+                  </ul>
+                  <p>
+                    If you like this plugin, please spare a minute to <a href="#" target="_blank">rate <i
+                        class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                        class="fa fa-star"></i><i class="fa fa-star"></i></a> it.
                   </p>
-<h3 class="block-title">Plugin Overview</h3>
-<p>
+                  <h3 class="block-title">Plugin Overview</h3>
+                  <p>
 
                     Enhance your Elementor-powered website with <strong>BWL Ultimate Searchable Accordion</strong>, the
                     perfect solution
@@ -123,153 +142,156 @@
                     section, knowledge base, or content-rich page, this powerful addon ensures smooth navigation and a
                     seamless user experience.
                   </p>
-<h3 class="block-title">🔥 Key Features</h3>
-<ul class="square-list">
-<li>
-<h4>✅ Search Functionality</h4>
-<p>
+                  <h3 class="block-title">🔥 Key Features</h3>
+                  <ul class="square-list">
+                    <li>
+                      <h4>✅ Search Functionality</h4>
+                      <p>
                         The built-in search bar helps users quickly find content within the accordions, ensuring
                         accessibility
                         and ease of use.
                       </p>
-</li>
-<li>
-<h4>✅ Unlimited Accordions</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Unlimited Accordions</h4>
+                      <p>
                         Create as many accordions as needed on a single page without affecting performance or
                         aesthetics.</p>
-</li>
-<li>
-<h4> ✅ Smooth Animations</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4> ✅ Smooth Animations</h4>
+                      <p>
                         Enjoy over 14 jQuery and CSS3-powered animations, adding visual appeal and interactivity.</p>
-</li>
-<li>
-<h4> ✅ Responsive &amp; Mobile-Friendly</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4> ✅ Responsive &amp; Mobile-Friendly</h4>
+                      <p>
                         Fully responsive and Bootstrap-compatible, ensuring a flawless display across all devices.</p>
-</li>
-<li>
-<h4>✅ Stylish Themes &amp; Customization</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Stylish Themes &amp; Customization</h4>
+                      <p>
                         Choose from six predefined themes or customize the design with the included Less file.</p>
-</li>
-<li>
-<h4>✅ Extensive Documentation</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Extensive Documentation</h4>
+                      <p>
                         Step-by-step guides and tips to help you get the most out of this addon.
                       </p>
-</li>
-<li>
-<h4>✅ Font Awesome &amp; Google Fonts Support</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Font Awesome &amp; Google Fonts Support</h4>
+                      <p>
                         Easily enhance your accordions with a vast collection of icons and typography options.
                       </p>
-</li>
-<li>
-<h4>✅ Latest Compatibility</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Latest Compatibility</h4>
+                      <p>
                         Seamlessly integrates with the latest WordPress and Elementor versions for optimal performance.
                       </p>
-</li>
-<li>
-<h4>✅ Retina Ready &amp; RTL Support</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Retina Ready &amp; RTL Support</h4>
+                      <p>
                         Looks sharp on high-resolution displays and supports right-to-left (RTL) languages.
                       </p>
-</li>
-<li>
-<h4>✅ Quick Installation &amp; Ease of Use</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Quick Installation &amp; Ease of Use</h4>
+                      <p>
                         User-friendly interface with an effortless setup process—no coding required!
                       </p>
-</li>
-<li>
-<h4>✅ Cross-Browser Compatibility</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Cross-Browser Compatibility</h4>
+                      <p>
                         Works smoothly on all major browsers, ensuring a consistent experience for all users.
                       </p>
-</li>
-<li>
-<h4>✅ Clean &amp; Well-Commented Markup</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Clean &amp; Well-Commented Markup</h4>
+                      <p>
                         Built with valid HTML5, making it easy to customize and extend.
                       </p>
-</li>
-<li>
-<h4>✅ Premium Support</h4>
-<p>
+                    </li>
+                    <li>
+                      <h4>✅ Premium Support</h4>
+                      <p>
                         Get six months of premium support from our expert team to assist you whenever needed.
                       </p>
-</li>
-</ul>
-<p>
+                    </li>
+                  </ul>
+                  <p>
                     🚀 Upgrade your Elementor experience with BWL Ultimate Searchable Accordion and create powerful,
                     responsive, and interactive accordions effortlessly!
                   </p>
-<div class="doc-img-box text-left">
-<a class="venobox" href="img/demo.png">
-<img alt="Premium Support screenshot" class="img-fluid" src="img/demo.png"/>
-</a>
-</div>
-</div>
-</section>
-<!--  Installation Section  -->
-<section class="doc-section" id="installation-section">
-<div class="section-block" id="requirements">
-<h3 class="block-title">Installation Requirements</h3>
-<p>You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly
+                  <div class="doc-img-box text-left">
+                    <a class="venobox" href="img/demo.png">
+                      <img alt="Premium Support screenshot" class="img-fluid" src="img/demo.png" />
+                    </a>
+                  </div>
+                </div>
+              </section>
+              <!--  Installation Section  -->
+              <section class="doc-section" id="installation-section">
+                <div class="section-block" id="requirements">
+                  <h3 class="block-title">Installation Requirements</h3>
+                  <p>You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly
                     recommended that you always use the latest stable version of WordPress to ensure all known bugs and
                     security issues are fixed. Other requirements:</p>
-<ul class="square-list">
-<li>PHP version 7.3 or greater.</li>
-<li>MySQL version 5.0.15 or greater.</li>
-<li>WPBakery Page Builder 6.5.0 or greater.</li>
-</ul>
-</div>
-<div class="section-block" id="installation_steps">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">Installation Steps</h3>
-<p>To install a plugin, you must first upload the plugin files and then activate the plugin. The
+                  <ul class="square-list">
+                    <li>PHP version 7.3 or greater.</li>
+                    <li>MySQL version 5.0.15 or greater.</li>
+                    <li>WPBakery Page Builder 6.5.0 or greater.</li>
+                  </ul>
+                </div>
+                <div class="section-block" id="installation_steps">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">Installation Steps</h3>
+                      <p>To install a plugin, you must first upload the plugin files and then activate the plugin. The
                         plugin files can be uploaded in two ways:</p>
-<ul class="square-list">
-<li>
-<strong>FTP Upload:</strong>
+                      <ul class="square-list">
+                        <li>
+                          <strong>FTP Upload:</strong>
                           Using your FTP client, upload the non-zipped plugin folder into the
                           <strong>/wp-content/plugins/</strong>
                           folder on your server.
                         </li>
-<li>
-<strong>WordPress Upload:</strong>
+                        <li>
+                          <strong>WordPress Upload:</strong>
                           Navigate to
-                          <strong>Plugins &gt;&gt; Add New &gt;&gt; Upload</strong>. Go to browse, and select the zipped plugin
+                          <strong>Plugins &gt;&gt; Add New &gt;&gt; Upload</strong>. Go to browse, and select the zipped
+                          plugin
                           folder. Hit "Install Now" and the plugin will be uploaded and installed.
                         </li>
-</ul>
-<p>
-<strong class="steps">Step 01:</strong>
+                      </ul>
+                      <p>
+                        <strong class="steps">Step 01:</strong>
                         Go to WP admin dashboard and click on
                         <em>Plugins &gt;&gt; Add New</em>.
                       </p>
-<div class="doc-img-box text-left">
-<img alt="add a new WordPress plugin" class="img-fluid" src="img/installation/1.jpg"/>
-</div>
-<p>
-<strong class="steps">Step 02:</strong>
+                      <div class="doc-img-box text-left">
+                        <img alt="add a new WordPress plugin" class="img-fluid" src="img/installation/1.jpg" />
+                      </div>
+                      <p>
+                        <strong class="steps">Step 02:</strong>
                         Click on
                         <em> Upload Plugin</em>
                         and upload 'bwl-usa-elementor-addon.zip' file. Finally, click
                         <strong>Install Now</strong>
                         button.
                       </p>
-<div class="doc-img-box text-left d-none">
-<a class="venobox" href="img/installation/2.jpg" title="upload Ultimate Searchable Accordion Addon zip file">
-<img alt="upload Ultimate Searchable Accordion Addon zip file" class="img-fluid" src="img/installation/2.jpg"/>
-</a>
-</div>
-<p>
-<strong class="steps">Step 03:</strong>
+                      <div class="doc-img-box text-left d-none">
+                        <a class="venobox" href="img/installation/2.jpg"
+                          title="upload Ultimate Searchable Accordion Addon zip file">
+                          <img alt="upload Ultimate Searchable Accordion Addon zip file" class="img-fluid"
+                            src="img/installation/2.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong class="steps">Step 03:</strong>
                         Once plugin successfully uploaded in the server, you will get a message to activate it. Click on
                         <b>Activate Plugin</b>
                         Link and plugin will be ready to use . After activating the plugin, you will be redirected in
@@ -277,254 +299,263 @@
                         <strong>BWL Ultimate Searchable Accordion Elementor Addon</strong>
                         in there.
                       </p>
-<div class="doc-img-box text-left d-none">
-<a class="venobox" href="img/installation/3.jpg" title="Activate BWL Ultimate Searchable Accordion Elementor Addon">
-<img alt="Activate BWL Ultimate Searchable Accordion Elementor Addon" class="img-fluid" src="img/installation/3.jpg"/>
-</a>
-</div>
-<p>
-<strong class="steps">Step 04:</strong>
+                      <div class="doc-img-box text-left d-none">
+                        <a class="venobox" href="img/installation/3.jpg"
+                          title="Activate BWL Ultimate Searchable Accordion Elementor Addon">
+                          <img alt="Activate BWL Ultimate Searchable Accordion Elementor Addon" class="img-fluid"
+                            src="img/installation/3.jpg" />
+                        </a>
+                      </div>
+                      <p>
+                        <strong class="steps">Step 04:</strong>
                         Now you are ready to use BWL Ultimate Searchable Accordion Elementor Addon!
                       </p>
-</div>
-</div>
-</div>
-</section>
-<!--  Operate Accordion Addon Section  -->
-<section class="doc-section" id="operate_accordion_addon">
-<h2 class="section-title">Operate Accordion Addon</h2>
-<div class="section-block">
-<p>
-<strong class="steps">Step 01:</strong>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!--  Operate Accordion Addon Section  -->
+              <section class="doc-section" id="operate_accordion_addon">
+                <h2 class="section-title">Operate Accordion Addon</h2>
+                <div class="section-block">
+                  <p>
+                    <strong class="steps">Step 01:</strong>
                     Go to WP admin dashboard. From the menu, click on
                     <em>Pages &gt;&gt; Add New</em>. Click the <em>Edit with Elementor</em> button to open the page.
                   </p>
-<div class="doc-img-box text-left">
-<img alt="Operate Accordion Addon screenshot" class="img-fluid" src="img/operate/edit_with_elementor.jpg"/>
-</div>
-<p>
-<strong class="steps">Step 02:</strong>
+                  <div class="doc-img-box text-left">
+                    <img alt="Operate Accordion Addon screenshot" class="img-fluid"
+                      src="img/operate/edit_with_elementor.jpg" />
+                  </div>
+                  <p>
+                    <strong class="steps">Step 02:</strong>
                     Now, you will get a layout like the following screenshot and click on
                     <em>+</em>
                     button to add new element.
                     From the left side, you will get a list of elements. Search for the <em>Searchable Accordion</em>
                     widget.
                   </p>
-<div class="doc-img-box text-left">
-<img alt="Operate Accordion Addon screenshot" class="img-fluid" src="img/operate/search_for_the_widget.jpg"/>
-</div>
-<p>
-<strong class="steps">Step 03:</strong>
+                  <div class="doc-img-box text-left">
+                    <img alt="Operate Accordion Addon screenshot" class="img-fluid"
+                      src="img/operate/search_for_the_widget.jpg" />
+                  </div>
+                  <p>
+                    <strong class="steps">Step 03:</strong>
                     Next, drag and drop the widget to the editor area. Click the <em>Add Items</em> buttton to add more.
                   </p>
-<div class="doc-img-box text-left">
-<a class="venobox" href="img/operate/drag_drop_widget_to_editor.jpg">
-<img alt="Operate Accordion Addon screenshot" class="img-fluid" src="img/operate/drag_drop_widget_to_editor.jpg"/>
-</a>
-</div>
-<p>
-<strong class="steps">Step 04:</strong>
+                  <div class="doc-img-box text-left">
+                    <a class="venobox" href="img/operate/drag_drop_widget_to_editor.jpg">
+                      <img alt="Operate Accordion Addon screenshot" class="img-fluid"
+                        src="img/operate/drag_drop_widget_to_editor.jpg" />
+                    </a>
+                  </div>
+                  <p>
+                    <strong class="steps">Step 04:</strong>
                     Finally, click on
                     <em>Update/Publish</em>
                     button to save
                     <em>Ultimate Searchable Accordion</em>
                     contents. Check the output-
                   </p>
-<div class="doc-img-box text-left">
-<a class="venobox" href="img/demo.png">
-<img alt="Operate Accordion Addon screenshot" class="img-fluid" src="img/demo.png"/>
-</a>
-</div>
-</div>
-<!-- Content Tab   -->
-<div class="section-block" id="content_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">Content Tab:</h3>
-<div>
-<p>
+                  <div class="doc-img-box text-left">
+                    <a class="venobox" href="img/demo.png">
+                      <img alt="Operate Accordion Addon screenshot" class="img-fluid" src="img/demo.png" />
+                    </a>
+                  </div>
+                </div>
+                <!-- Content Tab   -->
+                <div class="section-block" id="content_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">Content Tab:</h3>
+                      <div>
+                        <p>
                           The Content Tab is the heart of the BWL Ultimate Searchable Accordion. It provides an
                           intuitive and flexible interface to add, edit, and organize your accordion content. Whether
                           you're building a simple FAQ section or a complex documentation layout, this tab gives you the
                           control you need with user-friendly features and powerful customization options.
                         </p>
-<div class="doc-img-box text-left">
-<a class="venobox" href="img/settings/content/manage_content.jpg">
-<img alt="Content Tab screenshot" class="img-fluid" src="img/settings/content/manage_content.jpg"/>
-</a>
-</div>
-<ul>
-<li>
-<strong>🏷️ Accordion Title:</strong>
+                        <div class="doc-img-box text-left">
+                          <a class="venobox" href="img/settings/content/manage_content.jpg">
+                            <img alt="Content Tab screenshot" class="img-fluid"
+                              src="img/settings/content/manage_content.jpg" />
+                          </a>
+                        </div>
+                        <ul>
+                          <li>
+                            <strong>🏷️ Accordion Title:</strong>
                             The clickable header that toggles the content. Easily input your title text using a simple
                             field, and apply basic formatting if needed. This field supports dynamic content and can be
                             styled further in the Style tab.
                           </li>
-<li>
-<strong>📄 Accordion Description:</strong>
+                          <li>
+                            <strong>📄 Accordion Description:</strong>
                             The Description field allows you to add rich content within the accordion body. Whether it's
                             plain text, images, lists, or even shortcodes, this flexible editor supports a wide range of
                             content types to meet your needs.
                           </li>
-<li>
-<strong>✅ Active as Default:</strong>
+                          <li>
+                            <strong>✅ Active as Default:</strong>
                             You can set any accordion item to be active (open) by default on page load. This is
                             particularly useful for highlighting important information or guiding users toward specific
                             content. Simply toggle this option per item.
                           </li>
-<li>
-<strong>🔀 Drag and Drop Sorting:</strong>
+                          <li>
+                            <strong>🔀 Drag and Drop Sorting:</strong>
                             Reorder your accordion items effortlessly with drag-and-drop functionality. This intuitive
                             feature makes it easy to restructure content quickly without having to delete or recreate
                             anything. Just drag the items up or down to change their order.
                           </li>
-<li>
-<strong>➕➖Add/Remove More Contents:</strong>
+                          <li>
+                            <strong>➕➖Add/Remove More Contents:</strong>
                             Easily manage your accordion content with the Add More and Remove buttons. Add unlimited
                             accordion items as needed, or delete any with a single click. The system is designed to be
                             dynamic and scalable, so you can expand your content at any time.
                           </li>
-</ul>
-<p class="d-none">
-<a class="btn btn-cta btn-primary venobox" data-autoplay="true" data-vbtype="video" href="https://www.youtube.com/watch?v=B4DH7qdoo9M">
-<i class="fas fa-play"></i>
+                        </ul>
+                        <p class="d-none">
+                          <a class="btn btn-cta btn-primary venobox" data-autoplay="true" data-vbtype="video"
+                            href="https://www.youtube.com/watch?v=B4DH7qdoo9M">
+                            <i class="fas fa-play"></i>
                             Watch Video Tutorial
                           </a>
-</p>
-</div>
-</div>
-</div>
-</div>
-<!-- Style Tab   -->
-<div class="section-block" id="style_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">Style Tab:</h3>
-<div>
-<p>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Style Tab   -->
+                <div class="section-block" id="style_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">Style Tab:</h3>
+                      <div>
+                        <p>
                           The Style Tab in BWL Ultimate Searchable Accordion gives you full control over the appearance
                           of your accordions. From search box styling to animation effects and pagination control, this
                           tab ensures your accordion seamlessly matches your website's design aesthetics. With six
                           dedicated styling sections, you can fine-tune every element for a polished and professional
                           look.
                         </p>
-</div>
-</div>
-</div>
-</div>
-<!--  Search & Suggestion Tab  -->
-<div class="section-block" id="search_suggestion_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">🔍 Search &amp; Suggestion:</h3>
-<div>
-<p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  Search & Suggestion Tab  -->
+                <div class="section-block" id="search_suggestion_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">🔍 Search &amp; Suggestion:</h3>
+                      <div>
+                        <p>
                           Addon comes with
                           <em>Live Content Search</em>
                           feature that allows users to find their required content easily from the accordion detail.
                           Additionally, you can show/hide the search box, add custom placeholder texts , custom message
                           for the search result and many more.
                         </p>
-<div class="doc-img-box text-left">
-<img alt="Search &amp; Suggestion screenshot" class="img-fluid" src="img/settings/style/search_box.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!--  Pagination  -->
-<div class="section-block" id="pagination_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">📄 Pagination:</h3>
-<div>
-<p>
+                        <div class="doc-img-box text-left">
+                          <img alt="Search &amp; Suggestion screenshot" class="img-fluid"
+                            src="img/settings/style/search_box.jpg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  Pagination  -->
+                <div class="section-block" id="pagination_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">📄 Pagination:</h3>
+                      <div>
+                        <p>
                           Control the design of the pagination interface used in long accordion lists. You can style
                           pagination buttons, adjust spacing, tweak font settings, and choose hover/active states —
                           making navigation easy and stylish.
                         </p>
-<div class="doc-img-box text-left">
-<img alt="Pagination screenshot" class="img-fluid" src="img/settings/style/pagination.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!--  Theme Tab  -->
-<div class="section-block" id="theme_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">🎨 Theme Tab:</h3>
-<div>
-<p>
+                        <div class="doc-img-box text-left">
+                          <img alt="Pagination screenshot" class="img-fluid" src="img/settings/style/pagination.jpg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  Theme Tab  -->
+                <div class="section-block" id="theme_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">🎨 Theme Tab:</h3>
+                      <div>
+                        <p>
                           Choose and apply one of the six beautifully designed built-in themes or completely personalize
                           the look using color pickers, border settings, padding, and typography controls. This section
                           lets you ensure visual harmony with the rest of your site.
                         </p>
-<div class="doc-img-box text-left">
-<img alt="Theme Tab screenshot" class="img-fluid" src="img/settings/style/themes.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!--  Animations Tab  -->
-<div class="section-block" id="animation_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">🎞️ Animations:</h3>
-<div>
-<p>
+                        <div class="doc-img-box text-left">
+                          <img alt="Theme Tab screenshot" class="img-fluid" src="img/settings/style/themes.jpg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  Animations Tab  -->
+                <div class="section-block" id="animation_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">🎞️ Animations:</h3>
+                      <div>
+                        <p>
                           Fine-tune how your accordion opens and closes with more than 14 smooth jQuery + CSS3
                           animations. This section allows you to select animation styles, duration, and easing effects
                           to enhance the visual interaction and engagement.
                         </p>
-<div class="doc-img-box text-left">
-<img alt="Animations screenshot" class="img-fluid" src="img/settings/style/animations.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!--  Navigation Box Tab  -->
-<div class="section-block" id="navigation_box_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">🧭 Navigation Box:</h3>
-<div>
-<p>Customize the optional top navigation box that allows users to quickly jump between accordion
+                        <div class="doc-img-box text-left">
+                          <img alt="Animations screenshot" class="img-fluid" src="img/settings/style/animations.jpg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  Navigation Box Tab  -->
+                <div class="section-block" id="navigation_box_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">🧭 Navigation Box:</h3>
+                      <div>
+                        <p>Customize the optional top navigation box that allows users to quickly jump between accordion
                           sections. Adjust font styles, background colors, borders, and hover styles to make it stand
                           out or blend seamlessly with your design.
                         </p>
-<div class="doc-img-box text-left">
-<img alt="Navigation Box screenshot" class="img-fluid" src="img/settings/style/navigation.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!--  Advanced Tab  -->
-<div class="section-block" id="advanced_tab">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">⚙️ Advanced:</h3>
-<div>
-<p>Unlock advanced styling options such as box shadows, custom padding/margin, responsive
+                        <div class="doc-img-box text-left">
+                          <img alt="Navigation Box screenshot" class="img-fluid"
+                            src="img/settings/style/navigation.jpg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  Advanced Tab  -->
+                <div class="section-block" id="advanced_tab">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">⚙️ Advanced:</h3>
+                      <div>
+                        <p>Unlock advanced styling options such as box shadows, custom padding/margin, responsive
                           tweaks, and visibility settings. This section is perfect for designers and developers who want
                           precise control over spacing and layout.
                         </p>
-<div class="doc-img-box text-left">
-<img alt="Advanced screenshot" class="img-fluid" src="img/settings/style/advanced.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!--  Support & Miscellaneous Section  -->
-<section class="doc-section" id="support_miscellaneous_section">
-<h2 class="section-title">Support &amp; Miscellaneous</h2>
-<p>
+                        <div class="doc-img-box text-left">
+                          <img alt="Advanced screenshot" class="img-fluid" src="img/settings/style/advanced.jpg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!--  Support & Miscellaneous Section  -->
+              <section class="doc-section" id="support_miscellaneous_section">
+                <h2 class="section-title">Support &amp; Miscellaneous</h2>
+                <p>
                   BWL Ultimate Searchable Accordion Elementor Addon comes with
                   <strong>six (06) months of premium support</strong>
                   directly from the developer. We are committed to assisting our buyers, and most of the time it takes
@@ -532,293 +563,296 @@
                   to reply to the support message. If you face any particular issue regarding the addon, then the
                   developer will assist you in fixing it.
                 </p>
-<!-- Translation Section  -->
-<section class="doc-section" id="plugin_translation">
-<h2 class="section-title">Plugin Translation</h2>
-<div class="section-block">
-<p>
-<strong>Ultimate Searchable Accordion</strong>
+                <!-- Translation Section  -->
+                <section class="doc-section" id="plugin_translation">
+                  <h2 class="section-title">Plugin Translation</h2>
+                  <div class="section-block">
+                    <p>
+                      <strong>Ultimate Searchable Accordion</strong>
                       WordPress Plugin offers translation feature, and you can easily translate the plugin text for
                       other languages beside the English. Check following steps to translate "<em>Ultimate Searchable
                         Accordion</em>" WordPress Plugin.
                     </p>
-<div class="row">
-<div class="col-md-12 col-12">
-<p>
-<strong class="steps">Step 01: </strong>
+                    <div class="row">
+                      <div class="col-md-12 col-12">
+                        <p>
+                          <strong class="steps">Step 01: </strong>
                           To translate the plugin texts, please download and install Poedit software in your computer.
                           Here goes the download link-
                           <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
-</p>
-<p>
-<strong class="steps">Step 02: </strong>
+                        </p>
+                        <p>
+                          <strong class="steps">Step 02: </strong>
                           Next, navigate to
                           <strong>/wp-content/plugins/bwl-usa-elementor-addon/languages/</strong>. You
                           will get a file named <strong>bwl-usa-elementor-addon.pot</strong>.
                         </p>
-<p>
-<strong class="steps">Step 03: </strong>
+                        <p>
+                          <strong class="steps">Step 03: </strong>
                           Our Plugin text-domain is 'usa_vc'. Now, we want to translate our plugin text in to
                           <strong>Dutch</strong>
                           language. So, <strong>.po</strong> file name must be
                           <strong>bwl-usa-elementor-addon-de_DE.po</strong>
-</p>
-<p>
-<strong class="steps">Step 04: </strong>
+                        </p>
+                        <p>
+                          <strong class="steps">Step 04: </strong>
                           Now, open that newly created <strong>'bwl-usa-elementor-addon-de_DE.po'</strong> file using
                           <strong>Poedit</strong>
                           software. You will get all the plugin texts in there and you just need to add appropriate
                           translated text in <strong>Translation</strong> box.
                         </p>
-<p>
-<strong class="steps">Step 05: </strong>
+                        <p>
+                          <strong class="steps">Step 05: </strong>
                           Finally, save the file and you will get 'bwl-usa-elementor-addon-de_DE.mo' file inside
                           <strong>languages</strong>
                           folder.
                         </p>
-<div class="callout-block callout-info">
-<div class="icon-holder">
-<i class="fas fa-info-circle"></i>
-</div>
-<div class="content">
-<h4 class="callout-title">Note:</h4>
-<p>
+                        <div class="callout-block callout-info">
+                          <div class="icon-holder">
+                            <i class="fas fa-info-circle"></i>
+                          </div>
+                          <div class="content">
+                            <h4 class="callout-title">Note:</h4>
+                            <p>
                               Not sure about country and language code? Get your
-                              <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code </a>
+                              <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes"
+                                target="_blank">Country Code </a>
                               and
-                              <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.
+                              <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes"
+                                target="_blank">Language code</a>.
                             </p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!--  FAQ/Troubleshoot Block   -->
-<div class="section-block" id="faq_trouble_shoot">
-<h2 class="block-title">Troubleshooting</h2>
-<!--  Start FAQ Section  -->
-<div class="accordion" id="faq_accordion">
-<!--  FAQ#1  -->
-<div class="card">
-<div class="card-header" id="headingOne">
-<a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#">
-<i class="fas fa-question-circle"></i>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+                <!--  FAQ/Troubleshoot Block   -->
+                <div class="section-block" id="faq_trouble_shoot">
+                  <h2 class="block-title">Troubleshooting</h2>
+                  <!--  Start FAQ Section  -->
+                  <div class="accordion" id="faq_accordion">
+                    <!--  FAQ#1  -->
+                    <div class="card">
+                      <div class="card-header" id="headingOne">
+                        <a class="btn-link collapsed" data-target="#faq_1" data-toggle="collapse" href="#">
+                          <i class="fas fa-question-circle"></i>
                           "The package could not be installed. No valid plugins were found.....". What should I do?
                         </a>
-</div>
-<div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
-<div class="card-body">
-<p>
-<strong>Answer: </strong>
+                      </div>
+                      <div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_1">
+                        <div class="card-body">
+                          <p>
+                            <strong>Answer: </strong>
                             You may tried to install full downloaded package. Unzip the downloaded file and you'll get
                             <em>"bwl-usa-elementor-addon.zip"</em>
                             file. You just need to Install that file. Check following screenshot-
                             <a href="https://prntscr.com/imjslz" target="_blank">https://prntscr.com/imjslz</a>
-</p>
-</div>
-</div>
-</div>
-<!--  FAQ#2  -->
-<div class="card">
-<div class="card-header" id="headingTwo">
-<a class="btn-link collapsed" data-target="#faq_2" data-toggle="collapse" href="#">
-<i class="fas fa-question-circle"></i>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <!--  FAQ#2  -->
+                    <div class="card">
+                      <div class="card-header" id="headingTwo">
+                        <a class="btn-link collapsed" data-target="#faq_2" data-toggle="collapse" href="#">
+                          <i class="fas fa-question-circle"></i>
                           Is it possible to open multiple (or all) sections at once?
                         </a>
-</div>
-<div aria-labelledby="headingTwo" class="collapse" data-parent="#faq_accordion" id="faq_2">
-<div class="card-body">Yes, it is possible.</div>
-</div>
-</div>
-<!--  FAQ#3  -->
-<div class="card">
-<div class="card-header" id="headingThree">
-<a class="btn-link collapsed" data-target="#faq_3" data-toggle="collapse" href="#">
-<i class="fas fa-question-circle"></i>
+                      </div>
+                      <div aria-labelledby="headingTwo" class="collapse" data-parent="#faq_accordion" id="faq_2">
+                        <div class="card-body">Yes, it is possible.</div>
+                      </div>
+                    </div>
+                    <!--  FAQ#3  -->
+                    <div class="card">
+                      <div class="card-header" id="headingThree">
+                        <a class="btn-link collapsed" data-target="#faq_3" data-toggle="collapse" href="#">
+                          <i class="fas fa-question-circle"></i>
                           Does search box work in mobile device?
                         </a>
-</div>
-<div aria-labelledby="headingThree" class="collapse" data-parent="#faq_accordion" id="faq_3">
-<div class="card-body">
-<p>Yes, plugin search box support and work pretty well in mobile devices. Search box has clear
+                      </div>
+                      <div aria-labelledby="headingThree" class="collapse" data-parent="#faq_accordion" id="faq_3">
+                        <div class="card-body">
+                          <p>Yes, plugin search box support and work pretty well in mobile devices. Search box has clear
                             ( X ) button, so you can easily clear search field text with out pressing back button of
                             your phone.</p>
-</div>
-</div>
-</div>
-<!--  FAQ#4  -->
-<div class="card">
-<div class="card-header" id="headingThree">
-<a class="btn-link collapsed" data-target="#faq_4" data-toggle="collapse" href="#">
-<i class="fas fa-question-circle"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <!--  FAQ#4  -->
+                    <div class="card">
+                      <div class="card-header" id="headingThree">
+                        <a class="btn-link collapsed" data-target="#faq_4" data-toggle="collapse" href="#">
+                          <i class="fas fa-question-circle"></i>
                           Does plugin works in RTL(Right To Left) supported sites?
                         </a>
-</div>
-<div aria-labelledby="headingThree" class="collapse" data-parent="#faq_accordion" id="faq_4">
-<div class="card-body">
-<p>Yes, plugin work perfectly in RTL supported site. You can enable/apply RTL mode for any
+                      </div>
+                      <div aria-labelledby="headingThree" class="collapse" data-parent="#faq_accordion" id="faq_4">
+                        <div class="card-body">
+                          <p>Yes, plugin work perfectly in RTL supported site. You can enable/apply RTL mode for any
                             accordion block. To do that, simply "Check" Enable RTL mode checkbox and plugin will take
                             care rest of the things. Check example screenshot-</p>
-<div class="doc-img-box text-left">
-<a class="venobox" href="img/enable_rtl_mode.jpg">
-<img alt="Troubleshooting screenshot" class="img-fluid" src="img/enable_rtl_mode.jpg"/>
-</a>
-</div>
-</div>
-</div>
-</div>
-<!--  FAQ#5  -->
-<div class="card d-none">
-<div class="card-header" id="headingOne">
-<a class="btn-link collapsed" data-target="#faq_5" data-toggle="collapse" href="#">
-<i class="fas fa-question-circle"></i>
+                          <div class="doc-img-box text-left">
+                            <a class="venobox" href="img/enable_rtl_mode.jpg">
+                              <img alt="Troubleshooting screenshot" class="img-fluid" src="img/enable_rtl_mode.jpg" />
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!--  FAQ#5  -->
+                    <div class="card d-none">
+                      <div class="card-header" id="headingOne">
+                        <a class="btn-link collapsed" data-target="#faq_5" data-toggle="collapse" href="#">
+                          <i class="fas fa-question-circle"></i>
                           Does search box work in mobile device?
                         </a>
-</div>
-<div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_5">
-<div class="card-body">
-<p>Yes, plugin search box support and work pretty well in mobile devices. Search box has clear
+                      </div>
+                      <div aria-labelledby="headingOne" class="collapse" data-parent="#faq_accordion" id="faq_5">
+                        <div class="card-body">
+                          <p>Yes, plugin search box support and work pretty well in mobile devices. Search box has clear
                             ( X ) button, so you can easily clear search field text with out pressing back button of
                             your phone.</p>
-</div>
-</div>
-</div>
-</div>
-<!--  End FAQ section   -->
-</div>
-<!-- Upgrade Notes Block   -->
-<div class="section-block" id="upgrade_notes">
-<h2 class="block-title">Upgrade Notes</h2>
-<div class="row">
-<div class="col-md-12 col-12">
-<p>
-<b>Upgrading to version <span class="ver">-</span></b>
-</p>
-<ul>
-<li>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!--  End FAQ section   -->
+                </div>
+                <!-- Upgrade Notes Block   -->
+                <div class="section-block" id="upgrade_notes">
+                  <h2 class="block-title">Upgrade Notes</h2>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <p>
+                        <b>Upgrading to version <span class="ver">-</span></b>
+                      </p>
+                      <ul>
+                        <li>
                           Replace all files and directories in your
                           <strong>plugins/bwl-usa-elementor-addon</strong>
                           folder.
                         </li>
-</ul>
-</div>
-<div class="col-md-12 col-12">
-<div class="callout-block callout-warning">
-<div class="icon-holder">
-<i class="fas fa-info-circle"></i>
-</div>
-<div class="content">
-<h4 class="callout-title">Important Note:</h4>
-<p>
-<strong>If you modified any files of plugin, please take a backup before update all files
+                      </ul>
+                    </div>
+                    <div class="col-md-12 col-12">
+                      <div class="callout-block callout-warning">
+                        <div class="icon-holder">
+                          <i class="fas fa-info-circle"></i>
+                        </div>
+                        <div class="content">
+                          <h4 class="callout-title">Important Note:</h4>
+                          <p>
+                            <strong>If you modified any files of plugin, please take a backup before update all files
                               and folder. We highly recommend to take backup of language files.</strong>
-</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<!-- Change Log Block   -->
-<div class="section-block" id="change_log">
-<h2 class="block-title">Change Log</h2>
-<div class="row">
-<div class="col-md-12 col-12">
-<div class="changelog-release changelog-recent">
-<b>2025, April, 05 - v 1.0.0</b>
-<ul class="square-list">
-<li><b>🚀 Added:</b> Plugin initial release.</li>
-<li><b>🔥 Updated:</b> Plugin translation file &amp; documentation.</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-<!-- Source & Credit Block   -->
-<div class="section-block" id="source_credit">
-<h2 class="block-title">Source &amp; Credit Notes</h2>
-<div class="row">
-<div class="col-md-12 col-12">
-<ol>
-<li>
-<a href="https://wordpress.org/plugins/elementor/" target="_blank">Elementor Page Builder</a>
-</li>
-<li>
-<a href="https://www.jquery.com/">jQuery Plugin</a>
-</li>
-<li>
-<a href="https://fontawesome.com/">Font Awesome</a>
-</li>
-<li>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Change Log Block   -->
+                <div class="section-block" id="change_log">
+                  <h2 class="block-title">Change Log</h2>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, April, 05 - v 1.0.0</b>
+                        <ul class="square-list">
+                          <li><b>🚀 Added:</b> Plugin initial release.</li>
+                          <li><b>🔥 Updated:</b> Plugin translation file &amp; documentation.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Source & Credit Block   -->
+                <div class="section-block" id="source_credit">
+                  <h2 class="block-title">Source &amp; Credit Notes</h2>
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <ol>
+                        <li>
+                          <a href="https://wordpress.org/plugins/elementor/" target="_blank">Elementor Page Builder</a>
+                        </li>
+                        <li>
+                          <a href="https://www.jquery.com/">jQuery Plugin</a>
+                        </li>
+                        <li>
+                          <a href="https://fontawesome.com/">Font Awesome</a>
+                        </li>
+                        <li>
                           Ideas &amp; Coded By
                           <a href="https://www.bluewindlab.net" target="_blank">Md Mahbub Alam Khan</a>
-</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<!-- Our Template & Themes Section  -->
-<section class="doc-section" id="theme_template_section">
-<h2 class="section-title">Our Themes &amp; Templates</h2>
-<div class="section-block" id="wordpress_themes">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">WordPress Themes</h3>
-<ol class="our-products list" id="bwl_wp_themes"></ol>
-</div>
-</div>
-</div>
-<div class="section-block" id="wordpress_plugins">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">WordPress Plugins</h3>
-<ol class="our-products list" id="bwl_wp_plugins"></ol>
-</div>
-</div>
-</div>
-<div class="section-block" id="html5_templates">
-<div class="row">
-<div class="col-md-12 col-12">
-<h3 class="block-title">HTML5 Themes</h3>
-<ol class="our-products list" id="bwl_html_templates"></ol>
-</div>
-</div>
-</div>
-</section>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<footer class="footer text-center" id="footer">
-<div class="container">
-<!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */ -->
-<small class="copyright">Designed with
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!-- Our Template & Themes Section  -->
+              <section class="doc-section" id="theme_template_section">
+                <h2 class="section-title">Our Themes &amp; Templates</h2>
+                <div class="section-block" id="wordpress_themes">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">WordPress Themes</h3>
+                      <ol class="our-products list" id="bwl_wp_themes"></ol>
+                    </div>
+                  </div>
+                </div>
+                <div class="section-block" id="wordpress_plugins">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">WordPress Plugins</h3>
+                      <ol class="our-products list" id="bwl_wp_plugins"></ol>
+                    </div>
+                  </div>
+                </div>
+                <div class="section-block" id="html5_templates">
+                  <div class="row">
+                    <div class="col-md-12 col-12">
+                      <h3 class="block-title">HTML5 Themes</h3>
+                      <ol class="our-products list" id="bwl_html_templates"></ol>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="footer text-center" id="footer">
+    <div class="container">
+      <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */ -->
+      <small class="copyright">Designed with
         <i class="fas fa-heart"></i>
         by
         <a href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a>
         for developers</small>
-</div>
-</footer>
-<a id="backTop">Back To Top</a>
-<!-- Main Javascript -->
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
-<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/products.js" type="text/javascript"></script>
-<script>
-// Documentation changelog toggle
-(function () {
-  var section = document.getElementById('change_log') || document.getElementById('changelog');
-  var button = section && section.querySelector('.changelog-toggle');
-  if (!section || !button) return;
-  button.addEventListener('click', function () {
-    var expanded = section.classList.toggle('change-log-expanded');
-    button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-    button.textContent = expanded ? 'Show Less' : 'Show More';
-  });
-}());
-</script>
+    </div>
+  </footer>
+  <a id="backTop">Back To Top</a>
+  <!-- Main Javascript -->
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
+  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/products.js" type="text/javascript"></script>
+  <script>
+    // Documentation changelog toggle
+    (function () {
+      var section = document.getElementById('change_log') || document.getElementById('changelog');
+      var button = section && section.querySelector('.changelog-toggle');
+      if (!section || !button) return;
+      button.addEventListener('click', function () {
+        var expanded = section.classList.toggle('change-log-expanded');
+        button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        button.textContent = expanded ? 'Show Less' : 'Show More';
+      });
+    }());
+  </script>
 </body>
+
 </html>
