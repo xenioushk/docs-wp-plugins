@@ -326,8 +326,18 @@
                       </div>
                       <h4 class="block-title" id="manage_feedbacks">Feedback Output (Admin View)</h4>
                       <p>
-                        Check every feedback, and remove all the inappropriate messages.
+                        You can still review feedback while editing an individual post. To review messages from all
+                        posts in one place, open <strong>Voting Manager &gt;&gt; Feedback</strong> in the WordPress
+                        dashboard. This page lists feedback submitted with negative votes and links each message to its
+                        post.
                       </p>
+                      <ul>
+                        <li>Search by post title or filter the list by post type.</li>
+                        <li>New feedback includes its submission date. Older feedback created before dates were stored
+                          is marked <strong>Not recorded</strong>.</li>
+                        <li>Use the <strong>X</strong> button and confirm the prompt to remove a feedback message.</li>
+                        <li>Long feedback messages wrap inside the table.</li>
+                      </ul>
                       <div class="doc-img-box">
                         <a class="venobox" href="img/setup/feedback/1_output.jpg">
                           <img alt="Feedback Output (Admin View) (step 1) screenshot" class="img-fluid"
@@ -1810,12 +1820,28 @@ function cb_pvm_msg_thanks( $content ) {
                           <li><b>✅ Fix:</b> Cross-Site Scripting bug and sql injection bug.</li>
                           <li><b>✅ Fix:</b> Hardened the <code>[bpvm_stat]</code> shortcode queries against SQL
                             injection and bounded its month range.</li>
-                          <li><b>✅ Fix:</b> Restricted the <code>[bpvm_filter]</code> sort direction to supported values to prevent SQL injection.</li>
-                          <li><b>✅ Fix:</b> Validated frontend vote requests and taxonomy add-on date filters before processing votes.</li>
-                          <li><b>✅ Fix:</b> Secured manual vote updates with admin authorization, nonce verification, and input validation.</li>
-                          <li><b>✅ Fix:</b> Secured vote deletion with admin authorization, nonce verification, and database-verified vote rows.</li>
-                          <li><b>✅ Fix:</b> Secured report data requests with nonce checks, validated filters, bounded pagination, and allowlisted sort columns.</li>
-                          <li><b>✅ Fix:</b> Secured report post lookups with admin authorization, nonce verification, and post type validation.</li>
+                          <li><b>✅ Fix:</b> Restricted the <code>[bpvm_filter]</code> sort direction to supported values
+                            to prevent SQL injection.</li>
+                          <li><b>✅ Fix:</b> Validated frontend vote requests and taxonomy add-on date filters before
+                            processing votes.</li>
+                          <li><b>✅ Fix:</b> Secured 'manual vote updates', 'vote deletion', 'report data requests',
+                            'single-post report data requests' with admin authorization, nonce verification, and
+                            database-verified vote rows.</li>
+                          <li><b>✅ Fix:</b> Secured CSV report downloads with validated filters, safe SQL parameters,
+                            and spreadsheet formula protection.</li>
+                          <li><b>✅ Fix:</b> CSV downloads now work when a post type is selected without an individual
+                            post; placeholder values export without extra apostrophes.</li>
+                          <li><b>✅ Fix:</b> Secured bulk voting edits with nonce verification, per-post edit
+                            permissions, and validation of post IDs, status values, and vote reset requests.</li>
+                          <li><b>✅ Fix:</b> Secured Quick Edit voting metadata updates with inline nonce checks,
+                            per-post edit permissions, and validation of status and vote reset values.</li>
+                          <li><b>✅ Fix:</b> Secured feedback removal with validated post and feedback IDs, nonce
+                            verification, and permission checks before deleting an existing message.</li>
+                          <li><b>🚀 Added:</b> A Feedback submenu that lists negative vote feedback across posts,
+                            with title and post type filters, dates for new feedback, confirmed removal, and wrapped
+                            long messages. Existing feedback does not have stored dates.</li>
+                          <li><b>✅ Updated:</b> Feedback counts in post lists now link to the Feedback page filtered
+                            to that post.</li>
                           <li><b>✅ Fix:</b> Vote count issue.</li>
                           <li><b>✅ Fix:</b> Filter title and content width for mobile screen.</li>
                           <li><b>🔥 Updated:</b> Plugin for WordPress 7.2</li>
