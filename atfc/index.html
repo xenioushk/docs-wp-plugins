@@ -1,24 +1,19 @@
 <!DOCTYPE html>
 
 <html lang="en">
-
 <head>
-    <title>Attachment Tab For WooCommerce Plugin Documentation</title>
-    <!-- Meta -->
-    <meta charset="utf-8" />
-    <meta content="IE=edge" http-equiv="X-UA-Compatible" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-    <meta
-        content="Learn how to add downloadable product attachments with Attachment Tab for WooCommerce, configure layouts and access restrictions, and review download reports."
-        name="description" />
-    <meta content="Md Mahbub Alam Khan" name="author" />
-    <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
-        rel="stylesheet" type="text/css" />
-    <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet" />
-    <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet" />
-    <style>
+<title>Attachment Tab For WooCommerce Plugin Documentation</title>
+<!-- Meta -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<meta content="Learn how to add downloadable product attachments with Attachment Tab for WooCommerce, configure layouts and access restrictions, and review download reports." name="description"/>
+<meta content="Md Mahbub Alam Khan" name="author"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
+<style>
         /* Documentation changelog toggle */
         #change_log .changelog-old,
         #changelog .changelog-old {
@@ -43,186 +38,173 @@
         }
     </style>
 </head>
-
 <body class="body-green">
-    <div class="page-wrapper">
-        <!-- ******Header****** -->
-        <header class="header" id="header">
-            <div class="container">
-                <div class="branding">
-                    <h1 class="logo text-center">
-                        <a href="index.html">
-                            <span class="text-bold">Attachment Tab For WooCommerce <br />WordPress Plugin
+<div class="page-wrapper">
+<!-- ******Header****** -->
+<header class="header" id="header">
+<div class="container">
+<div class="branding">
+<h1 class="logo text-center">
+<a href="index.html">
+<span class="text-bold">Attachment Tab For WooCommerce <br/>WordPress Plugin
                                 Documentation</span>
-                        </a>
-                    </h1>
-                </div>
-                <!--//branding-->
-            </div>
-        </header>
-        <div class="doc-wrapper">
-            <div class="container">
-                <div class="doc-body row">
-                    <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-                        <div class="doc-nav" id="doc-nav">
-                            <nav class="nav doc-menu flex-column sticky" id="doc-menu">
-                                <a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin
+</a>
+</h1>
+</div>
+<!--//branding-->
+</div>
+</header>
+<div class="doc-wrapper">
+<div class="container">
+<div class="doc-body row">
+<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+<div class="doc-nav" id="doc-nav">
+<nav class="nav doc-menu flex-column sticky" id="doc-menu">
+<a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin
                                     Overview &amp; Installation</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#requirements">Requirements</a>
-                                    <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
-                                </nav>
-                                <a class="nav-link scrollto sub-menu-sign" href="#operate_the_plugin">Operate The
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#requirements">Requirements</a>
+<a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#operate_the_plugin">Operate The
                                     Plugin</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#add_attachment_to_product">Add Attachment To A
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#add_attachment_to_product">Add Attachment To A
                                         Product</a>
-                                    <a class="nav-link child-nav-link scrollto"
-                                        href="#global_attachment_to_all_product">Global Attachment To All Product</a>
-                                    <a class="nav-link scrollto" href="#disable_attachment_tab">Disable/Hide Attachment
+<a class="nav-link child-nav-link scrollto" href="#global_attachment_to_all_product">Global Attachment To All Product</a>
+<a class="nav-link scrollto" href="#disable_attachment_tab">Disable/Hide Attachment
                                         Tab</a>
-                                    <a class="nav-link child-nav-link scrollto" href="#quick_edit_disable_tab">Quick
+<a class="nav-link child-nav-link scrollto" href="#quick_edit_disable_tab">Quick
                                         Edit Method</a>
-                                    <a class="nav-link child-nav-link scrollto" href="#meta_box_disable_tab">Custom Meta
+<a class="nav-link child-nav-link scrollto" href="#meta_box_disable_tab">Custom Meta
                                         Box Method</a>
-                                    <a class="nav-link child-nav-link scrollto" href="#bulk_edit_disable_tab">Using Bulk
+<a class="nav-link child-nav-link scrollto" href="#bulk_edit_disable_tab">Using Bulk
                                         Edit Method</a>
-                                    <a class="nav-link scrollto" href="#display_custom_file_name">Display Custom File
+<a class="nav-link scrollto" href="#display_custom_file_name">Display Custom File
                                         Name</a>
-                                    <a class="nav-link scrollto" href="#force_disable_download_files">Force Disable
+<a class="nav-link scrollto" href="#force_disable_download_files">Force Disable
                                         Download Files</a>
-                                </nav>
-                                <a class="nav-link scrollto" href="#download_report">Download Report</a>
-                                <a class="nav-link scrollto" href="#plugin_shortcodes">Plugin Shortcodes</a>
-                                <a class="nav-link scrollto sub-menu-sign" href="#setup_page_content_section">Plugin
+</nav>
+<a class="nav-link scrollto" href="#download_report">Download Report</a>
+<a class="nav-link scrollto" href="#plugin_shortcodes">Plugin Shortcodes</a>
+<a class="nav-link scrollto sub-menu-sign" href="#setup_page_content_section">Plugin
                                     Option Panel</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#general_options">General Options</a>
-                                    <a class="nav-link scrollto" href="#tab_settings">Attachment Tab Settings</a>
-                                    <a class="nav-link scrollto" href="#theme_settings">Theme Settings</a>
-                                    <a class="nav-link scrollto" href="#advance_settings">Advance Settings</a>
-                                </nav>
-                                <a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
-                                <a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#general_options">General Options</a>
+<a class="nav-link scrollto" href="#tab_settings">Attachment Tab Settings</a>
+<a class="nav-link scrollto" href="#theme_settings">Theme Settings</a>
+<a class="nav-link scrollto" href="#advance_settings">Advance Settings</a>
+</nav>
+<a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
+<a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support
                                     &amp; Miscellaneous</a>
-                                <nav class="doc-sub-menu nav flex-column">
-                                    <a class="nav-link scrollto" href="#faq_trouble_shoot">FAQ &amp; Troubleshooting</a>
-                                    <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
-                                </nav>
-                                <a class="nav-link scrollto" href="#change_log">Change Log</a>
-                                <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
-                                <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#faq_trouble_shoot">FAQ &amp; Troubleshooting</a>
+<a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
+</nav>
+<a class="nav-link scrollto" href="#change_log">Change Log</a>
+<a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+<a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our
                                     Products ↗️</a>
-                                <!-- <small><i>Doc Last Update:</i> 12/29/202612/29/2026</small> -->
-                                <small><i>Doc Last Update:</i>12/29/2026<span J/29/2026</span></small>
-                            </nav>
-                            <!--//doc-menu-->
-                        </div>
-                    </div>
-                    <!--//doc-sidebar-->
-                    <div class="doc-content col-md-9 col-12 order-1">
-                        <div class="content-inner">
-                            <!--  Plugin Overview & Installation -->
-                            <section class="doc-section" id="plugin-overview-section">
-                                <h2 class="section-title">About Attachment Tab For WooCommerce</h2>
-                                <div class="section-block">
-                                    <ul class="square-list">
-                                        <li><strong>Version:</strong><span class="ver">1.3.9</span></li>
-                                        <li><strong>Recent Update:</strong> <span J/29/2026</span></li>
-                                        <li><strong>Release Date:</strong> 16/05/2016</li>
-                                        <li><strong>Premium Support:</strong> <a
-                                                href="https://codecanyon.net/item/attachment-tab-for-woocommerce/16192483/support/contact">Send
+<small><i>Doc Last Update:</i><span class="update">08/03/2023</span></small>
+</nav>
+<!--//doc-menu-->
+</div>
+</div>
+<!--//doc-sidebar-->
+<div class="doc-content col-md-9 col-12 order-1">
+<div class="content-inner">
+<!--  Plugin Overview & Installation -->
+<section class="doc-section" id="plugin-overview-section">
+<h2 class="section-title">About Attachment Tab For WooCommerce</h2>
+<div class="section-block">
+<ul class="square-list">
+<li><strong>Version:</strong><span class="ver">1.3.9</span></li>
+<li><strong>Recent Update:</strong>  <span class="update">08/03/2023</span></li>
+<li><strong>Release Date:</strong> 16/05/2016</li>
+<li><strong>Premium Support:</strong> <a href="https://codecanyon.net/item/attachment-tab-for-woocommerce/16192483/support/contact">Send
                                                 Message</a></li>
-                                        <li><strong>Video Tutorials:</strong> <a
-                                                href="https://www.youtube.com/playlist?list=PLxYTuQlgnCLqYdAlQC_QIEihKqci-UThC">YouTube
+<li><strong>Video Tutorials:</strong> <a href="https://www.youtube.com/playlist?list=PLxYTuQlgnCLqYdAlQC_QIEihKqci-UThC">YouTube
                                                 Playlist</a></li>
-                                        <li><strong>Web Site: </strong><a
-                                                href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
-                                        <li><strong>Developed By:</strong> Mahbub Alam Khan</li>
-                                        <li><strong>Skype: </strong> bluewindlab</li>
-                                    </ul>
-                                    <p>
-                                        If you like this plugin, please spare a minute to <a
-                                            href="https://1.envato.market/atfc-wp" target="_blank">rate <i
-                                                class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                                class="fa fa-star"></i><i class="fa fa-star"></i><i
-                                                class="fa fa-star"></i></a> it.
+<li><strong>Web Site: </strong><a href="https://bluewindlab.net/">https://bluewindlab.net</a></li>
+<li><strong>Developed By:</strong> Mahbub Alam Khan</li>
+<li><strong>Skype: </strong> bluewindlab</li>
+</ul>
+<p>
+                                        If you like this plugin, please spare a minute to <a href="https://1.envato.market/atfc-wp" target="_blank">rate <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></a> it.
                                     </p>
-                                    <h3 class="block-title">Plugin Overview</h3>
-                                    <p>Attachment Tab For WooCommerce plugin provides a great way to <strong>attach any
+<h3 class="block-title">Plugin Overview</h3>
+<p>Attachment Tab For WooCommerce plugin provides a great way to <strong>attach any
                                             kind of files</strong> in product description page. Plugin automatically
                                         create a custom &amp; dedicated <strong>tab for attachments </strong>which
                                         contain all attachments related with products.</p>
-                                    <p>Plugin allows you to upload <strong>unlimited number</strong> of file attachment
+<p>Plugin allows you to upload <strong>unlimited number</strong> of file attachment
                                         features from admin panel. If you need to attach large number of files like -
                                         100 files in product attachment tab, then plugin <strong>automatically
                                             paginate</strong> those large attachment lists. So, all attachments can fit
                                         in to small amount of place. You can define the number of display items per page
                                         from <strong>option panel</strong>.</p>
-                                    <p>Once you completed uploading attachment files, users/visitors can <strong>easily
+<p>Once you completed uploading attachment files, users/visitors can <strong>easily
                                             download</strong> their required files from dedicated attachment tab. Plugin
                                         count each attachment downloads and generate <strong>statistics report</strong>
                                         on daily downloads. From option panel, you can easily disable/enable download
                                         feature.</p>
-                                    <p>Plugin display attachments in <strong>List and Boxed Layout</strong> which are
+<p>Plugin display attachments in <strong>List and Boxed Layout</strong> which are
                                         responsive and contain nice font-awesome powered icon for each file type. You
                                         can also <strong>Restrict Download</strong> option only for
                                         Registered &amp; logged in users. Checkout our plugin outlook in WordPress site-
                                     </p>
-                                    <div class="doc-img-box text-left">
-                                        <a class="venobox" href="img/overview/01_atfc_demo.png">
-                                            <img alt="Plugin Overview: atfc demo (step 01) screenshot" class="img-fluid"
-                                                src="img/overview/01_atfc_demo.png" />
-                                        </a>
-                                    </div>
-                                </div>
-                            </section>
-                            <!--  Installation Section -->
-                            <section class="doc-section" id="installation-section">
-                                <div class="section-block" id="requirements">
-                                    <h3 class="block-title">Installation Requirements</h3>
-                                    <p>You need at least WordPress version 4.8+ installed for this plugin to work
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/01_atfc_demo.png">
+<img alt="Plugin Overview: atfc demo (step 01) screenshot" class="img-fluid" src="img/overview/01_atfc_demo.png"/>
+</a>
+</div>
+</div>
+</section>
+<!--  Installation Section -->
+<section class="doc-section" id="installation-section">
+<div class="section-block" id="requirements">
+<h3 class="block-title">Installation Requirements</h3>
+<p>You need at least WordPress version 4.8+ installed for this plugin to work
                                         properly. It is strongly recommended that you always use the latest stable
                                         version of WordPress to ensure all known bugs and security issues
                                         are fixed. Other requirements:</p>
-                                    <ul class="square-list">
-                                        <li><a href="https://www.woothemes.com/woocommerce/" target="_blank">WooCommerce
+<ul class="square-list">
+<li><a href="https://www.woothemes.com/woocommerce/" target="_blank">WooCommerce
                                                 Plugin</a></li>
-                                        <li>PHP version 7.3 or greater.</li>
-                                        <li>MySQL version 5.0.15 or greater.</li>
-                                    </ul>
-                                </div>
-                                <div class="section-block" id="installation_steps">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Installation Steps</h3>
-                                            <p>To install a plugin, you must first upload the plugin files and then
+<li>PHP version 7.3 or greater.</li>
+<li>MySQL version 5.0.15 or greater.</li>
+</ul>
+</div>
+<div class="section-block" id="installation_steps">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Installation Steps</h3>
+<p>To install a plugin, you must first upload the plugin files and then
                                                 activate the plugin. The plugin files can be uploaded in two ways:</p>
-                                            <ul class="square-list">
-                                                <li><strong>FTP Upload:</strong> Using your FTP client, upload the
+<ul class="square-list">
+<li><strong>FTP Upload:</strong> Using your FTP client, upload the
                                                     non-zipped plugin folder into the
                                                     <strong>/wp-content/plugins/</strong> folder on your server.
                                                 </li>
-                                                <li><strong>WordPress Upload:</strong> Navigate to <strong>Plugins
+<li><strong>WordPress Upload:</strong> Navigate to <strong>Plugins
                                                         &gt;&gt; Add New &gt;&gt; Upload</strong>. Go to browse, and
                                                     select the zipped plugin folder. Hit "Install Now" and the plugin
                                                     will be uploaded and installed.</li>
-                                            </ul>
-                                            <p><strong class="steps">Step 01:</strong> Go to WP admin dashboard and
+</ul>
+<p><strong class="steps">Step 01:</strong> Go to WP admin dashboard and
                                                 click on <em>Plugins &gt;&gt; Add New</em>.</p>
-                                            <div class="doc-img-box text-left">
-                                                <img alt="Installation Steps (step 1) screenshot" class="img-fluid"
-                                                    src="img/installation/1.jpg" />
-                                            </div>
-                                            <p><strong class="steps">Step 02:</strong> Click on <em> Upload Plugin</em>
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 1) screenshot" class="img-fluid" src="img/installation/1.jpg"/>
+</div>
+<p><strong class="steps">Step 02:</strong> Click on <em> Upload Plugin</em>
                                                 and upload 'attachment-tab-for-woocommerce.zip' file. Finally, click
                                                 <strong>Install Now</strong> button.
                                             </p>
-                                            <div class="doc-img-box text-left">
-                                                <img alt="Installation Steps (step 2) screenshot" class="img-fluid"
-                                                    src="img/installation/2.jpg" />
-                                            </div>
-                                            <p><strong class="steps">Step 03:</strong> Once plugin successfully uploaded
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 2) screenshot" class="img-fluid" src="img/installation/2.jpg"/>
+</div>
+<p><strong class="steps">Step 03:</strong> Once plugin successfully uploaded
                                                 in the server, you will get a message to activate it. Click on
                                                 <b>Activate Plugin</b> Link and plugin will be ready to use . After
                                                 activating
@@ -230,545 +212,501 @@
                                                 admin panel, and you will get newly installed <strong>Attachment Tab For
                                                     WooCommerce Plugin</strong> in there.
                                             </p>
-                                            <div class="doc-img-box text-left">
-                                                <img alt="Installation Steps (step 3) screenshot" class="img-fluid"
-                                                    src="img/installation/3.jpg" />
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> Now you are ready to use
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 3) screenshot" class="img-fluid" src="img/installation/3.jpg"/>
+</div>
+<p><strong class="steps">Step 04:</strong> Now you are ready to use
                                                 Attachment Tab For WooCommerce Plugin! In left sidebar menu, you will
                                                 see a new section like the following screenshot.</p>
-                                            <div class="doc-img-box text-left">
-                                                <img alt="Installation Steps (step 4) screenshot" class="img-fluid"
-                                                    src="img/installation/4.jpg" />
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            <!--  Operate The Plugin Section -->
-                            <section class="doc-section" id="operate_the_plugin">
-                                <h2 class="section-title">Operate The Plugin</h2>
-                                <!-- Add Attachment To A Product  -->
-                                <div class="section-block" id="add_attachment_to_product">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Add Attachment To A Product:</h3>
-                                            <p><strong class="steps">Step 01:</strong> Go to any WooCommerce Product
+<div class="doc-img-box text-left">
+<img alt="Installation Steps (step 4) screenshot" class="img-fluid" src="img/installation/4.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Operate The Plugin Section -->
+<section class="doc-section" id="operate_the_plugin">
+<h2 class="section-title">Operate The Plugin</h2>
+<!-- Add Attachment To A Product  -->
+<div class="section-block" id="add_attachment_to_product">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Add Attachment To A Product:</h3>
+<p><strong class="steps">Step 01:</strong> Go to any WooCommerce Product
                                                 page(Add/Edit mode). Now, bottom of that page you will get <em>Product
                                                     Attachment Settings</em> panel like the following screenshot.</p>
-                                            <div class="doc-img-box text-left">
-                                                <a class="venobox" href="img/operate/add_attachment/1.png">
-                                                    <img alt="Add Attachment To A Product (step 1) screenshot"
-                                                        class="img-fluid" src="img/operate/add_attachment/1.png" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 02:</strong> Now, click <strong>Add New
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/operate/add_attachment/1.png">
+<img alt="Add Attachment To A Product (step 1) screenshot" class="img-fluid" src="img/operate/add_attachment/1.png"/>
+</a>
+</div>
+<p><strong class="steps">Step 02:</strong> Now, click <strong>Add New
                                                     File</strong> button and a modal window will Pop up. Just click on
                                                 the file you need to attach and click "select" button.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/add_attachment/2.jpg">
-                                                    <img alt="Add Attachment To A Product (step 2) screenshot"
-                                                        class="img-fluid" src="img/operate/add_attachment/2.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 03:</strong> Using <strong>Drag &amp;
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/add_attachment/2.jpg">
+<img alt="Add Attachment To A Product (step 2) screenshot" class="img-fluid" src="img/operate/add_attachment/2.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 03:</strong> Using <strong>Drag &amp;
                                                     Drop</strong> feature sort the files according to your requirement.
                                             </p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/add_attachment/3.png">
-                                                    <img alt="Add Attachment To A Product (step 3) screenshot"
-                                                        class="img-fluid" src="img/operate/add_attachment/3.png" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> Finally, Click
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/add_attachment/3.png">
+<img alt="Add Attachment To A Product (step 3) screenshot" class="img-fluid" src="img/operate/add_attachment/3.png"/>
+</a>
+</div>
+<p><strong class="steps">Step 04:</strong> Finally, Click
                                                 <strong>Publish/Update</strong> button in the product page and you will
                                                 see output like below-
                                             </p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/overview/01_atfc_demo.png">
-                                                    <img alt="Add Attachment To A Product: atfc demo (step 01) screenshot"
-                                                        class="img-fluid" src="img/overview/01_atfc_demo.png" />
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Global Attachment To All Product -->
-                                <div class="section-block" id="global_attachment_to_all_product">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Global Attachment To All Product:</h3>
-                                            <p><strong class="steps">Step 01:</strong> Go to <em>Media &gt;&gt;
+<div class="doc-img-box">
+<a class="venobox" href="img/overview/01_atfc_demo.png">
+<img alt="Add Attachment To A Product: atfc demo (step 01) screenshot" class="img-fluid" src="img/overview/01_atfc_demo.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Global Attachment To All Product -->
+<div class="section-block" id="global_attachment_to_all_product">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Global Attachment To All Product:</h3>
+<p><strong class="steps">Step 01:</strong> Go to <em>Media &gt;&gt;
                                                     Library</em>. You will get all the files uploaded in your site and a
                                                 new column name <em>Global Attachment</em>. This column shows the
                                                 attachment status
                                                 of that file.</p>
-                                            <div class="doc-img-box text-left">
-                                                <a class="venobox" href="img/operate/global_attachment/1.jpg">
-                                                    <img alt="Global Attachment To All Product (step 1) screenshot"
-                                                        class="img-fluid" src="img/operate/global_attachment/1.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 02:</strong> Next, if you take the mouse
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/operate/global_attachment/1.jpg">
+<img alt="Global Attachment To All Product (step 1) screenshot" class="img-fluid" src="img/operate/global_attachment/1.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 02:</strong> Next, if you take the mouse
                                                 pointer on a row, you will get the <strong>Edit</strong> option. Click
                                                 on that <em>Edit</em> link.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/global_attachment/2.jpg">
-                                                    <img alt="Global Attachment To All Product (step 2) screenshot"
-                                                        class="img-fluid" src="img/operate/global_attachment/2.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 03:</strong> Now, check the <em>Mark As Global
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/global_attachment/2.jpg">
+<img alt="Global Attachment To All Product (step 2) screenshot" class="img-fluid" src="img/operate/global_attachment/2.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 03:</strong> Now, check the <em>Mark As Global
                                                     Attachment?</em> box and hit <em>Update</em> button.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/global_attachment/3.jpg">
-                                                    <img alt="Global Attachment To All Product (step 3) screenshot"
-                                                        class="img-fluid" src="img/operate/global_attachment/3.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> Again, Go to <em>Media &gt;&gt;
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/global_attachment/3.jpg">
+<img alt="Global Attachment To All Product (step 3) screenshot" class="img-fluid" src="img/operate/global_attachment/3.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 04:</strong> Again, Go to <em>Media &gt;&gt;
                                                     Library</em>. You will find the <em>Global Attachment</em> status
                                                 has been changed to <em>yes</em> of that file.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/global_attachment/4.jpg">
-                                                    <img alt="Global Attachment To All Product (step 4) screenshot"
-                                                        class="img-fluid" src="img/operate/global_attachment/4.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 05:</strong> Now, Go to <em>Woo Attachment
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/global_attachment/4.jpg">
+<img alt="Global Attachment To All Product (step 4) screenshot" class="img-fluid" src="img/operate/global_attachment/4.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 05:</strong> Now, Go to <em>Woo Attachment
                                                     &gt;&gt; Option Panel &gt;&gt; Advanced Options</em> page. Next,
                                                 turn <strong>ON</strong> the option <em>Enable Global Attachment?</em>
                                                 and click <em>Save Changes</em> button.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/global_attachment/5.jpg">
-                                                    <img alt="Global Attachment To All Product (step 5) screenshot"
-                                                        class="img-fluid" src="img/operate/global_attachment/5.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 06:</strong> Finally, go to any WooCommerce
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/global_attachment/5.jpg">
+<img alt="Global Attachment To All Product (step 5) screenshot" class="img-fluid" src="img/operate/global_attachment/5.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 06:</strong> Finally, go to any WooCommerce
                                                 product page, and you will get the output like the following screenshot.
                                             </p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/global_attachment/6.jpg">
-                                                    <img alt="Global Attachment To All Product (step 6) screenshot"
-                                                        class="img-fluid" src="img/operate/global_attachment/6.jpg" />
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--  Disable/Hide Product Attachment Tab -->
-                                <div class="section-block" id="disable_attachment_tab">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Disable/Hide Product Attachment Tab:</h3>
-                                            <p>There are <strong>three ways</strong> you can disable the attachment tab
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/global_attachment/6.jpg">
+<img alt="Global Attachment To All Product (step 6) screenshot" class="img-fluid" src="img/operate/global_attachment/6.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!--  Disable/Hide Product Attachment Tab -->
+<div class="section-block" id="disable_attachment_tab">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Disable/Hide Product Attachment Tab:</h3>
+<p>There are <strong>three ways</strong> you can disable the attachment tab
                                                 for a product. Additionally, you can enable <strong>Automatic Attachment
                                                     Tab hide option</strong> if there is no file available associated
-                                                with the product. Find more detail in <a class="scrollto highlight"
-                                                    href="#automatic_hide_tab">automatic tab hiding instructions</a>.
+                                                with the product. Find more detail in <a class="scrollto highlight" href="#automatic_hide_tab">automatic tab hiding instructions</a>.
                                             </p>
-                                            <h3 class="block-title" id="quick_edit_disable_tab">Using Quick Edit Method:
+<h3 class="block-title" id="quick_edit_disable_tab">Using Quick Edit Method:
                                             </h3>
-                                            <p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
+<p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
                                             </p>
-                                            <p><strong class="steps">Step 02:</strong> Navigate to <strong>Products &gt;
+<p><strong class="steps">Step 02:</strong> Navigate to <strong>Products &gt;
                                                     All Products</strong>.</p>
-                                            <p><strong class="steps">Step 03:</strong> On mouse hover to any product
+<p><strong class="steps">Step 03:</strong> On mouse hover to any product
                                                 title you’ll get option for <strong>Quick Edit</strong>.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/hide_attachment_tab/1.jpg">
-                                                    <img alt="Using Quick Edit Method (step 1) screenshot"
-                                                        class="img-fluid" src="img/operate/hide_attachment_tab/1.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> Click on Quick Edit link and
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/hide_attachment_tab/1.jpg">
+<img alt="Using Quick Edit Method (step 1) screenshot" class="img-fluid" src="img/operate/hide_attachment_tab/1.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 04:</strong> Click on Quick Edit link and
                                                 you’ll get option for <strong>Hide Attachment Tab?</strong> From drop
                                                 down choose <strong>Yes</strong> to hide/disable attachment tab for
                                                 a product. Finally, click <strong>update</strong> button to save your
                                                 settings.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/hide_attachment_tab/2.jpg">
-                                                    <img alt="Using Quick Edit Method (step 2) screenshot"
-                                                        class="img-fluid" src="img/operate/hide_attachment_tab/2.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 05:</strong> After the successful update,
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/hide_attachment_tab/2.jpg">
+<img alt="Using Quick Edit Method (step 2) screenshot" class="img-fluid" src="img/operate/hide_attachment_tab/2.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 05:</strong> After the successful update,
                                                 you’ll see the updated status in Hide Attachment Tab column.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/hide_attachment_tab/3.jpg">
-                                                    <img alt="Using Quick Edit Method (step 3) screenshot"
-                                                        class="img-fluid" src="img/operate/hide_attachment_tab/3.jpg" />
-                                                </a>
-                                            </div>
-                                            <!--  Using Custom Meta Box Method -->
-                                            <h3 class="block-title" id="meta_box_disable_tab">Using Custom Meta Box
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/hide_attachment_tab/3.jpg">
+<img alt="Using Quick Edit Method (step 3) screenshot" class="img-fluid" src="img/operate/hide_attachment_tab/3.jpg"/>
+</a>
+</div>
+<!--  Using Custom Meta Box Method -->
+<h3 class="block-title" id="meta_box_disable_tab">Using Custom Meta Box
                                                 Method:</h3>
-                                            <p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
+<p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
                                             </p>
-                                            <p><strong class="steps">Step 02:</strong> Navigate to <strong>Products &gt;
+<p><strong class="steps">Step 02:</strong> Navigate to <strong>Products &gt;
                                                     All Products</strong>.</p>
-                                            <p><strong class="steps">Step 03:</strong> On mouse hover to any product
+<p><strong class="steps">Step 03:</strong> On mouse hover to any product
                                                 title you’ll get option for <strong>Edit</strong>. Click Edit link.</p>
-                                            <p><strong class="steps">Step 04:</strong> Next, you’ll get a custom meta
+<p><strong class="steps">Step 04:</strong> Next, you’ll get a custom meta
                                                 box with title <strong>Attachment Tab Display Settings</strong>.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox"
-                                                    href="img/operate/hide_attachment_tab/4_cmb_edit.jpg">
-                                                    <img alt="Using Custom Meta Box Method: cmb edit (step 4) screenshot"
-                                                        class="img-fluid"
-                                                        src="img/operate/hide_attachment_tab/4_cmb_edit.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 05:</strong> From <strong>Hide Attachment
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/hide_attachment_tab/4_cmb_edit.jpg">
+<img alt="Using Custom Meta Box Method: cmb edit (step 4) screenshot" class="img-fluid" src="img/operate/hide_attachment_tab/4_cmb_edit.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 05:</strong> From <strong>Hide Attachment
                                                     Tab?</strong> drop down select Yes.</p>
-                                            <p><strong class="steps">Step 06:</strong> Finally, click
+<p><strong class="steps">Step 06:</strong> Finally, click
                                                 <strong>Update</strong> button to save your settings.
                                             </p>
-                                            <!--  Using Bulk Edit Method -->
-                                            <h3 class="block-title" id="bulk_edit_disable_tab">Using Bulk Edit Method:
+<!--  Using Bulk Edit Method -->
+<h3 class="block-title" id="bulk_edit_disable_tab">Using Bulk Edit Method:
                                             </h3>
-                                            <p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
+<p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
                                             </p>
-                                            <p><strong class="steps">Step 02:</strong> Navigate to <strong>Products &gt;
+<p><strong class="steps">Step 02:</strong> Navigate to <strong>Products &gt;
                                                     All Products</strong>.</p>
-                                            <p><strong class="steps">Step 03:</strong> Now, check multiple products
+<p><strong class="steps">Step 03:</strong> Now, check multiple products
                                                 checkbox from product list. Then from <strong>Bulk Edit</strong>drop
                                                 down list select <strong>Edit</strong> and Click Apply button.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox"
-                                                    href="img/operate/hide_attachment_tab/5_bulk_hide_atfc_tab.jpg">
-                                                    <img alt="Using Bulk Edit Method: bulk hide atfc tab (step 5) screenshot"
-                                                        class="img-fluid"
-                                                        src="img/operate/hide_attachment_tab/5_bulk_hide_atfc_tab.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> A New box will appear. From
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/hide_attachment_tab/5_bulk_hide_atfc_tab.jpg">
+<img alt="Using Bulk Edit Method: bulk hide atfc tab (step 5) screenshot" class="img-fluid" src="img/operate/hide_attachment_tab/5_bulk_hide_atfc_tab.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 04:</strong> A New box will appear. From
                                                 <strong>Hide Attachment Tab?</strong> drop down select Yes.
                                             </p>
-                                            <p><strong class="steps">Step 05:</strong> Finally, click
+<p><strong class="steps">Step 05:</strong> Finally, click
                                                 <strong>Update</strong> button to save your settings.
                                             </p>
-                                            <p>
-                                                <a class="btn btn-cta btn-primary venobox vbox-item"
-                                                    data-autoplay="true" data-vbtype="video"
-                                                    href="https://www.youtube.com/watch?v=Io2yE4L0vOA"> <i
-                                                        class="fas fa-play"></i> Watch Video Tutorial </a>
+<p>
+<a class="btn btn-cta btn-primary venobox vbox-item" data-autoplay="true" data-vbtype="video" href="https://www.youtube.com/watch?v=Io2yE4L0vOA"> <i class="fas fa-play"></i> Watch Video Tutorial </a>
+</p>
+</div>
+</div>
+</div>
+<!--  Display Custom File Name -->
+<div class="section-block" id="display_custom_file_name">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Display Custom File Name:</h3>
+<p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
                                             </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!--  Display Custom File Name -->
-                                <div class="section-block" id="display_custom_file_name">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Display Custom File Name:</h3>
-                                            <p><strong class="steps">Step 01:</strong> Login to WordPress Admin panel.
-                                            </p>
-                                            <p><strong class="steps">Step 02:</strong> Navigate to <strong>Woo
+<p><strong class="steps">Step 02:</strong> Navigate to <strong>Woo
                                                     Attachment &gt; Option Panel &gt; Advanced Settings</strong>.</p>
-                                            <p><strong class="steps">Step 03:</strong> Now, turn ON <strong>Enable
+<p><strong class="steps">Step 03:</strong> Now, turn ON <strong>Enable
                                                     Display Custom File Title</strong>. Then Click <strong>Save
                                                     Changes</strong> button.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/custom_file_name/1.jpg">
-                                                    <img alt="Display Custom File Name (step 1) screenshot"
-                                                        class="img-fluid" src="img/operate/custom_file_name/1.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> Next, Navigate to <strong>Media
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/custom_file_name/1.jpg">
+<img alt="Display Custom File Name (step 1) screenshot" class="img-fluid" src="img/operate/custom_file_name/1.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 04:</strong> Next, Navigate to <strong>Media
                                                     &gt; Library</strong> and you will get a new column <strong>Custom
                                                     Title</strong>.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/custom_file_name/2.jpg">
-                                                    <img alt="Display Custom File Name (step 2) screenshot"
-                                                        class="img-fluid" src="img/operate/custom_file_name/2.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 05:</strong> On mouse hover to any file title
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/custom_file_name/2.jpg">
+<img alt="Display Custom File Name (step 2) screenshot" class="img-fluid" src="img/operate/custom_file_name/2.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 05:</strong> On mouse hover to any file title
                                                 you will get option for <strong>Edit</strong>. Click Edit link. Add your
                                                 own title in <strong>Custom Title</strong> input box.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/custom_file_name/3.jpg">
-                                                    <img alt="Display Custom File Name (step 3) screenshot"
-                                                        class="img-fluid" src="img/operate/custom_file_name/3.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 06:</strong> Finally, click
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/custom_file_name/3.jpg">
+<img alt="Display Custom File Name (step 3) screenshot" class="img-fluid" src="img/operate/custom_file_name/3.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 06:</strong> Finally, click
                                                 <strong>Update</strong> button to save your settings.
                                             </p>
-                                            <p>
-                                                <a class="btn btn-cta btn-primary venobox vbox-item"
-                                                    data-autoplay="true" data-vbtype="video"
-                                                    href="https://www.youtube.com/watch?v=gUJp4fpBDCc"> <i
-                                                        class="fas fa-play"></i> Watch Video Tutorial </a>
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Force Disable Download Files  -->
-                                <div class="section-block" id="force_disable_download_files">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Force Disable Download Files:</h3>
-                                            <p><strong class="steps">Step 01:</strong> Login to WP Admin Panel.</p>
-                                            <p><strong class="steps">Step 02:</strong> Navigate to <strong>Woo
+<p>
+<a class="btn btn-cta btn-primary venobox vbox-item" data-autoplay="true" data-vbtype="video" href="https://www.youtube.com/watch?v=gUJp4fpBDCc"> <i class="fas fa-play"></i> Watch Video Tutorial </a>
+</p>
+</div>
+</div>
+</div>
+<!-- Force Disable Download Files  -->
+<div class="section-block" id="force_disable_download_files">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Force Disable Download Files:</h3>
+<p><strong class="steps">Step 01:</strong> Login to WP Admin Panel.</p>
+<p><strong class="steps">Step 02:</strong> Navigate to <strong>Woo
                                                     Attachment &gt;&gt; Option Panel &gt;&gt; Attachment Tab
                                                     Settings</strong> Section.</p>
-                                            <p><strong class="steps">Step 03:</strong> Bottom of the page you'll get
+<p><strong class="steps">Step 03:</strong> Bottom of the page you'll get
                                                 option to disable "Force Download". Turn it ON.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/operate/force_disable_download/1.png">
-                                                    <img alt="Force Disable Download Files (step 1) screenshot"
-                                                        class="img-fluid"
-                                                        src="img/operate/force_disable_download/1.png" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 04:</strong> Save settings and check product
+<div class="doc-img-box">
+<a class="venobox" href="img/operate/force_disable_download/1.png">
+<img alt="Force Disable Download Files (step 1) screenshot" class="img-fluid" src="img/operate/force_disable_download/1.png"/>
+</a>
+</div>
+<p><strong class="steps">Step 04:</strong> Save settings and check product
                                                 page.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            <!--  Download Report Section -->
-                            <section class="doc-section" id="download_report">
-                                <div class="section-block">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Download Report</h3>
-                                            <p><strong class="steps">Step 01:</strong> Navigate to <strong>Woo
+</div>
+</div>
+</div>
+</section>
+<!--  Download Report Section -->
+<section class="doc-section" id="download_report">
+<div class="section-block">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Download Report</h3>
+<p><strong class="steps">Step 01:</strong> Navigate to <strong>Woo
                                                     Attachment &gt;&gt; Download Report</strong> Section. Next, select
                                                 the product from <em>Products</em> drop down list. You will get all
                                                 files downloaded
                                                 information in report table.</p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/report/1.jpg">
-                                                    <img alt="Download Report (step 1) screenshot" class="img-fluid"
-                                                        src="img/report/1.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 02:</strong> Next, select a file from
+<div class="doc-img-box">
+<a class="venobox" href="img/report/1.jpg">
+<img alt="Download Report (step 1) screenshot" class="img-fluid" src="img/report/1.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 02:</strong> Next, select a file from
                                                 <em>Files</em> drop down and You can get detail information of that
                                                 particular file.
                                             </p>
-                                            <div class="doc-img-box">
-                                                <a class="venobox" href="img/report/2.jpg">
-                                                    <img alt="Download Report (step 2) screenshot" class="img-fluid"
-                                                        src="img/report/2.jpg" />
-                                                </a>
-                                            </div>
-                                            <p><strong class="steps">Step 03:</strong> Click <em>Download Report</em>
+<div class="doc-img-box">
+<a class="venobox" href="img/report/2.jpg">
+<img alt="Download Report (step 2) screenshot" class="img-fluid" src="img/report/2.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 03:</strong> Click <em>Download Report</em>
                                                 button to get the full report in <strong>CSV</strong> format.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            <!--  Plugin Shortcode Section -->
-                            <section class="doc-section" id="plugin_shortcodes">
-                                <!--  Plugin Shortcode Intro -->
-                                <div class="section-block">
-                                    <h2 class="section-title">Plugin Shortcodes</h2>
-                                    <p>Using the following shortcode, you can easily display
+</div>
+</div>
+</div>
+</section>
+<!--  Plugin Shortcode Section -->
+<section class="doc-section" id="plugin_shortcodes">
+<!--  Plugin Shortcode Intro -->
+<div class="section-block">
+<h2 class="section-title">Plugin Shortcodes</h2>
+<p>Using the following shortcode, you can easily display
                                         <strong>Attachments</strong> for a product any place of your website.
                                     </p>
-                                    <p><strong>Available shortcodes listed in below -</strong></p>
-                                    <ul class="square-list">
-                                        <li>
-                                            <p>Display Product Attachments:</p>
-                                            <pre class="language-markup"><code>[bwl_atfc product_id="96"/]</code></pre>
-                                            <p><strong>Note:</strong> Here, <em>96</em> is a product ID.</p>
-                                        </li>
-                                        <li>
-                                            <p>Display Attachments In List View:</p>
-                                            <pre
-                                                class="language-markup"><code>[bwl_atfc product_id="96" atfc_view_type="list_view"/]</code></pre>
-                                            <p><strong>Note:</strong> Default is <em>box_view</em>.</p>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </section>
-                            <!--  Plugin Option Panel Section -->
-                            <section class="doc-section" id="setup_page_content_section">
-                                <h2 class="section-title">Plugin Option Panel</h2>
-                                <!--  General Options -->
-                                <div class="section-block" id="general_options">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">General Options:</h3>
-                                            <ul class="square-list">
-                                                <li><strong>Load Font Awesome:</strong> Plugin uses Font Awesome icons
+<p><strong>Available shortcodes listed in below -</strong></p>
+<ul class="square-list">
+<li>
+<p>Display Product Attachments:</p>
+<pre class="language-markup"><code>[bwl_atfc product_id="96"/]</code></pre>
+<p><strong>Note:</strong> Here, <em>96</em> is a product ID.</p>
+</li>
+<li>
+<p>Display Attachments In List View:</p>
+<pre class="language-markup"><code>[bwl_atfc product_id="96" atfc_view_type="list_view"/]</code></pre>
+<p><strong>Note:</strong> Default is <em>box_view</em>.</p>
+</li>
+</ul>
+</div>
+</section>
+<!--  Plugin Option Panel Section -->
+<section class="doc-section" id="setup_page_content_section">
+<h2 class="section-title">Plugin Option Panel</h2>
+<!--  General Options -->
+<div class="section-block" id="general_options">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">General Options:</h3>
+<ul class="square-list">
+<li><strong>Load Font Awesome:</strong> Plugin uses Font Awesome icons
                                                     to display navigation icon. So, If the theme already loaded the
                                                     icons, turn this option <em>OFF</em>.</li>
-                                                <li><strong>Login Required:</strong> Restrict and allow attachment
+<li><strong>Login Required:</strong> Restrict and allow attachment
                                                     downloads only for the logged in users.</li>
-                                                <li><strong>Enable Pagination:</strong> Turn this option <em>ON</em>, if
+<li><strong>Enable Pagination:</strong> Turn this option <em>ON</em>, if
                                                     you would like to display <strong>a bulk amount of attachment
                                                         files</strong>. That will save space and keep the site layout
                                                     clean. Additionally,
                                                     you can set the number of attachment plugin show per page.</li>
-                                            </ul>
-                                            <div class="doc-img-box text-left">
-                                                <a class="venobox" href="img/options/general/1.jpg">
-                                                    <img alt="General Options (step 1) screenshot" class="img-fluid"
-                                                        src="img/options/general/1.jpg" />
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Attachment Tab Settings  -->
-                                <div class="section-block" id="tab_settings">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Attachment Tab Settings:</h3>
-                                            <p>Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/general/1.jpg">
+<img alt="General Options (step 1) screenshot" class="img-fluid" src="img/options/general/1.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Attachment Tab Settings  -->
+<div class="section-block" id="tab_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Attachment Tab Settings:</h3>
+<p>Plugin provides all the required options to customize the
                                                 <strong>Attachment tab</strong> according to your requirements. Here
                                                 goes the detail of all options.
                                             </p>
-                                            <ul class="square-list">
-                                                <li id="attachment_tab_title"><strong>Attachment Tab Title:</strong> You
+<ul class="square-list">
+<li id="attachment_tab_title"><strong>Attachment Tab Title:</strong> You
                                                     can add <strong>custom title</strong> of Attachment Tab. Default:
                                                     <em>Attachment</em>
-                                                </li>
-                                                <li id="attachment_tab_position"><strong>Attachment Tab
+</li>
+<li id="attachment_tab_position"><strong>Attachment Tab
                                                         Position:</strong> Plugin allows you to set the attachment tab
                                                     in a convenient position. For example, use a small number (1,2 or 3)
                                                     to set tab at the First position and set big number(100,
                                                     200, 300) to display attachment tab at the last position.</li>
-                                                <li id="automatic_hide_tab"><strong>Hide Tab Automatically:</strong>
+<li id="automatic_hide_tab"><strong>Hide Tab Automatically:</strong>
                                                     Turn this option <em>ON</em> and plugin will hide the
                                                     <strong>Attachment Tab</strong> automatically, if there is no file
                                                     available to download for any product.
                                                 </li>
-                                                <li><strong>Display Attachment Counter:</strong> Total number of
+<li><strong>Display Attachment Counter:</strong> Total number of
                                                     attachment will display beside the Tab title.</li>
-                                                <li><strong>Hide File Size:</strong> Turn it ON to hide <strong>the
+<li><strong>Hide File Size:</strong> Turn it ON to hide <strong>the
                                                         size</strong> of attachment.</li>
-                                                <li><strong>Hide File Type:</strong> Turn it ON to hide <strong>the
+<li><strong>Hide File Type:</strong> Turn it ON to hide <strong>the
                                                         type</strong> of attachment.</li>
-                                                <li><strong>Hide Download Counter:</strong> Turn it ON to hide
+<li><strong>Hide Download Counter:</strong> Turn it ON to hide
                                                     <strong>total downloaded amount</strong> of attachment.
                                                 </li>
-                                                <li><strong>Deactivate Force Download:</strong> Turn it ON to display
+<li><strong>Deactivate Force Download:</strong> Turn it ON to display
                                                     attachment in <strong>new window</strong>.</li>
-                                                <li><strong>Hide File Type Icon:</strong> Turn it ON to <strong>hide
+<li><strong>Hide File Type Icon:</strong> Turn it ON to <strong>hide
                                                         attachment type</strong> icon.</li>
-                                            </ul>
-                                            <div class="doc-img-box text-left">
-                                                <a class="venobox" href="img/options/tab/1.jpg">
-                                                    <img alt="Attachment Tab Settings (step 1) screenshot"
-                                                        class="img-fluid" src="img/options/tab/1.jpg" />
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Theme Settings  -->
-                                <div class="section-block" id="theme_settings">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Theme Settings:</h3>
-                                            <div class="doc-img-box text-left">
-                                                <a class="venobox" href="img/options/theme/1.jpg">
-                                                    <img alt="Theme Settings (step 1) screenshot" class="img-fluid"
-                                                        src="img/options/theme/1.jpg" />
-                                                </a>
-                                            </div>
-                                            <ul class="square-list">
-                                                <li>
-                                                    <h3 class="block-title" id="attachment_view_type">Attachment View
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/tab/1.jpg">
+<img alt="Attachment Tab Settings (step 1) screenshot" class="img-fluid" src="img/options/tab/1.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Theme Settings  -->
+<div class="section-block" id="theme_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Theme Settings:</h3>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/theme/1.jpg">
+<img alt="Theme Settings (step 1) screenshot" class="img-fluid" src="img/options/theme/1.jpg"/>
+</a>
+</div>
+<ul class="square-list">
+<li>
+<h3 class="block-title" id="attachment_view_type">Attachment View
                                                         (Layout) Type:</h3>
-                                                    <p>There are two layouts boxed and list style available for the
+<p>There are two layouts boxed and list style available for the
                                                         attachment view in tab. The following screenshots demonstrate
                                                         the output of attachment view.</p>
-                                                    <p><strong>01: Boxed Style Output:</strong></p>
-                                                    <div class="doc-img-box text-left">
-                                                        <a class="venobox" href="img/overview/01_atfc_demo.png">
-                                                            <img alt="Attachment View (Layout) Type: atfc demo (step 01) screenshot"
-                                                                class="img-fluid" src="img/overview/01_atfc_demo.png" />
-                                                        </a>
-                                                    </div>
-                                                    <p><strong>02: List Style Output:</strong></p>
-                                                    <div class="doc-img-box text-left">
-                                                        <a class="venobox" href="img/overview/02_atfc_list_style.jpg">
-                                                            <img alt="Attachment View (Layout) Type: atfc list style (step 02) screenshot"
-                                                                class="img-fluid"
-                                                                src="img/overview/02_atfc_list_style.jpg" />
-                                                        </a>
-                                                    </div>
-                                                </li>
-                                                <li><strong>Attachment Box Theme Settings:</strong> You can customize
+<p><strong>01: Boxed Style Output:</strong></p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/01_atfc_demo.png">
+<img alt="Attachment View (Layout) Type: atfc demo (step 01) screenshot" class="img-fluid" src="img/overview/01_atfc_demo.png"/>
+</a>
+</div>
+<p><strong>02: List Style Output:</strong></p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/overview/02_atfc_list_style.jpg">
+<img alt="Attachment View (Layout) Type: atfc list style (step 02) screenshot" class="img-fluid" src="img/overview/02_atfc_list_style.jpg"/>
+</a>
+</div>
+</li>
+<li><strong>Attachment Box Theme Settings:</strong> You can customize
                                                     the color for attachment background , box border and icon.</li>
-                                                <li><strong>Pagination Theme Settings:</strong> You can customize the
+<li><strong>Pagination Theme Settings:</strong> You can customize the
                                                     color for pagination background , box border and icon.</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Advance Settings  -->
-                                <div class="section-block" id="advance_settings">
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <h3 class="block-title">Advance Settings:</h3>
-                                            <ul class="square-list">
-                                                <li><strong>Enable Display Custom File Title:</strong> You can display
+</ul>
+</div>
+</div>
+</div>
+<!-- Advance Settings  -->
+<div class="section-block" id="advance_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Advance Settings:</h3>
+<ul class="square-list">
+<li><strong>Enable Display Custom File Title:</strong> You can display
                                                     custom file name of attachment.</li>
-                                                <li><strong>Enable Global Attachment:</strong> Allow common download
+<li><strong>Enable Global Attachment:</strong> Allow common download
                                                     able files to display all the WooCommerce product attachment tab.
                                                 </li>
-                                                <li><strong>Custom CSS:</strong> You can add custom CSS code to adjust
+<li><strong>Custom CSS:</strong> You can add custom CSS code to adjust
                                                     plugin layout.</li>
-                                            </ul>
-                                            <div class="doc-img-box text-left">
-                                                <a class="venobox" href="img/options/advance/1.jpg">
-                                                    <img alt="Advance Settings (step 1) screenshot" class="img-fluid"
-                                                        src="img/options/advance/1.jpg" />
-                                                </a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="doc-section" id="plugin_translation">
-                                <!-- Plugin Translation Block  -->
-                                <div class="section-block">
-                                    <h2 class="block-title">Plugin Translation</h2>
-                                    <p>
-                                        <strong>Attachment Tab For WooCommerce</strong>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/advance/1.jpg">
+<img alt="Advance Settings (step 1) screenshot" class="img-fluid" src="img/options/advance/1.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="doc-section" id="plugin_translation">
+<!-- Plugin Translation Block  -->
+<div class="section-block">
+<h2 class="block-title">Plugin Translation</h2>
+<p>
+<strong>Attachment Tab For WooCommerce</strong>
                                         WordPress Plugin offers translation feature, and you can easily translate the
                                         plugin text for other languages beside the English.
                                         Check following steps to translate "<em>Attachment Tab For WooCommerce</em>"
                                         WordPress Plugin.
                                     </p>
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <p>
-                                                <strong class="steps">Step 01:
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<strong class="steps">Step 01:
                                                 </strong>
                                                 To translate the plugin texts, please download and install Poedit
                                                 software in your computer. Here goes the download link-
-                                                <a href="https://poedit.net/download"
-                                                    target="_blank">https://poedit.net/download</a>
-                                            </p>
-                                            <p>
-                                                <strong class="steps">Step 02:
+                                                <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
+</p>
+<p>
+<strong class="steps">Step 02:
                                                 </strong>
                                                 Next, navigate to
                                                 <strong>/wp-content/plugins/attachment-tab-for-woocommerce/lang/</strong>.
                                                 You will get a file named
                                                 <strong>attachment-tab-for-woocommerce.pot</strong>
-                                            </p>
-                                            <p>
-                                                <strong class="steps">Step 03:
+</p>
+<p>
+<strong class="steps">Step 03:
                                                 </strong>
                                                 Our Plugin text-domain is '<strong>bwl-atfc</strong>'. Now, we want to
                                                 translate our plugin text in to
                                                 <strong>Dutch</strong>
                                                 language. So, <strong>.po</strong>
                                                 file name must be <strong>bwl-atfc-de_DE.po</strong>
-                                            </p>
-                                            <p>
-                                                <strong class="steps">Step 04:
+</p>
+<p>
+<strong class="steps">Step 04:
                                                 </strong>
                                                 Now, open that newly created '<strong>bwl-atfc-de_DE.po</strong>' file
                                                 using
@@ -776,444 +714,402 @@
                                                 software. You will get all the plugin texts in there and you just need
                                                 to add appropriate translated text in <strong>Translation</strong> box.
                                             </p>
-                                            <p>
-                                                <strong class="steps">Step 05:
+<p>
+<strong class="steps">Step 05:
                                                 </strong>
                                                 Finally, save the file and you will get
                                                 '<strong>bwl-atfc-de_DE.po</strong>' file inside
                                                 <strong>languages</strong>
                                                 folder.
                                             </p>
-                                            <div class="callout-block callout-info">
-                                                <div class="icon-holder">
-                                                    <i class="fas fa-info-circle text-light"></i>
-                                                </div>
-                                                <div class="content text-light">
-                                                    <h4 class="callout-title">Note:</h4>
-                                                    <p>Not sure about country and language code? Get your <a
-                                                            href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes"
-                                                            target="_blank">Country Code </a> and
-                                                        <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes"
-                                                            target="_blank">Language code</a>.
+<div class="callout-block callout-info">
+<div class="icon-holder">
+<i class="fas fa-info-circle text-light"></i>
+</div>
+<div class="content text-light">
+<h4 class="callout-title">Note:</h4>
+<p>Not sure about country and language code? Get your <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code </a> and
+                                                        <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.
                                                     </p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            <!--  Support & Miscellaneous Section -->
-                            <section class="doc-section" id="support_miscellaneous_section">
-                                <h2 class="section-title">Support &amp; Miscellaneous</h2>
-                                <p>Attachment Tab For WooCommerce Plugin comes with <strong>Six (06) months premium
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Support & Miscellaneous Section -->
+<section class="doc-section" id="support_miscellaneous_section">
+<h2 class="section-title">Support &amp; Miscellaneous</h2>
+<p>Attachment Tab For WooCommerce Plugin comes with <strong>Six (06) months premium
                                         support</strong> directly from the developer. We are committed to assisting our
                                     buyers and most of the time it takes <strong>less than 24 hours</strong> to reply to
                                     the support message. If you face any particular issue regarding the plugin, then the
                                     developer will assist you to fix the issue.</p>
-                                <!--  FAQ/Troubleshoot Block  -->
-                                <div class="section-block" id="faq_trouble_shoot">
-                                    <h2 class="block-title">FAQ &amp; Troubleshooting</h2>
-                                    <!--  Start FAQ Section -->
-                                    <div class="accordion" id="faq_accordion">
-                                        <!--  FAQ#1 -->
-                                        <div class="card">
-                                            <div class="card-header">
-                                                <a class="btn-link collapsed" data-target="#f1" data-toggle="collapse"
-                                                    href="#"> <i class="fas fa-question-circle"></i> Does this plugin
+<!--  FAQ/Troubleshoot Block  -->
+<div class="section-block" id="faq_trouble_shoot">
+<h2 class="block-title">FAQ &amp; Troubleshooting</h2>
+<!--  Start FAQ Section -->
+<div class="accordion" id="faq_accordion">
+<!--  FAQ#1 -->
+<div class="card">
+<div class="card-header">
+<a class="btn-link collapsed" data-target="#f1" data-toggle="collapse" href="#"> <i class="fas fa-question-circle"></i> Does this plugin
                                                     support latest WooCommerce Version? </a>
-                                            </div>
-                                            <div class="collapse" id="f1">
-                                                <div class="card-body">
-                                                    <p>Yes, it does.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!--  FAQ#2 -->
-                                        <div class="card">
-                                            <div class="card-header">
-                                                <a class="btn-link collapsed" data-target="#f2" data-toggle="collapse"
-                                                    href="#"> <i class="fas fa-question-circle"></i> How many layouts
+</div>
+<div class="collapse" id="f1">
+<div class="card-body">
+<p>Yes, it does.</p>
+</div>
+</div>
+</div>
+<!--  FAQ#2 -->
+<div class="card">
+<div class="card-header">
+<a class="btn-link collapsed" data-target="#f2" data-toggle="collapse" href="#"> <i class="fas fa-question-circle"></i> How many layouts
                                                     available for the attachment tab? </a>
-                                            </div>
-                                            <div class="collapse" id="f2">
-                                                <div class="card-body">There are two layouts available. Boxed and List
-                                                    Layout. Check the detail from <a class="scrollto highlight"
-                                                        href="#attachment_view_type">attachment layout settings</a>.
+</div>
+<div class="collapse" id="f2">
+<div class="card-body">There are two layouts available. Boxed and List
+                                                    Layout. Check the detail from <a class="scrollto highlight" href="#attachment_view_type">attachment layout settings</a>.
                                                 </div>
-                                            </div>
-                                        </div>
-                                        <!--  FAQ#3 -->
-                                        <div class="card">
-                                            <div class="card-header">
-                                                <a class="btn-link collapsed" data-target="#f3" data-toggle="collapse"
-                                                    href="#"> <i class="fas fa-question-circle"></i> Can I
+</div>
+</div>
+<!--  FAQ#3 -->
+<div class="card">
+<div class="card-header">
+<a class="btn-link collapsed" data-target="#f3" data-toggle="collapse" href="#"> <i class="fas fa-question-circle"></i> Can I
                                                     Change/Customize Attachment Tab Title? </a>
-                                            </div>
-                                            <div class="collapse" id="f3">
-                                                <div class="card-body">
-                                                    <p>Yes. Go to <em>Woo Attachment &gt;&gt; Option panel &gt;&gt; Tab
+</div>
+<div class="collapse" id="f3">
+<div class="card-body">
+<p>Yes. Go to <em>Woo Attachment &gt;&gt; Option panel &gt;&gt; Tab
                                                             Settings</em> section. You will get <strong>Attachment Tab
                                                             Title</strong> text field. Add the title according to your
                                                         preference. Please note that,
                                                         this is a <em>Global Settings</em> and it will apply on all the
-                                                        attachment tab. Fine more detail in <a
-                                                            class="scrollto highlight"
-                                                            href="#attachment_tab_title">attachment tab title
+                                                        attachment tab. Fine more detail in <a class="scrollto highlight" href="#attachment_tab_title">attachment tab title
                                                             settings</a>.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!--  FAQ#4 -->
-                                        <div class="card">
-                                            <div class="card-header">
-                                                <a class="btn-link collapsed" data-target="#f4" data-toggle="collapse"
-                                                    href="#"> <i class="fas fa-question-circle"></i> Can I
+</div>
+</div>
+</div>
+<!--  FAQ#4 -->
+<div class="card">
+<div class="card-header">
+<a class="btn-link collapsed" data-target="#f4" data-toggle="collapse" href="#"> <i class="fas fa-question-circle"></i> Can I
                                                     Change/Customize The Position of Attachment Tab? </a>
-                                            </div>
-                                            <div class="collapse" id="f4">
-                                                <div class="card-body">
-                                                    <p>Yes. Find more detail in <a class="scrollto highlight"
-                                                            href="#attachment_tab_position">attachment tab position
+</div>
+<div class="collapse" id="f4">
+<div class="card-body">
+<p>Yes. Find more detail in <a class="scrollto highlight" href="#attachment_tab_position">attachment tab position
                                                             instructions</a>.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!--  FAQ#5 -->
-                                        <div class="card">
-                                            <div class="card-header">
-                                                <a class="btn-link collapsed" data-target="#f5" data-toggle="collapse"
-                                                    href="#"> <i class="fas fa-question-circle"></i> Can I Show Custom
+</div>
+</div>
+</div>
+<!--  FAQ#5 -->
+<div class="card">
+<div class="card-header">
+<a class="btn-link collapsed" data-target="#f5" data-toggle="collapse" href="#"> <i class="fas fa-question-circle"></i> Can I Show Custom
                                                     File Name Instead of Default? </a>
-                                            </div>
-                                            <div class="collapse" id="f5">
-                                                <div class="card-body">
-                                                    <p>Yes. Find more detail in <a class="scrollto highlight"
-                                                            href="#display_custom_file_name">custom file name
+</div>
+<div class="collapse" id="f5">
+<div class="card-body">
+<p>Yes. Find more detail in <a class="scrollto highlight" href="#display_custom_file_name">custom file name
                                                             instructions</a>.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!--  End FAQ section  -->
-                                </div>
-                                <!-- Upgrade Notes Block  -->
-                                <div class="section-block" id="upgrade_notes">
-                                    <h2 class="block-title">Upgrade Notes</h2>
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <p>
-                                                <b>Upgrading to version <span class="ver">1.3.9</span></b>
-                                            </p>
-                                            <ul>
-                                                <li>Replace all files and directories in your
+</div>
+</div>
+</div>
+</div>
+<!--  End FAQ section  -->
+</div>
+<!-- Upgrade Notes Block  -->
+<div class="section-block" id="upgrade_notes">
+<h2 class="block-title">Upgrade Notes</h2>
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<b>Upgrading to version <span class="ver">1.3.9</span></b>
+</p>
+<ul>
+<li>Replace all files and directories in your
                                                     <strong>plugins/attachment-tab-for-woocommerce</strong> folder.
                                                 </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <div class="callout-block callout-warning">
-                                                <div class="icon-holder">
-                                                    <i class="fas fa-info-circle"></i>
-                                                </div>
-                                                <div class="content">
-                                                    <h4 class="callout-title">Important Note:</h4>
-                                                    <p><strong>If you modified any files of plugin, please take a backup
+</ul>
+</div>
+</div>
+<div class="row">
+<div class="col-md-12 col-12">
+<div class="callout-block callout-warning">
+<div class="icon-holder">
+<i class="fas fa-info-circle"></i>
+</div>
+<div class="content">
+<h4 class="callout-title">Important Note:</h4>
+<p><strong>If you modified any files of plugin, please take a backup
                                                             before update all files and folder. We highly recommend to
                                                             take backup of language files.</strong></p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Change Log Block  -->
-                                <div class="section-block" id="change_log">
-                                    <h2 class="block-title">Change Log</h2>
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <div class="changelog-release changelog-recent">
-                                                <b>2023, August 03 - v 1.2.3</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin license notice and activation page.
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Change Log Block  -->
+<div class="section-block" id="change_log">
+<h2 class="block-title">Change Log</h2>
+<div class="row">
+<div class="col-md-12 col-12">
+<div class="changelog-release changelog-recent">
+<b>2023, August 03 - v 1.2.3</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin license notice and activation page.
                                                     </li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-recent">
-                                                <b>
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>
                                                     2023, July 29 - v 1.2.2</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> Plugin code issues.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-recent">
-                                                <b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Plugin code issues.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>
                                                     2023, July 27 - v 1.2.1</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> Plugin code issues.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 7.9.0</li>
-                                                    <li><b>🔥 Updated:</b> Plugin styles and javascripts.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2023, July 14 - v 1.2.0</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> Attachment download counter issue.</li>
-                                                    <li><b>✅ Fixed:</b> External attachment download size display issue.
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Plugin code issues.</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 7.9.0</li>
+<li><b>🔥 Updated:</b> Plugin styles and javascripts.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, July 14 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Attachment download counter issue.</li>
+<li><b>✅ Fixed:</b> External attachment download size display issue.
                                                     </li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 7.8.2</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2023, June 05 - v 1.1.9</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 6.2.2</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 7.7.1</li>
-                                                    <li><b>🔥 Updated:</b> Plugin code</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2022, April 11 - v 1.1.8</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 5.9.3</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 6.3.1</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2021, December 30 - v 1.1.7</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 5.8.2</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 6.0.0</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2021, June 13 - v 1.1.6</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 5.7.2</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 5.4.1</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2021, March 17 - v 1.1.5</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 5.7.0</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 5.1.0</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2020, October, 04 - v 1.1.4</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 5.5.1</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 4.5.2</li>
-                                                    <li><b>🔥 Updated:</b> Plugin code.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2020, August 27 - v 1.1.3</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WordPress 5.5.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 4.4.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin code.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2020, July 18 - v 1.1.2</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin for WooCommerce 4.3.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin code.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2020, March 18 - v 1.1.1</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 4.0.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin Code.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2019, September, 27 - v 1.1.0</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> Conflict With Elementor Page Builder.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 3.7.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2019, March 20 - v 1.0.9</b>
-                                                <ul class="square-list">
-                                                    <li><b>🚀 Added:</b> Global Attachment To All Product Feature.</li>
-                                                    <li><b>🚀 Added:</b> Auto RTL Switching Feature.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 3.5.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2018, August 02 - v 1.0.8</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> Attachment file size display issue.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 3.4.4</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2018, June 28 - v 1.0.7</b>
-                                                <ul class="square-list">
-                                                    <li><b>🚀 Added:</b> Option to disable download option.</li>
-                                                    <li><b>✅ Fixed:</b> Quick/bulk edit issue.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce Latest Version.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2018, March 26 - v 1.0.6</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 3.3.4</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2018, March 06 - v 1.0.5</b>
-                                                <ul class="square-list">
-                                                    <li><b>🚀 Added:</b> Option to choose List View &amp; Boxed View.
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 7.8.2</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, June 05 - v 1.1.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 6.2.2</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 7.7.1</li>
+<li><b>🔥 Updated:</b> Plugin code</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2022, April 11 - v 1.1.8</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.9.3</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 6.3.1</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, December 30 - v 1.1.7</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.8.2</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 6.0.0</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, June 13 - v 1.1.6</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.7.2</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 5.4.1</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, March 17 - v 1.1.5</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.7.0</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 5.1.0</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, October, 04 - v 1.1.4</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.5.1</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 4.5.2</li>
+<li><b>🔥 Updated:</b> Plugin code.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, August 27 - v 1.1.3</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WordPress 5.5.X.</li>
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 4.4.X.</li>
+<li><b>🔥 Updated:</b> Plugin code.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, July 18 - v 1.1.2</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin for WooCommerce 4.3.X.</li>
+<li><b>🔥 Updated:</b> Plugin code.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, March 18 - v 1.1.1</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 4.0.X.</li>
+<li><b>🔥 Updated:</b> Plugin Code.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, September, 27 - v 1.1.0</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Conflict With Elementor Page Builder.</li>
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 3.7.X.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, March 20 - v 1.0.9</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Global Attachment To All Product Feature.</li>
+<li><b>🚀 Added:</b> Auto RTL Switching Feature.</li>
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 3.5.X.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, August 02 - v 1.0.8</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Attachment file size display issue.</li>
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 3.4.4</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, June 28 - v 1.0.7</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Option to disable download option.</li>
+<li><b>✅ Fixed:</b> Quick/bulk edit issue.</li>
+<li><b>🔥 Updated:</b> Plugin For WooCommerce Latest Version.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, March 26 - v 1.0.6</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 3.3.4</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, March 06 - v 1.0.5</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Option to choose List View &amp; Boxed View.
                                                     </li>
-                                                    <li><b>🚀 Added:</b> Option to include customized tab title for
+<li><b>🚀 Added:</b> Option to include customized tab title for
                                                         individual product.</li>
-                                                    <li><b>🚀 Added:</b> Option to hide file type Icon.</li>
-                                                    <li><b>🚀 Added:</b> Option to hide download counts string.</li>
-                                                    <li><b>🚀 Added:</b> Option to hide file size string.</li>
-                                                    <li><b>🚀 Added:</b> Option to display custom file title.</li>
-                                                    <li><b>🚀 Added:</b> Option to attach external file download links.
+<li><b>🚀 Added:</b> Option to hide file type Icon.</li>
+<li><b>🚀 Added:</b> Option to hide download counts string.</li>
+<li><b>🚀 Added:</b> Option to hide file size string.</li>
+<li><b>🚀 Added:</b> Option to display custom file title.</li>
+<li><b>🚀 Added:</b> Option to attach external file download links.
                                                     </li>
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 3.3.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2018, January, 10 - v 1.0.4</b>
-                                                <ul class="square-list">
-                                                    <li><b>🔥 Updated:</b> Plugin For WooCommerce 3.2.X.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2017, May, 10 - v 1.0.3</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> WooCommerce 3.0 compatibility notice.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2017, March 01 - v 1.0.2</b>
-                                                <ul class="square-list">
-                                                    <li><b>✅ Fixed:</b> Login form issue.</li>
-                                                    <li><b>✅ Fixed:</b> Attachment removal issue.</li>
-                                                    <li><b>✅ Fixed:</b> Total attachment counter display issue in
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 3.3.X.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, January, 10 - v 1.0.4</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin For WooCommerce 3.2.X.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2017, May, 10 - v 1.0.3</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> WooCommerce 3.0 compatibility notice.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2017, March 01 - v 1.0.2</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Login form issue.</li>
+<li><b>✅ Fixed:</b> Attachment removal issue.</li>
+<li><b>✅ Fixed:</b> Total attachment counter display issue in
                                                         product column.</li>
-                                                    <li><b>✅ Fixed:</b> Multi-site compatibility warning message
+<li><b>✅ Fixed:</b> Multi-site compatibility warning message
                                                         displaying issue.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                    <li><b>🔥 Updated:</b> Compatibility with WooCommerce latest
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+<li><b>🔥 Updated:</b> Compatibility with WooCommerce latest
                                                         version.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2016, May, 17 - v 1.0.1</b>
-                                                <ul class="square-list">
-                                                    <li><b>🚀 Added:</b> Theme Settings option for attachment box.</li>
-                                                    <li><b>✅ Fixed:</b> Login box display issue.</li>
-                                                    <li><b>✅ Fixed:</b> File icon display issue in RTL mode.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin language/translation file.</li>
-                                                    <li><b>🔥 Updated:</b> Plugin documentation.</li>
-                                                </ul>
-                                            </div>
-                                            <div class="changelog-release changelog-old">
-                                                <b>2016, May, 16 - v 1.0.0</b>
-                                                <ul class="square-list">
-                                                    <li><b>🚀 Added:</b></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <button aria-expanded="false" class="changelog-toggle" type="button">Show
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2016, May, 17 - v 1.0.1</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Theme Settings option for attachment box.</li>
+<li><b>✅ Fixed:</b> Login box display issue.</li>
+<li><b>✅ Fixed:</b> File icon display issue in RTL mode.</li>
+<li><b>🔥 Updated:</b> Plugin language/translation file.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2016, May, 16 - v 1.0.0</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b></li>
+</ul>
+</div>
+</div>
+</div>
+<button aria-expanded="false" class="changelog-toggle" type="button">Show
                                         More</button>
-                                </div>
-                                <!-- Source & Credit Block  -->
-                                <div class="section-block" id="source_credit">
-                                    <h2 class="block-title">Source &amp; Credit Notes</h2>
-                                    <div class="row">
-                                        <div class="col-md-12 col-12">
-                                            <ol>
-                                                <li>WooCommerce Plugin By <a
-                                                        href="https://www.woothemes.com/woocommerce/"
-                                                        target="_blank">WooCommerce</a></li>
-                                                <li><a href="https://www.jquery.com/">jQuery Plugin</a><br /></li>
-                                                <li><a href="https://fontawesome.com/">Font Awesome</a><br /></li>
-                                            </ol>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <footer class="footer text-center" id="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-6 text-left">
-                    <span>Copyright © 2026 - <a class="text-info"
-                            href="https://bluewindlab.net/?utm_source=docs-wp-plugins&utm_medium=referral&utm_campaign=atfc-documentation&utm_content=footer"
-                            target="_blank">BlueWindLab</a>. All Rights Reserved.</span>
-                </div>
-                <div class="col-6 text-right">
-                    <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-                    <span>Designed by <a class="text-info" href="https://themes.3rdwavemedia.com/"
-                            target="_blank">Xiaoying Riley</a>.</span>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <a id="backTop">Back To Top</a>
-    <!-- Main Javascript -->
-    <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js"
-        type="text/javascript"></script>
-    <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
-    <script>
+</div>
+<!-- Source & Credit Block  -->
+<div class="section-block" id="source_credit">
+<h2 class="block-title">Source &amp; Credit Notes</h2>
+<div class="row">
+<div class="col-md-12 col-12">
+<ol>
+<li>WooCommerce Plugin By <a href="https://www.woothemes.com/woocommerce/" target="_blank">WooCommerce</a></li>
+<li><a href="https://www.jquery.com/">jQuery Plugin</a><br/></li>
+<li><a href="https://fontawesome.com/">Font Awesome</a><br/></li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="footer text-center" id="footer">
+<div class="container">
+<div class="row">
+<div class="col-6 text-left">
+<span>Copyright © 2026 - <a class="text-info" href="https://bluewindlab.net/?utm_source=docs-wp-plugins&amp;utm_medium=referral&amp;utm_campaign=atfc-documentation&amp;utm_content=footer" target="_blank">BlueWindLab</a>. All Rights Reserved.</span>
+</div>
+<div class="col-6 text-right">
+<!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
+<span>Designed by <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a>.</span>
+</div>
+</div>
+</div>
+</footer>
+<a id="backTop">Back To Top</a>
+<!-- Main Javascript -->
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
+<script>
         // Documentation changelog toggle
         (function () {
             var section = document.getElementById('change_log') || document.getElementById('changelog');
@@ -1227,5 +1123,4 @@
         }());
     </script>
 </body>
-
 </html>
