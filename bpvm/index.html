@@ -1073,6 +1073,10 @@ order_type="liked" order="DESC" limit="5" /]
                     totals shown are for those posts.
                   </p>
                   <pre class="language-php"><code class="language-php">[bpvm_stat /]</code></pre>
+                  <p>
+                    Example of vote statistics display:
+                  </p>
+                  <img src="img/shortcode/bpvm_stat.jpg" alt="Vote Statistics Example" />
                   <h4 class="block-title">Shortcode Parameters</h4>
                   <table class="table table-striped table-bordered">
                     <thead>
@@ -1806,6 +1810,12 @@ function cb_pvm_msg_thanks( $content ) {
                           <li><b>✅ Fix:</b> Cross-Site Scripting bug and sql injection bug.</li>
                           <li><b>✅ Fix:</b> Hardened the <code>[bpvm_stat]</code> shortcode queries against SQL
                             injection and bounded its month range.</li>
+                          <li><b>✅ Fix:</b> Restricted the <code>[bpvm_filter]</code> sort direction to supported values to prevent SQL injection.</li>
+                          <li><b>✅ Fix:</b> Validated frontend vote requests and taxonomy add-on date filters before processing votes.</li>
+                          <li><b>✅ Fix:</b> Secured manual vote updates with admin authorization, nonce verification, and input validation.</li>
+                          <li><b>✅ Fix:</b> Secured vote deletion with admin authorization, nonce verification, and database-verified vote rows.</li>
+                          <li><b>✅ Fix:</b> Secured report data requests with nonce checks, validated filters, bounded pagination, and allowlisted sort columns.</li>
+                          <li><b>✅ Fix:</b> Secured report post lookups with admin authorization, nonce verification, and post type validation.</li>
                           <li><b>✅ Fix:</b> Vote count issue.</li>
                           <li><b>✅ Fix:</b> Filter title and content width for mobile screen.</li>
                           <li><b>🔥 Updated:</b> Plugin for WordPress 7.2</li>
