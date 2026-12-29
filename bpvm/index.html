@@ -64,7 +64,30 @@
         <div class="doc-body row">
           <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
             <div class="doc-nav" id="doc-nav">
+              <nav class="nav doc-menu flex-column sticky" id="doc-menu">
+                <a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview &amp;
+                  Installation</a>
+                <nav class="doc-sub-menu nav flex-column">
+                  <a class="nav-link scrollto" href="#requirements">Requirements</a>
+                  <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+                </nav>
 
+                <a class="nav-link scrollto" href="#voting_manager_plugin_setup">Voting Manager Setup</a>
+                <a class="nav-link scrollto" href="#voting_report_manual_votes">Voting Report &amp; Manual Votes</a>
+                <a class="nav-link scrollto" href="#plugin_shortcodes_section">Shortcodes</a>
+                <a class="nav-link scrollto" href="#setup_page_content_section">Options Panel</a>
+                <a class="nav-link scrollto" href="#built_in_widgets_section">Built-in Widgets</a>
+                <a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
+                <a class="nav-link scrollto" href="#support_miscellaneous_section">Support &amp; Miscellaneous</a>
+                <a class="nav-link scrollto" href="#change_log">Change Log</a>
+                <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+                <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
+
+                <small>
+                  <i>Doc Last Update:</i>
+                  <span class="update">06/22/2025</span>
+                </small>
+              </nav>
               <!-- doc-menu-->
             </div>
           </div>
@@ -78,11 +101,11 @@
                   <ul class="square-list">
                     <li>
                       <strong>Version</strong>
-                      <span class="ver">1.4.9</span>
+                      <span class="ver">1.5.2</span>
                     </li>
                     <li>
                       <strong>Recent Update</strong>
-                      <span class="update">06/22/2025</span>
+                      <span class="update">29/12/2026</span>
                     </li>
                     <li>
                       <strong>Release Date</strong>
@@ -1042,6 +1065,49 @@ order_type="liked" order="DESC" limit="5" /]
                     </div>
                   </div>
                 </div>
+                <div class="section-block" id="sc_display_vote_statistics">
+                  <h3 class="block-title">06. Display Vote Statistics</h3>
+                  <p>
+                    Use <code>[bpvm_stat]</code> to display the number of published posts with voting data, plus their
+                    total like and dislike votes. By default, it includes posts published in the last month; the vote
+                    totals shown are for those posts.
+                  </p>
+                  <pre class="language-php"><code class="language-php">[bpvm_stat /]</code></pre>
+                  <h4 class="block-title">Shortcode Parameters</h4>
+                  <table class="table table-striped table-bordered">
+                    <thead>
+                      <tr>
+                        <th width="25%">Attribute</th>
+                        <th width="15%">Type</th>
+                        <th width="15%">Default</th>
+                        <th width="45%">Description</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><em>post_type_filter</em></td>
+                        <td>0 or 1</td>
+                        <td>0</td>
+                        <td>Set to 1 to filter the statistics by the post type specified in <em>post_type</em>.</td>
+                      </tr>
+                      <tr>
+                        <td><em>post_type</em></td>
+                        <td>string</td>
+                        <td>post</td>
+                        <td>Registered post type to include when <em>post_type_filter</em> is 1.</td>
+                      </tr>
+                      <tr>
+                        <td><em>month_range</em></td>
+                        <td>integer</td>
+                        <td>1</td>
+                        <td>Post publication period to include. Values are bounded to 1–1200 months.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p>For example, show statistics for the last six months for standard posts:</p>
+                  <pre
+                    class="language-php"><code class="language-php">[bpvm_stat post_type_filter="1" post_type="post" month_range="6" /]</code></pre>
+                </div>
               </section>
               <!--  Plugin Option Panel Section -->
               <section class="doc-section" id="setup_page_content_section">
@@ -1734,10 +1800,12 @@ function cb_pvm_msg_thanks( $content ) {
                   <div class="row">
                     <div class="col-md-12 col-12">
 
-                      <div class="changelog-release changelog-recent"><b>2025, August 20 - v 1.5.2</b>
+                      <div class="changelog-release changelog-recent"><b>2026, December 29 - v 1.5.2</b>
                         <ul class="square-list">
                           <li><b>✅ Add:</b> Custom report page.</li>
                           <li><b>✅ Fix:</b> Cross-Site Scripting bug and sql injection bug.</li>
+                          <li><b>✅ Fix:</b> Hardened the <code>[bpvm_stat]</code> shortcode queries against SQL
+                            injection and bounded its month range.</li>
                           <li><b>✅ Fix:</b> Vote count issue.</li>
                           <li><b>✅ Fix:</b> Filter title and content width for mobile screen.</li>
                           <li><b>🔥 Updated:</b> Plugin for WordPress 7.2</li>
