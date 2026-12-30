@@ -75,6 +75,7 @@
                 <a class="nav-link scrollto" href="#voting_manager_plugin_setup">Voting Manager Setup</a>
                 <a class="nav-link scrollto" href="#voting_report_manual_votes">Voting Report &amp; Manual Votes</a>
                 <a class="nav-link scrollto" href="#plugin_shortcodes_section">Shortcodes</a>
+                <a class="nav-link scrollto" href="#gutenberg_blocks_section">Gutenberg Blocks</a>
                 <a class="nav-link scrollto" href="#setup_page_content_section">Options Panel</a>
                 <a class="nav-link scrollto" href="#built_in_widgets_section">Built-in Widgets</a>
                 <a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
@@ -589,6 +590,10 @@
                 <p>The shortcode editor allows you to seamlessly integrate the voting panel anywhere on your website.
                 </p>
                 <p>It consists of two main sections for easy customization and implementation.</p>
+                <p>The TinyMCE shortcode editor uses a native dialog and native date inputs. You can move the
+                  dialog by dragging its title bar. Its post type list follows the Voting Report: it includes
+                  enabled post types with content and excludes <code>wp_global_styles</code> and
+                  <code>wp_navigation</code>. Custom date values are stored in <code>YYYY-MM-DD</code> format.</p>
                 <div class="row">
                   <div class="col text-center">
                     <div class="doc-img-box">
@@ -1132,6 +1137,43 @@ order_type="liked" order="DESC" limit="5" /]
                     class="language-php"><code class="language-php">[bpvm_stat post_type_filter="1" post_type="post" month_range="6" /]</code></pre>
                 </div>
               </section>
+              <!-- Gutenberg Blocks Section -->
+              <section class="doc-section" id="gutenberg_blocks_section">
+                <h2 class="section-title">Gutenberg Blocks</h2>
+                <p>
+                  BPVM includes two blocks that match the Voting Panel and Custom Filter choices in the TinyMCE
+                  shortcode editor. In the block inserter, search for the block name or browse the
+                  <strong>BPVM Blocks</strong> category.
+                </p>
+                <div class="section-block" id="bpvm_voting_block">
+                  <h3 class="block-title">Voting Panel</h3>
+                  <p>
+                    Add the <strong>Voting Panel</strong> block to display the voting interface. It uses the post that
+                    contains the block by default. In the block settings, you can choose another published post of the
+                    current post type, toggle voting bar animation, and choose separate like and dislike bar themes.
+                  </p>
+                  <p>
+                    The frontend uses the selected post’s BPVM voting settings. When the block targets the post that
+                    contains it, BPVM suppresses automatic placement for that post to prevent a duplicate vote box.
+                  </p>
+                </div>
+                <div class="section-block" id="bpvm_custom_filter_block">
+                  <h3 class="block-title">Custom Filter</h3>
+                  <p>
+                    Add the <strong>Custom Filter</strong> block to display posts sorted by like or dislike votes. Its
+                    post type selector follows Voting Report: it includes enabled post types with at least one
+                    non-trashed, non-auto-draft post and excludes <code>wp_global_styles</code> and
+                    <code>wp_navigation</code>. Other settings control thumbnails, date filtering, post limit, and
+                    vote order.
+                  </p>
+                  <p>
+                    The date filter is enabled by default with a one-week interval. You can turn it off to include all
+                    dates, choose a one-day or one-month interval, or select a custom date range. The end date defaults
+                    to today when left unset. A missing or invalid start date falls back to one week. Results default
+                    to descending order; you can choose ascending order in the block settings.
+                  </p>
+                </div>
+              </section>
               <!--  Plugin Option Panel Section -->
               <section class="doc-section" id="setup_page_content_section">
                 <h2 class="section-title">Plugin Options Panel</h2>
@@ -1348,16 +1390,14 @@ order_type="liked" order="DESC" limit="5" /]
                 <div class="section-block" id="tipsy_options_settings">
                   <div class="row">
                     <div class="col-md-12 col-12">
-                      <h3 class="block-title">Tipsy Options</h3>
+                      <h3 class="block-title">Tooltip Options</h3>
                       <p>
                         From the
-                        <strong>Tipsy Options</strong>
-                        tab , you can set the custom message for both like &amp; dislike
-                        <em>tooltip box</em>,
-                        customize the tooltip
-                        <em>text and background color</em>. Additionally, if you wish, you can
-                        <em>turn OFF</em>
-                        tooltip feature from this tab.
+                        <strong>Tooltip Options</strong>
+                        tab, you can set the custom message for the like and dislike buttons and customize the tooltip
+                        text and background colors. This setting also controls tooltips on share buttons. Turn off
+                        <em>Show Tool Tip</em> to disable tooltips. Tooltips use lightweight CSS and do not require
+                        the Tipsy JavaScript library.
                       </p>
                       <div class="doc-img-box">
                         <a class="venobox" href="img/options/tipsy/1.png">
@@ -1857,10 +1897,17 @@ function cb_pvm_msg_thanks( $content ) {
                             feedback remains available from the Feedback admin page.</li>
                           <li><b>✅ Updated:</b> The Feedback admin page displays 10 messages per page with pagination.</li>
                           <li><b>✅ Updated:</b> Scoped plugin admin scripts and styles to the plugin pages and post editor screens that use them. DataTables, Chart.js, and shortcode editor assets load only where needed.</li>
+                          <li><b>✅ Updated:</b> The TinyMCE shortcode editor now uses a native dialog, native date inputs, and a draggable title bar. Its post type choices follow the Voting Report list, and it no longer enqueues jQuery UI.</li>
                           <li><b>✅ Updated:</b> Voting Report’s Post Types filter lists enabled post types that contain at least one post, excluding <code>wp_global_styles</code> and <code>wp_navigation</code>.</li>
                           <li><b>✅ Updated:</b> Manual vote entries are limited to 999 votes and can be added in additional batches.</li>
                           <li><b>✅ Updated:</b> Replaced dashboard widget emoji icons with native WordPress Dashicons.</li>
                           <li><b>✅ Updated:</b> Redesigned the plugin About page with setup shortcuts, feature cards, a quick-start guide, and support links.</li>
+                          <li><b>✅ Updated:</b> Replaced the full Font Awesome frontend payload with a subset covering all plugin-used and selectable icons.</li>
+                          <li><b>✅ Updated:</b> Removed the unused full Font Awesome stylesheet; the compatible icon subset remains in use.</li>
+                          <li><b>✅ Updated:</b> Replaced Tipsy with lightweight CSS tooltips for voting and share buttons; tooltip text, colors, and the enable/disable setting remain available.</li>
+                          <li><b>🚀 Added:</b> Voting Panel and Custom Filter Gutenberg blocks with controls matching the TinyMCE shortcode editor.</li>
+                          <li><b>✅ Updated:</b> Custom Filter blocks default to descending order and use today when a custom end date is blank.</li>
+                          <li><b>✅ Updated:</b> Custom Filter block post type choices now follow the Voting Report list.</li>
                           <li><b>✅ Updated:</b> Aligned Visual Report filters and removed its CSV/PDF export controls
                             and handlers.</li>
                           <li><b>✅ Updated:</b> Feedback counts in post lists now link to the Feedback page filtered
