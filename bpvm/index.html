@@ -328,13 +328,14 @@
                       <h4 class="block-title" id="manage_feedbacks">Feedback Output (Admin View)</h4>
                       <p>
                         Review feedback from all posts in one place by opening <strong>Voting Manager &gt;&gt;
-                        Feedback</strong> in the WordPress dashboard. The post editor no longer displays individual
+                          Feedback</strong> in the WordPress dashboard. The post editor no longer displays individual
                         feedback messages. The Feedback page lists messages submitted with negative votes and links each
                         message to its post.
                       </p>
                       <ul>
                         <li>Search by post title or filter the list by post type.</li>
-                        <li>The table displays 10 feedback messages per page, with pagination for additional results.</li>
+                        <li>The table displays 10 feedback messages per page, with pagination for additional results.
+                        </li>
                         <li>New feedback includes its submission date. Older feedback created before dates were stored
                           is marked <strong>Not recorded</strong>.</li>
                         <li>Use the <strong>X</strong> button and confirm the prompt to remove a feedback message.</li>
@@ -517,7 +518,8 @@
                   <li>Get like and dislike vote counts for every posts.</li>
                   <li>Set filters to show only like/dislike vote counts.</li>
                   <li>You can set custom date range to get detail report of post voting.</li>
-                  <li>The Post Types filter lists enabled post types that contain at least one post, excluding <code>wp_global_styles</code> and <code>wp_navigation</code>.</li>
+                  <li>The Post Types filter lists enabled post types that contain at least one post, excluding
+                    <code>wp_global_styles</code> and <code>wp_navigation</code>.</li>
                   <li>Add manual votes ( like/dislike ) for any posts.</li>
                   <li>Manual vote entries accept up to 999 votes; add larger totals in separate batches.</li>
                   <li>Remove votes for any posts/pages.</li>
@@ -593,7 +595,8 @@
                 <p>The TinyMCE shortcode editor uses a native dialog and native date inputs. You can move the
                   dialog by dragging its title bar. Its post type list follows the Voting Report: it includes
                   enabled post types with content and excludes <code>wp_global_styles</code> and
-                  <code>wp_navigation</code>. Custom date values are stored in <code>YYYY-MM-DD</code> format.</p>
+                  <code>wp_navigation</code>. Custom date values are stored in <code>YYYY-MM-DD</code> format.
+                </p>
                 <div class="row">
                   <div class="col text-center">
                     <div class="doc-img-box">
@@ -1141,8 +1144,8 @@ order_type="liked" order="DESC" limit="5" /]
               <section class="doc-section" id="gutenberg_blocks_section">
                 <h2 class="section-title">Gutenberg Blocks</h2>
                 <p>
-                  BPVM includes two blocks that match the Voting Panel and Custom Filter choices in the TinyMCE
-                  shortcode editor. In the block inserter, search for the block name or browse the
+                  BPVM includes four blocks for the Voting Panel, Custom Filter, Specific Post Results, and Category
+                  Wise Post Filter. In the block inserter, search for a block name or browse the
                   <strong>BPVM Blocks</strong> category.
                 </p>
                 <div class="section-block" id="bpvm_voting_block">
@@ -1173,7 +1176,31 @@ order_type="liked" order="DESC" limit="5" /]
                     to descending order; you can choose ascending order in the block settings.
                   </p>
                 </div>
-              </section>
+                <div class="section-block" id="bpvm_specific_post_results_block">
+                  <h3 class="block-title">Specific Post Results</h3>
+                  <p>
+                    Add the <strong>Specific Post Results</strong> block to display voting boxes for selected posts.
+                    Search published posts by title and select results to add them to the selected items list. Drag
+                    selected items to change their display order. Removing an item asks for confirmation. You can also
+                    choose whether to number the titles and select the HTML heading tag used for each title. The block
+                    renders through the existing <code>[pvm_lists]</code> shortcode.
+                  </p>
+                  <pre
+                    class="language-php"><code class="language-php">[pvm_lists ids="820,13,9,8,6,99" show_number="1" title_tag="h4" /]</code></pre>
+                </div>
+                <div class="section-block" id="bpvm_taxonomy_filter_block">
+                  <h3 class="block-title">Category Wise Post Filter</h3>
+                  <p>
+                    Add the <strong>Category Wise Post Filter</strong> block to display voting results for posts in
+                    selected taxonomy terms. Select a post type and an attached taxonomy, then search and add one or more
+                    terms. Drag the selected terms to reorder the selected list. Leave terms empty to include all terms
+                    for that taxonomy. The remaining settings choose Likes or Dislikes ordering, the posts per page,
+                    title tag, numbering, and optional net-vote sorting. The block uses the existing
+                    <code>[pvm_taxonomy_filter]</code> shortcode, including frontend pagination.
+                  </p>
+                  <pre class="language-php"><code class="language-php">[pvm_taxonomy_filter post_type="bwl_advanced_faq" taxonomy="advanced_faq_category" taxonomy_cats="category-1"]</code></pre>
+                </div>
+</section>
               <!--  Plugin Option Panel Section -->
               <section class="doc-section" id="setup_page_content_section">
                 <h2 class="section-title">Plugin Options Panel</h2>
@@ -1895,19 +1922,40 @@ function cb_pvm_msg_thanks( $content ) {
                             page link and removed the unused product-fetch code.</li>
                           <li><b>✅ Updated:</b> Removed per-post Voting Feedbacks from the voting settings meta box;
                             feedback remains available from the Feedback admin page.</li>
-                          <li><b>✅ Updated:</b> The Feedback admin page displays 10 messages per page with pagination.</li>
-                          <li><b>✅ Updated:</b> Scoped plugin admin scripts and styles to the plugin pages and post editor screens that use them. DataTables, Chart.js, and shortcode editor assets load only where needed.</li>
-                          <li><b>✅ Updated:</b> The TinyMCE shortcode editor now uses a native dialog, native date inputs, and a draggable title bar. Its post type choices follow the Voting Report list, and it no longer enqueues jQuery UI.</li>
-                          <li><b>✅ Updated:</b> Voting Report’s Post Types filter lists enabled post types that contain at least one post, excluding <code>wp_global_styles</code> and <code>wp_navigation</code>.</li>
-                          <li><b>✅ Updated:</b> Manual vote entries are limited to 999 votes and can be added in additional batches.</li>
-                          <li><b>✅ Updated:</b> Replaced dashboard widget emoji icons with native WordPress Dashicons.</li>
-                          <li><b>✅ Updated:</b> Redesigned the plugin About page with setup shortcuts, feature cards, a quick-start guide, and support links.</li>
-                          <li><b>✅ Updated:</b> Replaced the full Font Awesome frontend payload with a subset covering all plugin-used and selectable icons.</li>
-                          <li><b>✅ Updated:</b> Removed the unused full Font Awesome stylesheet; the compatible icon subset remains in use.</li>
-                          <li><b>✅ Updated:</b> Replaced Tipsy with lightweight CSS tooltips for voting and share buttons; tooltip text, colors, and the enable/disable setting remain available.</li>
-                          <li><b>🚀 Added:</b> Voting Panel and Custom Filter Gutenberg blocks with controls matching the TinyMCE shortcode editor.</li>
-                          <li><b>✅ Updated:</b> Custom Filter blocks default to descending order and use today when a custom end date is blank.</li>
-                          <li><b>✅ Updated:</b> Custom Filter block post type choices now follow the Voting Report list.</li>
+                          <li><b>✅ Updated:</b> The Feedback admin page displays 10 messages per page with pagination.
+                          </li>
+                          <li><b>✅ Updated:</b> Scoped plugin admin scripts and styles to the plugin pages and post
+                            editor screens that use them. DataTables, Chart.js, and shortcode editor assets load only
+                            where needed.</li>
+                          <li><b>✅ Updated:</b> The TinyMCE shortcode editor now uses a native dialog, native date
+                            inputs, and a draggable title bar. Its post type choices follow the Voting Report list, and
+                            it no longer enqueues jQuery UI.</li>
+                          <li><b>✅ Updated:</b> Voting Report’s Post Types filter lists enabled post types that contain
+                            at least one post, excluding <code>wp_global_styles</code> and <code>wp_navigation</code>.
+                          </li>
+                          <li><b>✅ Updated:</b> Manual vote entries are limited to 999 votes and can be added in
+                            additional batches.</li>
+                          <li><b>✅ Updated:</b> Replaced dashboard widget emoji icons with native WordPress Dashicons.
+                          </li>
+                          <li><b>✅ Updated:</b> Redesigned the plugin About page with setup shortcuts, feature cards, a
+                            quick-start guide, and support links.</li>
+                          <li><b>✅ Updated:</b> Replaced the full Font Awesome frontend payload with a subset covering
+                            all plugin-used and selectable icons.</li>
+                          <li><b>✅ Updated:</b> Removed the unused full Font Awesome stylesheet; the compatible icon
+                            subset remains in use.</li>
+                          <li><b>✅ Updated:</b> Replaced Tipsy with lightweight CSS tooltips for voting and share
+                            buttons; tooltip text, colors, and the enable/disable setting remain available.</li>
+                          <li><b>🚀 Added:</b> Voting Panel and Custom Filter Gutenberg blocks with controls matching
+                            the TinyMCE shortcode editor.</li>
+                          <li><b>🚀 Added:</b> A Specific Post Results Gutenberg block for <code>[pvm_lists]</code>,
+                            with searchable post selection, drag ordering, numbering, title tag settings, and confirmed
+                            removal.</li>
+                          <li><b>🚀 Added:</b> A Category Wise Post Filter Gutenberg block for
+                            <code>[pvm_taxonomy_filter]</code>, with searchable and reorderable terms, vote order, and display controls.</li>
+                          <li><b>✅ Updated:</b> Custom Filter blocks default to descending order and use today when a
+                            custom end date is blank.</li>
+                          <li><b>✅ Updated:</b> Custom Filter block post type choices now follow the Voting Report list.
+                          </li>
                           <li><b>✅ Updated:</b> Aligned Visual Report filters and removed its CSV/PDF export controls
                             and handlers.</li>
                           <li><b>✅ Updated:</b> Feedback counts in post lists now link to the Feedback page filtered
