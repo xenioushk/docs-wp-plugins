@@ -326,13 +326,14 @@
                       </div>
                       <h4 class="block-title" id="manage_feedbacks">Feedback Output (Admin View)</h4>
                       <p>
-                        You can still review feedback while editing an individual post. To review messages from all
-                        posts in one place, open <strong>Voting Manager &gt;&gt; Feedback</strong> in the WordPress
-                        dashboard. This page lists feedback submitted with negative votes and links each message to its
-                        post.
+                        Review feedback from all posts in one place by opening <strong>Voting Manager &gt;&gt;
+                        Feedback</strong> in the WordPress dashboard. The post editor no longer displays individual
+                        feedback messages. The Feedback page lists messages submitted with negative votes and links each
+                        message to its post.
                       </p>
                       <ul>
                         <li>Search by post title or filter the list by post type.</li>
+                        <li>The table displays 10 feedback messages per page, with pagination for additional results.</li>
                         <li>New feedback includes its submission date. Older feedback created before dates were stored
                           is marked <strong>Not recorded</strong>.</li>
                         <li>Use the <strong>X</strong> button and confirm the prompt to remove a feedback message.</li>
@@ -364,6 +365,12 @@
                         Apart from that, the
                         <strong>voting status</strong> column
                         mentions the voting box display condition (show/hide/paused/closed/not started).
+                      </p>
+                      <p>
+                        Click a count in the <strong>Feedback</strong> column to open the central Feedback page filtered
+                        to that post. Click the <strong>Like</strong>, <strong>Dislike</strong>, or
+                        <strong>Feedback</strong> column heading to sort the post list by that count. Click the heading
+                        again to reverse the sort order; posts with zero counts remain in the list.
                       </p>
                       <div class="doc-img-box text-left">
                         <a class="venobox" href="img/setup/custom_column/1.png">
@@ -509,7 +516,9 @@
                   <li>Get like and dislike vote counts for every posts.</li>
                   <li>Set filters to show only like/dislike vote counts.</li>
                   <li>You can set custom date range to get detail report of post voting.</li>
+                  <li>The Post Types filter lists enabled post types that contain at least one post, excluding <code>wp_global_styles</code> and <code>wp_navigation</code>.</li>
                   <li>Add manual votes ( like/dislike ) for any posts.</li>
+                  <li>Manual vote entries accept up to 999 votes; add larger totals in separate batches.</li>
                   <li>Remove votes for any posts/pages.</li>
                   <li>Download voting counts in CSV format.</li>
                 </ul>
@@ -1837,11 +1846,27 @@ function cb_pvm_msg_thanks( $content ) {
                             per-post edit permissions, and validation of status and vote reset values.</li>
                           <li><b>✅ Fix:</b> Secured feedback removal with validated post and feedback IDs, nonce
                             verification, and permission checks before deleting an existing message.</li>
+                          <li><b>✅ Fix:</b> Secured voting backups with admin and nonce checks, validated backup data,
+                            restricted file permissions, and authenticated downloads.</li>
                           <li><b>🚀 Added:</b> A Feedback submenu that lists negative vote feedback across posts,
                             with title and post type filters, dates for new feedback, confirmed removal, and wrapped
                             long messages. Existing feedback does not have stored dates.</li>
+                          <li><b>✅ Updated:</b> Replaced the local Our Products admin display with an outbound product
+                            page link and removed the unused product-fetch code.</li>
+                          <li><b>✅ Updated:</b> Removed per-post Voting Feedbacks from the voting settings meta box;
+                            feedback remains available from the Feedback admin page.</li>
+                          <li><b>✅ Updated:</b> The Feedback admin page displays 10 messages per page with pagination.</li>
+                          <li><b>✅ Updated:</b> Scoped plugin admin scripts and styles to the plugin pages and post editor screens that use them. DataTables, Chart.js, and shortcode editor assets load only where needed.</li>
+                          <li><b>✅ Updated:</b> Voting Report’s Post Types filter lists enabled post types that contain at least one post, excluding <code>wp_global_styles</code> and <code>wp_navigation</code>.</li>
+                          <li><b>✅ Updated:</b> Manual vote entries are limited to 999 votes and can be added in additional batches.</li>
+                          <li><b>✅ Updated:</b> Replaced dashboard widget emoji icons with native WordPress Dashicons.</li>
+                          <li><b>✅ Updated:</b> Redesigned the plugin About page with setup shortcuts, feature cards, a quick-start guide, and support links.</li>
+                          <li><b>✅ Updated:</b> Aligned Visual Report filters and removed its CSV/PDF export controls
+                            and handlers.</li>
                           <li><b>✅ Updated:</b> Feedback counts in post lists now link to the Feedback page filtered
                             to that post.</li>
+                          <li><b>✅ Updated:</b> Like, Dislike, and Feedback post-list columns are sortable in both
+                            directions, with centered headers aligned to their counts.</li>
                           <li><b>✅ Fix:</b> Vote count issue.</li>
                           <li><b>✅ Fix:</b> Filter title and content width for mobile screen.</li>
                           <li><b>🔥 Updated:</b> Plugin for WordPress 7.2</li>
