@@ -149,7 +149,7 @@
                   <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
                 </nav>
                 <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
-                <small><i>Doc Last Update:</i><span class="update">08/03/2023</span></small>
+                <small><i>Doc Last Update:</i><span class="update">12/31/2026</span></small>
               </nav>
               <!-- doc-menu-->
             </div>
@@ -162,8 +162,8 @@
                 <h2 class="section-title">About BWL Knowledge Base Manager</h2>
                 <div class="section-block">
                   <ul class="square-list">
-                    <li><strong>Version:</strong><span class="ver">1.6.4</span></li>
-                    <li><strong>Recent Update:</strong> <span class="update">08/03/2023</span></li>
+                    <li><strong>Version:</strong><span class="ver">1.6.5</span></li>
+                    <li><strong>Recent Update:</strong> <span class="update">12/31/2026</span></li>
                     <li><strong>Release Date:</strong> 14/06/2014</li>
                     <li><strong>Premium Support:</strong> <a
                         href="http://codecanyon.net/item/bwl-knowledge-base-manager/7972812/support/contact">Send
@@ -1078,8 +1078,11 @@
                 <!--  Plugin Shortcode Intro -->
                 <div class="section-block">
                   <h2 class="section-title">Plugin Shortcodes:</h2>
-                  <p>Now, you can easily add knowledgebase posts into any page or post using the shortcode. Please check
-                    the following steps to use BWL Knowledgebase Manager plugin shortcode editor.</p>
+                  <p>Use the BWL Knowledgebase Manager shortcode editor in the Classic Editor to add search boxes,
+                    tabbed KB lists, and category or tag listings. Select a complete existing KB shortcode set before
+                    opening the editor to load its supported settings for editing. Tab presets can be searched and
+                    reordered by dragging. Category and tag listings include all terms; the editor does not provide
+                    term-by-term selection.</p>
                   <p>
                     <strong class="steps">Step 01:</strong>
                     Go to the post/page and click on
@@ -2943,7 +2946,7 @@ function cb_bkb_user_email_field_hints( $content ) {
                   <div class="row">
                     <div class="col-md-12 col-12">
                       <p>
-                        <b>Upgrading to version <span class="ver">1.6.4</span></b>
+                        <b>Upgrading to version <span class="ver">1.6.5</span></b>
                       </p>
                       <ul>
                         <li>Replace all files and directories in your
@@ -2975,6 +2978,179 @@ function cb_bkb_user_email_field_hints( $content ) {
                   <h2 class="block-title">Change Log</h2>
                   <div class="row">
                     <div class="col-md-12 col-12">
+                      <div class="changelog-release changelog-recent">
+                        <b>2026, December, 31 - v 1.6.5</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Knowledge Base analytics with clearer summary metrics, rankings, and
+                            filters.</li>
+                          <li><b>🔥 Updated:</b> KB sorting, taxonomy sorting, add-ons, and plugin information admin
+                            pages.
+                          </li>
+                          <li><b>🔥 Updated:</b> Feedback submission dates in the admin list, newest-first ordering,
+                            article filtering, and pagination.</li>
+                          <li><b>🔥 Updated:</b> Frontend voting controls and replaced Tipsy with a lightweight CSS
+                            tooltip.</li>
+                          <li><b>✅ Fixed:</b> Feedback messages to 300 characters in the form and on the server.</li>
+                          <li><b>✅ Fixed:</b> Feedback email, CAPTCHA and question form field display issues.</li>
+                          <li><b>🔥 Updated:</b> Related-post widget with an optional excerpt, hidden by default, and
+                            newest-first related articles.</li>
+                          <li><b>🔥 Updated:</b> Frontend attachment cards and the admin attachment editor, including
+                            drag ordering and confirmation before removal.</li>
+                          <li><b>🔥 Updated:</b> Social share buttons with accessible labels and corrected, encoded
+                            share
+                            links.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2026, December, 24 - v 1.6.4</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> TinyMCE shortcode editor with a native draggable modal, searchable and
+                            reorderable tab presets, and editing for selected shortcodes.</li>
+                          <li><b>🔥 Updated:</b> Category and tag shortcode controls to generate listings for all terms
+                            without a term selector.</li>
+                          <li><b>✅ Fixed:</b> Cross Site Scripting (XSS) issue and improved security.</li>
+                          <li><b>🚀 Added:</b> Gutenberg blocks for KB search, article lists, tabbed articles, question
+                            submission, and hierarchical article navigation.</li>
+                          <li><b>🚀 Added:</b> Public read-only REST API endpoints for articles, search, categories, and
+                            tags.</li>
+                          <li><b>🔥 Updated:</b> KB list block with carousel, content alignment, ordering, and
+                            per-category
+                            and tag limits.</li>
+                          <li><b>🔥 Updated:</b> Accordion layout and removed its third-party accordion library.</li>
+                          <li><b>🔥 Updated:</b> Live search with safer query handling, better result output, and
+                            protection against stale or failed AJAX responses.</li>
+                          <li><b>🔥 Updated:</b> Live search suggestions dropdown scrolls when the results exceed the
+                            visible area.</li>
+                          <li><b>✅ Fixed:</b> Table of contents layout, related articles, sticky button behavior, and KB
+                            search block styles.</li>
+                          <li><b>✅ Fixed:</b> Tab block reordering, taxonomy columns, and conflicts in CMB meta box
+                            JavaScript.</li>
+                          <li><b>❌ Removed:</b> Documentation builder and related documentation files from the plugin.
+                          </li>
+                          <li><b>🔥 Updated:</b> Gutenberg block and REST API reference, plus current compatibility
+                            requirements.</li>
+                          <li><b>🚀 Added:</b> Developer test commands for PHP/JavaScript unit tests, WordPress
+                            integration
+                            tests, and PHPStan analysis.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, June, 24 - v 1.6.3</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Table of Contents hide issue.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, May, 30 - v 1.6.2</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Admin panel custom post type taxonomy filter issue.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.8.1.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, May, 25 - v 1.6.1</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> License notice for Knowledgedesk WordPress theme.</li>
+                          <li><b>🔥 Updated:</b> Plugin shortcode editor subcategory display issue.</li>
+                          <li><b>🔥 Updated:</b> Plugin dashboard widget icon.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, May, 24 - v 1.6.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin shortcode editor icon and overlay issue for the Gutenberg
+                            editor.
+                          </li>
+                          <li><b>🔥 Updated:</b> Plugin scheduler functions bug.</li>
+                          <li><b>🔥 Updated:</b> Plugin custom and sortable columns.</li>
+                          <li><b>🔥 Updated:</b> Plugin dashboard widget and notices.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, May, 13 - v 1.5.9</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Plugin options panel translation issue.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, April, 18 - v 1.5.8</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin custom post type constants.</li>
+                          <li><b>🔥 Updated:</b> Plugin counter list style.</li>
+                          <li><b>✅ Fixed:</b> Single post permalink issue.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, April, 12 - v 1.5.7</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin constants and language files.</li>
+                          <li><b>✅ Fixed:</b> Search box shortcode animation and list style.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WooCommerce 9.8.1 and WP Bakery Page Builder 8.3.1.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2025, March, 29 - v 1.5.6</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin options panel tabs and content.</li>
+                          <li><b>✅ Fixed:</b> Plugin automatic update feature.</li>
+                          <li><b>🔥 Updated:</b> KB post view counter.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.7.2 and WooCommerce 9.7.2.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, December, 10 - v 1.5.5</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.7.1 and WooCommerce 9.4.3.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, September, 22 - v 1.5.4</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.6.2.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, August, 10 - v 1.5.3</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.6.1.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, July, 16 - v 1.5.2</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.6.</li>
+                          <li><b>🚀 Added:</b> Offline purchase verification.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.5.5.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, June, 20 - v 1.5.1</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Email issue for external question submission.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.5.4.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, March, 12 - v 1.5.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code and WordPress 6.4.3 compatibility.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2024, January, 04 - v 1.4.9</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> KB accordion layout.</li>
+                          <li><b>✅ Fixed:</b> Shortcode save issue for Gutenberg editor.</li>
+                          <li><b>🔥 Updated:</b> Plugin for WordPress 6.4.2.</li>
+                        </ul>
+                      </div>
+                      <div class="changelog-release changelog-recent">
+                        <b>2023, September, 01 - v 1.4.8</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Plugin shortcode issues.</li>
+                          <li><b>🔥 Updated:</b> Plugin code and Restrict KB Access by User Role addon to 1.0.8.</li>
+                        </ul>
+                      </div>
                       <div class="changelog-release changelog-recent">
                         <b>2023, August 03 - v 1.4.7</b>
                         <ul class="square-list">
