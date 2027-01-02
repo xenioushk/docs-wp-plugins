@@ -99,7 +99,7 @@
                 <a class="nav-link scrollto" href="#change_log">Change Log</a>
                 <a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
                 <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
-                <small><i>Doc Last Update:</i><span class="update">10/08/2026</span></small>
+                <small><i>Doc Last Update:</i><span class="update">31/12/2026</span></small>
               </nav>
               <!--//doc-menu-->
             </div>
@@ -114,12 +114,12 @@
                   <ul class="square-list">
                     <li>
                       <strong>Version:</strong>
-                      <span class="ver">1.5.0</span>
+                      <span class="ver">1.5.1</span>
                     </li>
                     <li>
                       <strong>Recent Update:</strong>
 
-                      <span class="update">10/08/2026</span>
+                      <span class="update">31/12/2026</span>
                     </li>
                     <li>
                       <strong>Release Date:</strong>
@@ -302,7 +302,7 @@
                         <em>New FAQ</em>
                         and
                         <em>Global FAQ</em>
-                        respectively.
+                        respectively. You can reposition the editor by dragging its header.
                       </p>
                       <p>
                         <strong class="steps">Step 03:</strong>
@@ -487,14 +487,20 @@
                         <strong class="steps">Step 03:</strong>
                         Click on the
                         <em>Quick Edit</em>
-                        link to get more options. Now, if you would like to
+                        link to get more options. If you would like to
                         <strong>Auto Integrate</strong>
-                        that FAQ to every product, select
+                        that FAQ with every product, select
                         <em>Yes</em>
-                        from
-                        the
+                        from the
                         <strong>Add To Automatic FAQ</strong>
-                        drop down.
+                        drop-down. Choose <em>No</em> to disable automatic integration for that FAQ.
+                      </p>
+                      <p>
+                        You can also select multiple Global FAQs and choose
+                        <em>Bulk Edit</em> from the actions menu. Set
+                        <strong>Add To Automatic FAQ</strong> to
+                        <em>Yes</em> to enable integration or <em>No</em> to disable it for all selected FAQs.
+                        Choose <em>- No Change -</em> to leave each selected FAQ's current setting unchanged.
                       </p>
                       <div class="doc-img-box text-left">
                         <a class="venobox" href="img/operate/add_faq/auto_faq/3.png">
@@ -577,11 +583,9 @@
                       <p>
                         <strong class="steps">Step 02:</strong>
                         Next, click on the
-                        <strong>FAQ Sort Icon</strong>, a modal window will appear which contains the FAQs associated
-                        with that particular product. Now, just
-                        <em>drag &amp; drop FAQ rows
-                        </em>according
-                        to your preference like the following screenshot.
+                        <strong>FAQ Sort Icon</strong>, a sorting window will open with the FAQs associated with that
+                        product. Drag and drop FAQ rows into the order you want. You can also focus a row and press
+                        <kbd>Alt</kbd> + <kbd>Up</kbd> or <kbd>Down</kbd> to move it.
                       </p>
                       <div class="doc-img-box text-left">
                         <a class="venobox" href="img/operate/sort_faq/2.png">
@@ -592,8 +596,8 @@
                       <p>
                         <strong class="steps">Step 03:</strong>
                         Once ordering done, click on the
-                        <em>Save</em>
-                        button to store new FAQs order in to database.
+                        <em>Save Order</em>
+                        button to store the new FAQ order in the database.
                       </p>
                       <div class="doc-img-box text-left">
                         <a class="venobox" href="img/operate/sort_faq/3.png">
@@ -607,7 +611,7 @@
                 <div class="section-block" id="hide_faq_tab">
                   <div class="row">
                     <div class="col-md-12 col-12">
-                      <h3 class="block-title">Hide FAQ Tab</h3>
+                      <h3 class="block-title">FAQ Tab Status</h3>
                       <p>
                         <strong class="steps">Step 01:</strong>
                         If you would like to hide FAQ tab for a particular product page, then go to that
@@ -616,12 +620,12 @@
                       <p>
                         <strong class="steps">Step 02:</strong>
                         Next, you will get
-                        <em>Hide FAQ Tab?</em>
+                        <em>FAQ Tab Status</em>
                         drop down in
                         <em>BWL Woo FAQ Display &amp; Theme Settings
                         </em>
                         panel. From that drop down list choose
-                        <em>Yes</em>.
+                        <em>Hidden</em> to hide the FAQ tab, or <em>Visible</em> to show it.
                       </p>
                       <p>
                         <strong class="steps">Step 03:</strong>
@@ -643,10 +647,11 @@
                           <h4 class="callout-title">Note:</h4>
                           <p>Using
                             <strong>Quick and Bulk Edit method</strong>
-                            you can hide multiple product FAQ tab.
+                            you can change the <strong>FAQ Tab Status</strong> for multiple products. Choose <em>Hidden</em> to hide the tab or <em>Visible</em> to show it.
                           </p>
                         </div>
                       </div>
+                      <p>The Quick Edit and Bulk Edit field is named <strong>FAQ Tab Status</strong> and provides <strong>Hidden</strong> and <strong>Visible</strong> choices.</p>
                       <p>
                         <strong>Example of Quick Edit Mode:</strong>
                       </p>
@@ -702,13 +707,15 @@
                 <!--  Plugin Shortcode Intro -->
                 <div class="section-block">
                   <h2 class="section-title">Plugin Shortcodes</h2>
-                  <p>Using the following shortcode, you can easily display
-                    <strong>Global FAQs</strong>
-                    any where of your website.
-                  </p>
-                  <p>
-                    <strong>Available shortcodes listed in below -</strong>
-                  </p>
+                  <p>Use <code>[bwpfm_faq]</code> for product FAQs or <code>[wpfm_global_faqs]</code> for reusable global FAQs.</p>
+                  <h3 class="block-title">FAQ search and pagination</h3>
+                  <p>Type at least two characters to search questions and answers across all pages of the current accordion.
+                    A spinner replaces the magnifying glass while the search runs. All matching FAQs display together, expand, and highlight the search term.</p>
+                  <p>When not searching, use <strong>Previous</strong> and <strong>Next</strong> to browse FAQ pages. These controls appear only when pagination is enabled and the FAQ list spans more than one page.</p>
+                  <p>In <strong>BWL Woo FAQ &gt; Option Panel &gt; General Options</strong>, <strong>Hide Search box?</strong> independently hides the search field. <strong>Disable pagination</strong> is off by default; turn it on to show all FAQs at once. <strong>FAQ Items per page?</strong> sets the default page size to 5 and can be changed as needed.</p>
+                  <p>Select the <strong>×</strong> button or press <kbd>Escape</kbd> in the search field to clear the search,
+                    even if there are no matches. The full list returns to page one, and focus returns to the search field.</p>
+                  <h3 class="block-title">Shortcode examples</h3>
                   <ul class="square-list">
                     <li>
                       <p>Display All Global FAQs:</p>
@@ -778,8 +785,13 @@
                       <pre class="language-markup"><code>[wpfm_global_faqs orderby="DATE" order="ASC"]</code></pre>
                     </li>
                     <li>
-                      <p>Display 10 FAQs:</p>
+                      <p>Use <code>limit</code> to include up to 10 global FAQs in the list.</p>
                       <pre class="language-markup"><code>[wpfm_global_faqs limit="10"]</code></pre>
+                    </li>
+                    <li>
+                      <p>Both accordions show five FAQs per page by default. Set <code>per_page</code> to change the page size for both the full list and search results.</p>
+                      <pre class="language-markup"><code>[wpfm_global_faqs per_page="5"]</code></pre>
+                      <pre class="language-markup"><code>[bwpfm_faq per_page="5"]</code></pre>
                     </li>
                     <li>
                       <p>Set Red Theme:</p>
@@ -822,15 +834,23 @@
                   <div class="row">
                     <div class="col-md-12 col-12">
                       <h3 class="block-title">General Options:</h3>
+                      <p>Accordion plus and minus icons use lightweight CSS shapes and inherit the selected theme colors.
+                        No Font Awesome library or loading setting is required.</p>
+                      <p>FAQ answers use a small built-in fade-and-slide effect instead of Animate.css. This effect is disabled
+                        when the visitor prefers reduced motion; accordion opening and closing still use the existing slide behavior.</p>
                       <ul class="square-list">
-                        <li>
-                          <strong>Load Font Awesome:</strong>
-                          Plugin uses Font Awesome icons to display navigation icon. So, If your theme alrealy load the
-                          Font Awesome icon set then you can turn of this option.
-                        </li>
                         <li>
                           <strong>FAQ Tab Title:</strong>
                           You can set custom title of FAQ tab. Default: FAQ.
+                        </li>
+                        <li>
+                          <strong>FAQ Question Font Size:</strong>
+                          Choose a size from 12 to 32 px. The default is 18 px. The space reserved for the plus and minus icons
+                          scales with the font size. On narrow screens, long questions wrap beneath the first line of text.
+                        </li>
+                        <li>
+                          <strong>FAQ Answer Font Size:</strong>
+                          Choose a size from 12 to 32 px. The default is 16 px.
                         </li>
                         <li>
                           <strong>Display FAQ Counter:</strong>
@@ -1065,7 +1085,7 @@
                     <div class="col-md-12 col-12">
                       <p>
                         <b>Upgrading to version
-                          <span class="ver">1.5.0</span>
+                          <span class="ver">1.5.1</span>
                         </b>
                       </p>
                       <ul>
@@ -1094,6 +1114,34 @@
                   <h2 class="block-title">Change Log</h2>
                   <div class="row">
                     <div class="col-md-12 col-12">
+                      <div class="changelog-release changelog-recent"><b>2026, December, 31 - v 1.5.1</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Organized plugin initialization and features into namespaced, service-based classes while preserving existing FAQ features and extension hooks.</li>
+                          <li><b>✅ Fixed:</b> Restored the Options Panel under the Global FAQs menu by loading it after the FAQ post type is registered.</li>
+                          <li><b>🔥 Updated:</b> FAQ Collector Addon detection to support the refactored add-on namespace.</li>
+                          <li><b>🔥 Updated:</b> Product Quick Edit and Bulk Edit labels and choices to FAQ Tab Status, Hidden, and Visible.</li>
+                          <li><b>🔥 Updated:</b> Plugin info page with FAQ-specific feature cards, setup steps, and direct links to common plugin tasks and help.</li>
+                          <li><b>🔥 Updated:</b> Add-ons page with an FAQ Collector card showing its installation status, version, and download and documentation links.</li>
+                          <li><b>🔥 Updated:</b> Global FAQ Auto Integration column with Quick Edit and Bulk Edit controls, including the <em>- No Change -</em>, <em>Yes</em>, and <em>No</em> bulk choices.</li>
+                          <li><b>🔥 Updated:</b> Product FAQ sorting with a native modal, drag-and-drop ordering, and keyboard reordering.</li>
+                          <li><b>🔥 Updated:</b> FAQ editor dialog can be repositioned by dragging its header.</li>
+                          <li><b>🔥 Updated:</b> Product FAQ editor places Global FAQs first and selects it by default.</li>
+                          <li><b>✅ Fixed:</b> Prevented duplicate global FAQs from being added to a product, including duplicate entries submitted during save.</li>
+                          <li><b>✅ Fixed:</b> FAQ Form Settings now displays its options when the refactored FAQ Collector Addon is active.</li>
+                          <li><b>🔥 Updated:</b> Reordered the WPFM admin menu and placed Our Products last.</li>
+                          <li><b>🔥 Updated:</b> Added separate Options Panel controls for frontend question and answer font sizes.</li>
+                          <li><b>🔥 Updated:</b> Made Hide Search box? an independent option and removed the minimum FAQ count threshold.</li>
+                          <li><b>🚀 Added:</b> Disable pagination and FAQ Items per page? options. Pagination is enabled by default with five FAQ items per page.</li>
+                          <li><b>🔥 Updated:</b> FAQ search now displays all matching results regardless of pagination settings.</li>
+                          <li><b>🚀 Added:</b> Frontend pagination for product and global FAQ accordions, with five items per page by default and a <code>per_page</code> shortcode attribute.</li>
+                          <li><b>🚀 Added:</b> Schema.org FAQPage JSON-LD for rendered FAQ question and answer pairs.</li>
+                          <li><b>✅ Fixed:</b> Pagination now follows the filtered FAQ list and preserves highlights between pages.</li>
+                          <li><b>🚀 Added:</b> A loading spinner, a clear button (×), and an Escape shortcut for FAQ search.</li>
+                          <li><b>✅ Fixed:</b> Plus and minus icons no longer overlap question text on small screens.</li>
+                          <li><b>🔥 Updated:</b> Replaced Font Awesome accordion icons with CSS shapes and removed its stylesheets, bundled fonts, and loading option.</li>
+                          <li><b>🔥 Updated:</b> Replaced Animate.css with a scoped FAQ answer animation, respected reduced-motion preferences for that effect, and removed unused VenoBox assets.</li>
+                        </ul>
+                      </div>
                       <div class="changelog-release changelog-recent"><b>2026, October, 08 - v 1.5.0</b>
                         <ul class="square-list">
                           <li><b>🔥 Updated:</b> Plugin for WordPress 7.1.3</li>
@@ -1497,9 +1545,6 @@
                         </li>
                         <li>
                           <a href="http://www.jquery.com/">jQuery Plugin</a><br />
-                        </li>
-                        <li>
-                          <a href="https://fontawesome.com/">Font Awesome</a><br />
                         </li>
                       </ol>
                     </div>
